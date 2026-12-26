@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { eq } from 'drizzle-orm';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { Meter } from '@/components/meter';
 import { Refresh } from '@/components/refresh';
 import { getDb, writings } from '@/db';
 import { countWords } from '@/lib/text';
@@ -18,7 +20,7 @@ function Marked({ text, quotes }: { text: string; quotes: string[] }) {
   const out: React.ReactNode[] = []; let at = 0;
   for (const s of spots) { if (s.start < at) continue; out.push(text.slice(at, s.start), <a key={s.i} href={`#error-${s.i}`} className="rounded-sm bg-bad-soft text-bad underline decoration-2 underline-offset-4">{text.slice(s.start, s.start + s.length)}<sup className="num ml-0.5">{s.i + 1}</sup></a>); at = s.start + s.length; }
   out.push(text.slice(at));
-  return <div className="whitespace-pre-wrap leading-relaxed">{out}</div>;
+  return <div className="max-w-[75ch] whitespace-pre-wrap leading-relaxed">{out}</div>;
 }
 export default async function WritingFeedback({ params }: { params: Promise<{ id: string }> }) {
   await requireUser();
@@ -28,10 +30,10 @@ export default async function WritingFeedback({ params }: { params: Promise<{ id
   if (!w) notFound();
   const f = w.feedback, marked = f?.content !== undefined, words = countWords(w.text), checked = !!f && Array.isArray(f.errors);
   return (
-    <div className="space-y-6"><h1 className="capitalize">{w.genre}</h1>
+    <div className="space-y-6"><div><Link href="/writing" className="muted text-sm underline">All writing</Link><h1 className="capitalize">{w.genre}</h1></div>
       {(!marked || !checked) && <div className="card" role="status"><p>{worker.online ? 'The AI marker is working on this text. It usually takes a few minutes.' : 'The worker at home is not running. Your text will be marked when it is back.'}</p><Refresh /></div>}
-      {marked && <section className="space-y-4"><p className="text-4xl font-semibold">{f.content! + f.communicative! + f.organisation! + f.language!} <span className="text-xl">of 20</span></p>
-        <div className="grid gap-3 md:grid-cols-2">{(Object.keys(CRITERIA) as Key[]).map((k) => <div key={k} className="card"><h2 className="flex justify-between"><span>{CRITERIA[k]}</span><span className="num">{f[k]} of 5</span></h2><p className="mt-1">{f.comments?.[k]}</p></div>)}</div>
+      {marked && <section className="space-y-4"><p className="num text-5xl font-semibold tracking-tight">{f.content! + f.communicative! + f.organisation! + f.language!} <span className="muted text-xl font-normal tracking-normal">of 20</span></p>
+        <div className="grid gap-3 md:grid-cols-2">{(Object.keys(CRITERIA) as Key[]).map((k) => <div key={k} className="card"><h2 className="flex justify-between"><span>{CRITERIA[k]}</span><span className="num">{f[k]} of 5</span></h2><Meter value={f[k]! / 5} className="my-2" /><p>{f.comments?.[k]}</p></div>)}</div>
         <div className="grid gap-3 md:grid-cols-2"><div className="card"><h2>What works</h2><ul className="mt-1 list-disc pl-5">{f.strengths?.map((s) => <li key={s}>{s}</li>)}</ul></div><div className="card"><h2>What to work on</h2><ul className="mt-1 list-disc pl-5">{f.improvements?.map((s) => <li key={s}>{s}</li>)}</ul></div></div>
         <p className="muted text-sm">Marked by AI with the official assessment scales. See Statistics for how close it comes to Cambridge examiners.</p></section>}
       <section className="card"><h2 className="mb-3">Your text <span className="muted num text-sm font-normal">{words} words{words < 220 ? ', below the range of 220 to 260' : words > 260 ? ', above the range of 220 to 260' : ''}</span></h2><Marked text={w.text} quotes={(f?.errors ?? []).map((e) => e.quote)} /></section>

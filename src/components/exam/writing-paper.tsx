@@ -15,11 +15,12 @@ export function Task({ task }: { task: WritingSet['part1'] }) {
   );
 }
 /** Word counter, copy and paste, and no spell checker: as in the digital test. */
-export function Editor({ value, onChange, disabled, label }: { value: string; onChange: (v: string) => void; disabled?: boolean; label: string }) {
+export function Editor({ value, onChange, disabled, label, meter }: { value: string; onChange: (v: string) => void; disabled?: boolean; label: string; /** Practice only: how far the text is from the range. */ meter?: boolean }) {
   const words = countWords(value);
   return (
     <div className="flex h-full min-h-80 flex-col">
-      <textarea aria-label={label} className="field min-h-72 w-full flex-1 resize-none p-3 leading-relaxed" value={value} readOnly={disabled} onChange={(e) => onChange(e.target.value)} spellCheck={false} autoCorrect="off" autoCapitalize="off" autoComplete="off" data-gramm="false" data-lt-active="false" />
+      <textarea aria-label={label} className="field min-h-72 w-full flex-1 resize-none rounded-lg p-4 leading-relaxed" value={value} readOnly={disabled} onChange={(e) => onChange(e.target.value)} spellCheck={false} autoCorrect="off" autoCapitalize="off" autoComplete="off" data-gramm="false" data-lt-active="false" />
+      {meter && <span aria-hidden className="relative mt-2 block h-1.5 overflow-hidden rounded-full bg-sunken"><span className="absolute inset-y-0 bg-ok/40" style={{ left: `${(220 / 300) * 100}%`, width: `${(40 / 300) * 100}%` }} /><span className={`absolute inset-y-0 left-0 rounded-full ${words >= 220 && words <= 260 ? 'bg-ok' : 'bg-accent'}`} style={{ width: `${Math.min(1, words / 300) * 100}%` }} /></span>}
       <p className="num mt-1 text-right" aria-live="off">{words} words{words > 0 && (words < 220 ? <span className="muted"> ({220 - words} below the range)</span> : words > 260 ? <span className="muted"> ({words - 260} above the range)</span> : '')}</p>
     </div>
   );

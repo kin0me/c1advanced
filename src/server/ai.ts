@@ -11,6 +11,11 @@ export async function enqueue(kind: Kind, target: string, payload: Record<string
   if (!open) await db.insert(aiJobs).values({ kind, target, payload });
 }
 export const requestTargeted = (topic: Topic) => enqueue('generate', topic);
+/** Topics for which new exercises have been asked for and are not ready yet. */
+export async function requestedTopics(): Promise<string[]> {
+  const db = await getDb();
+  return (await db.select({ topic: aiJobs.target }).from(aiJobs).where(and(eq(aiJobs.kind, 'generate'), inArray(aiJobs.status, ['queued', 'running'])))).map((r) => r.topic);
+}
 
 /** Wakes the worker up: it looks more often when the app is in use. */
 export async function touch() {

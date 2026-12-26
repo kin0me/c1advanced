@@ -48,3 +48,8 @@ export async function listParts(): Promise<PartSummary[]> {
   }).from(parts).innerJoin(tests, eq(tests.id, parts.testId)).innerJoin(questions, eq(questions.partId, parts.id)).leftJoin(latest, eq(latest.questionId, questions.id))
     .where(and(eq(tests.reserved, false))).groupBy(parts.id, tests.id).orderBy(asc(tests.position), asc(parts.paper), asc(parts.number)) as Promise<PartSummary[]>;
 }
+/** Topics with at least one question open for practice. */
+export async function openTopics(): Promise<string[]> {
+  const db = await getDb();
+  return (await db.selectDistinct({ topic: sql<string>`unnest(${questions.topics})` }).from(questions).innerJoin(parts, eq(parts.id, questions.partId)).innerJoin(tests, eq(tests.id, parts.testId)).where(eq(tests.reserved, false))).map((r) => r.topic);
+}

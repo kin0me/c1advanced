@@ -1,7 +1,8 @@
 'use client';
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Checked, Highlight, PublicPart, PublicQuestion } from '@/lib/session';
 import { countExamWords } from '@/lib/text';
+import { Icon } from '../icons';
 import { Passage } from './passage';
 
 export interface PartProps {
@@ -22,9 +23,10 @@ export interface PartProps {
   feedback?: (q: PublicQuestion) => ReactNode;
   highlights?: Highlight[];
   onHighlight?: (id: string) => void;
-  /** Phones: show the text or the questions. */
-  pane?: 'text' | 'questions';
+  /** Brings a question into view. A new object repeats the jump. */
+  jump?: { id: string };
 }
+type Pane = 'text' | 'questions';
 
 const INTRO: Record<PublicPart['type'], string> = {
   'mc-cloze': 'Read the text and decide which answer (A, B, C or D) best fits each gap.',
@@ -42,7 +44,22 @@ const INTRO: Record<PublicPart['type'], string> = {
 };
 
 export function PartView(props: PartProps) {
-  const { part, active, values, filled = {}, results = {}, current, disabled, onChange, onFocus, onCheck, feedback, highlights, onHighlight, pane } = props;
+  const { part, active, values, filled = {}, results = {}, current, disabled, onChange, onFocus, onCheck, feedback, highlights, onHighlight, jump } = props;
+  const root = useRef<HTMLDivElement>(null), [pane, setPane] = useState<Pane>('text');
+  /** On a phone only one pane is visible: the right one is opened first. */
+  const reveal = useCallback((id: string, focus = false) => {
+    const find = (selector: string) => root.current?.querySelector<HTMLElement>(selector);
+    const el = find(`[id="q-${id}"]`) ?? find(`[data-q="${id}"]`);
+    if (!el) return;
+    const within = el.closest<HTMLElement>('[data-pane]')?.dataset.pane;
+    if (within) setPane(within as Pane);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      el.scrollIntoView({ block: el.offsetHeight > window.innerHeight * 0.6 ? 'start' : 'center' });
+      if (focus) find(`input[data-q="${id}"]:not([readonly]), select[data-q="${id}"]`)?.focus({ preventScroll: true });
+    }));
+  }, []);
+  useEffect(() => { if (jump) reveal(jump.id, true); }, [jump, reveal]);
+  const openGap = (id: string) => { onFocus?.(id); reveal(id); };
   const byN = new Map(part.questions.map((q) => [q.n, q]));
   const isActive = (q: PublicQuestion) => active.includes(q.id);
   const shown = part.questions.filter(isActive);
@@ -67,11 +84,11 @@ export function PartView(props: PartProps) {
     <div role="radiogroup" aria-label={`Question ${q.n}`} className={inline ? 'flex flex-wrap gap-2' : 'space-y-1'}>
       {options.map((o) => {
         const on = values[q.id] === o.letter, r = results[q.id];
-        const colour = r ? (r.answer === o.letter ? 'border-ok bg-ok-soft' : on ? 'border-bad bg-bad-soft' : 'border-line opacity-70') : on ? 'border-accent bg-accent-soft' : 'border-line hover:bg-sunken';
+        const colour = r ? (r.answer === o.letter ? 'border-ok bg-ok-soft' : on ? 'border-bad bg-bad-soft' : 'border-line opacity-70') : on ? 'border-accent bg-accent-soft' : 'border-line bg-surface hover:bg-sunken';
         return (
           <button key={o.letter} type="button" role="radio" aria-checked={on} data-q={q.id} disabled={disabled || !!r} onFocus={() => onFocus?.(q.id)} onClick={() => onChange(q.id, o.letter)}
             className={`flex min-h-11 gap-3 rounded-lg border px-3 py-2 text-left disabled:cursor-default disabled:opacity-100 ${inline ? 'min-w-11 justify-center' : 'w-full'} ${colour}`}>
-            <span className="font-semibold">{o.letter}</span>{o.text && <span>{o.text}</span>}
+            <span className="font-semibold">{o.letter}</span>{o.text && <span className="flex-1">{o.text}</span>}{r && (r.answer === o.letter ? <Icon name="right" className="size-5 self-center text-ok" /> : on && <Icon name="wrong" className="size-5 self-center text-bad" />)}
           </button>
         );
       })}
@@ -79,7 +96,7 @@ export function PartView(props: PartProps) {
   );
   const lettered = (options: string[]) => options.map((text, i) => ({ letter: 'ABCDEFGH'[i]!, text }));
   const card = (q: PublicQuestion, body: ReactNode) => (
-    <li key={q.id} id={`q-${q.id}`} className={`scroll-mt-28 rounded-lg p-3 ${current === q.id ? 'bg-sunken' : ''}`}>{body}{feedback?.(q)}</li>
+    <li key={q.id} id={`q-${q.id}`} className={`scroll-mt-16 scroll-mb-20 rounded-lg p-3 md:scroll-mb-2 ${current === q.id ? 'bg-accent-soft/40 ring-1 ring-accent' : ''}`}>{body}{feedback?.(q)}</li>
   );
   const stem = (q: PublicQuestion, text?: string) => <p className="mb-2"><span className="num mr-2 font-semibold">{q.n}</span>{text}</p>;
 
@@ -89,18 +106,20 @@ export function PartView(props: PartProps) {
       {part.title && part.type !== 'listening-mc' && <h2 className="text-xl">{part.title}</h2>}
     </header>
   );
-  const two = (left: ReactNode, right: ReactNode) => <Split pane={pane} left={left} right={right} />;
+  const two = (left: ReactNode, right: ReactNode) => <Split pane={pane} onPane={setPane} left={left} right={right} />;
   const cards = (body: (q: PublicQuestion) => ReactNode) => <ol className="space-y-3">{shown.map((q) => card(q, body(q)))}</ol>;
   /** Inline gaps: explanations are listed under the text. */
   const notes = feedback && shown.some((q) => results[q.id]) ? <ol className="mt-6 space-y-3 border-t border-line pt-4">{shown.filter((q) => results[q.id]).map((q) => <li key={q.id} id={`q-${q.id}`}><span className="num font-semibold">{q.n}</span>{feedback(q)}</li>)}</ol> : null;
 
-  switch (part.type) {
+  return <div ref={root} className="md:h-full">{body()}</div>;
+
+  function body(): ReactNode { switch (part.type) {
     case 'mc-cloze':
       return two(<>{head}<Passage id={part.id} text={part.text!} {...passage} renderGap={(n) => {
         const q = byN.get(n)!;
         if (!isActive(q)) return <Context n={n} value={filled[q.id]?.replace(/^[A-H]\s+/, '')} />;
         const v = values[q.id];
-        return <button type="button" onClick={() => onFocus?.(q.id)} className={`mx-0.5 inline-flex min-h-7 min-w-24 items-baseline gap-1.5 rounded border px-2 ${tone(q)}`}><span className="num text-sm font-semibold">{n}</span><span>{v ? q.options!['ABCD'.indexOf(v)] : ''}</span></button>;
+        return <button type="button" onClick={() => openGap(q.id)} className={`mx-0.5 inline-flex min-h-7 min-w-24 items-baseline gap-1.5 rounded border px-2 ${tone(q)}`}><span className="num text-sm font-semibold">{n}</span><span>{v ? q.options!['ABCD'.indexOf(v)] : ''}</span></button>;
       }} /></>, cards((q) => <>{stem(q)}{radio(q, lettered(q.options!))}</>));
     case 'open-cloze':
       return <div className="mx-auto max-w-3xl">{head}<Passage id={part.id} text={part.text!} {...passage} className="leading-loose" renderGap={(n) => typed(byN.get(n)!, 'w-28', 30)} />{notes}</div>;
@@ -171,7 +190,7 @@ export function PartView(props: PartProps) {
       const bank = part.bank && <p className="mb-4 rounded-lg bg-sunken p-3">{part.bank.join('  ·  ')}</p>;
       if (part.text && part.questions.some((q) => q.options)) return two(<>{head}<Passage id={part.id} text={part.text} {...passage} renderGap={(n) => {
         const q = byN.get(n)!;
-        return isActive(q) ? <button type="button" onClick={() => onFocus?.(q.id)} className={`mx-0.5 inline-flex min-h-7 min-w-24 gap-1.5 rounded border px-2 ${tone(q)}`}><span className="num text-sm font-semibold">{n}</span>{values[q.id]}</button> : <Context n={n} value={filled[q.id]} />;
+        return isActive(q) ? <button type="button" onClick={() => openGap(q.id)} className={`mx-0.5 inline-flex min-h-7 min-w-24 gap-1.5 rounded border px-2 ${tone(q)}`}><span className="num text-sm font-semibold">{n}</span>{values[q.id]}</button> : <Context n={n} value={filled[q.id]} />;
       }} /></>, cards((q) => <>{stem(q)}{pills(q)}</>));
       return <div className="mx-auto max-w-3xl">{head}{bank}{part.text && <div className="mb-4 rounded-lg bg-sunken p-4"><Passage id={part.id} text={part.text} {...passage} renderGap={(n) => typed(byN.get(n)!, 'w-44', 120)} /></div>}
         {cards((q) => <>
@@ -183,13 +202,13 @@ export function PartView(props: PartProps) {
           )}
         </>)}</div>;
     }
-  }
+  } }
 
   function pills(q: PublicQuestion) {
     return <div role="radiogroup" aria-label={`Question ${q.n}`} className="flex flex-wrap gap-2">{q.options!.map((o) => {
       const on = values[q.id] === o, r = results[q.id];
       return <button key={o} type="button" role="radio" aria-checked={on} data-q={q.id} disabled={disabled || !!r} onFocus={() => onFocus?.(q.id)} onClick={() => onChange(q.id, o)}
-        className={`min-h-11 rounded-lg border px-3 disabled:cursor-default disabled:opacity-100 ${r ? (r.answer === o ? 'border-ok bg-ok-soft' : on ? 'border-bad bg-bad-soft' : 'border-line') : on ? 'border-accent bg-accent-soft' : 'border-line hover:bg-sunken'}`}>{o}</button>;
+        className={`min-h-11 rounded-lg border px-3 disabled:cursor-default disabled:opacity-100 ${r ? (r.answer === o ? 'border-ok bg-ok-soft' : on ? 'border-bad bg-bad-soft' : 'border-line') : on ? 'border-accent bg-accent-soft' : 'border-line bg-surface hover:bg-sunken'}`}>{r?.answer === o && <Icon name="right" className="mr-1 inline size-4 text-ok" />}{r && on && r.answer !== o && <Icon name="wrong" className="mr-1 inline size-4 text-bad" />}{o}</button>;
     })}</div>;
   }
 }
@@ -202,23 +221,21 @@ export function Rich({ text }: { text: string }) {
 }
 
 /** Text and questions side by side with a movable divider; tabs on a phone. */
-function Split({ left, right, pane }: { left: ReactNode; right: ReactNode; pane?: 'text' | 'questions' }) {
+function Split({ left, right, pane, onPane }: { left: ReactNode; right: ReactNode; pane: Pane; onPane: (pane: Pane) => void }) {
   const [width, setWidth] = useState(52);
   const box = useRef<HTMLDivElement>(null);
-  const [tab, setTab] = useState<'text' | 'questions'>('text');
-  useEffect(() => { if (pane) setTab(pane); }, [pane]);
   const move = (x: number) => { const r = box.current!.getBoundingClientRect(); setWidth(Math.min(75, Math.max(25, ((x - r.left) / r.width) * 100))); };
   return (
     <>
-      <div className="sticky -top-4 z-10 mb-3 grid grid-cols-2 gap-1 rounded-lg bg-sunken p-1 md:hidden" role="tablist">
-        {(['text', 'questions'] as const).map((t) => <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className={`min-h-10 rounded-md font-semibold ${tab === t ? 'bg-surface shadow-sm' : 'muted'}`}>{t === 'text' ? 'Text' : 'Questions'}</button>)}
+      <div className="sticky top-[var(--stick,0px)] z-10 mb-3 grid grid-cols-2 gap-1 rounded-lg bg-sunken p-1 md:hidden" role="tablist">
+        {(['text', 'questions'] as const).map((t) => <button key={t} type="button" role="tab" aria-selected={pane === t} onClick={() => onPane(t)} className={`min-h-10 rounded-md font-semibold ${pane === t ? 'bg-surface shadow-sm' : 'muted'}`}>{t === 'text' ? 'Text' : 'Questions'}</button>)}
       </div>
       <div ref={box} className="split md:flex md:h-full md:min-h-0" style={{ ['--left' as string]: `${width}%` }}>
-        <div className={`md:block md:w-[var(--left)] md:shrink-0 md:overflow-y-auto md:pr-4 ${tab === 'text' ? '' : 'hidden'}`}>{left}</div>
-        <div role="separator" aria-orientation="vertical" aria-label="Resize the text" aria-valuenow={Math.round(width)} tabIndex={0} className="hidden w-2 shrink-0 cursor-col-resize touch-none rounded bg-line hover:bg-accent md:block"
+        <div data-pane="text" className={`md:block md:w-[var(--left)] md:shrink-0 md:overflow-y-auto md:pr-4 ${pane === 'text' ? '' : 'hidden'}`}>{left}</div>
+        <div role="separator" aria-orientation="vertical" aria-label="Resize the text" aria-valuenow={Math.round(width)} tabIndex={0} className="hidden w-1.5 shrink-0 cursor-col-resize touch-none rounded-full bg-line hover:bg-accent md:block"
           onPointerDown={(e) => e.currentTarget.setPointerCapture(e.pointerId)} onPointerMove={(e) => e.currentTarget.hasPointerCapture(e.pointerId) && move(e.clientX)}
           onKeyDown={(e) => { if (e.key === 'ArrowLeft') setWidth((w) => Math.max(25, w - 3)); if (e.key === 'ArrowRight') setWidth((w) => Math.min(75, w + 3)); }} />
-        <div className={`md:block md:min-w-0 md:flex-1 md:overflow-y-auto md:pl-4 ${tab === 'questions' ? '' : 'hidden'}`}>{right}</div>
+        <div data-pane="questions" className={`md:block md:min-w-0 md:flex-1 md:overflow-y-auto md:p-0.5 md:pl-4 ${pane === 'questions' ? '' : 'hidden'}`}>{right}</div>
       </div>
     </>
   );

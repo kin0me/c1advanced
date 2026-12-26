@@ -62,7 +62,7 @@ export async function thisWeek() {
   ]);
   let streak = 0;
   for (let d = days.some((x) => x.day === today) ? today : addDays(today, -1); days.some((x) => x.day === d); d = addDays(d, -1)) streak++;
-  return { today, streak, done: { daily: s.filter((x) => x.done && x.mode !== 'exam' && mondayMidnight(x.at)).length, writing: w.filter((x) => mondayMidnight(x.at)).length, speaking: r.filter((x) => mondayMidnight(x.at)).length, listening: 0 } };
+  return { today, streak, sessionToday: s.some((x) => x.done && x.mode === 'daily' && localDay(x.at) === today), done: { daily: s.filter((x) => x.done && x.mode !== 'exam' && mondayMidnight(x.at)).length, writing: w.filter((x) => mondayMidnight(x.at)).length, speaking: r.filter((x) => mondayMidnight(x.at)).length, listening: 0 } };
 }
 
 /** Average gap between the AI marker and Cambridge examiners, on the marked sample scripts. */

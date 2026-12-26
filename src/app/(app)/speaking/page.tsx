@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { and, asc, eq, isNotNull, or } from 'drizzle-orm';
 import { deleteRecordingAction } from '../../actions';
+import { ConfirmButton } from '@/components/buttons';
 import { Refresh } from '@/components/refresh';
 import { SelfMarks } from '@/components/self-marks';
 import { SpeakingTasks, type SpeakingTask } from '@/components/speaking-runner';
@@ -34,7 +35,7 @@ export default async function Speaking({ searchParams }: { searchParams: Promise
     <SpeakingTasks sets={rows.map((r) => ({ id: r.id, title: r.title, note: r.kind === 'extra' ? 'Written for this app, not official. Part 2 needs photos, so it is only in the official sets.' : undefined, tasks: tasksOf(r.id, r.speaking!) }))}>
       {waiting && <Refresh />}
       {mine.length > 0 && <section className="space-y-3"><h2>Your recordings</h2>{mine.map((r) => { const f = r.feedback; return (
-        <details key={r.id} className="card p-0"><summary className="flex min-h-12 flex-wrap items-center gap-x-4 px-4 py-2"><span className="mr-auto">{r.task} <span className="muted text-sm">{showDay(localDay(r.createdAt))}</span></span><span className="num text-sm">{f ? `Grammar ${f.grammar}, vocabulary ${f.vocabulary}, discourse ${f.discourse}` : r.transcript ? 'Being marked' : 'Being transcribed'}</span></summary>
+        <details key={r.id} className="card p-0"><summary className="min-h-14 px-4 py-2 hover:bg-sunken"><span className="flex flex-1 flex-wrap items-center gap-x-4"><span className="mr-auto"><span className="font-semibold">{r.task}</span> <span className="muted text-sm">{showDay(localDay(r.createdAt))}</span></span>{f ? <span className="muted num text-sm">Grammar {f.grammar}, vocabulary {f.vocabulary}, discourse {f.discourse}</span> : <span className="tag">{r.transcript ? 'Being marked' : 'Being transcribed'}</span>}</span></summary>
           <div className="space-y-4 border-t border-line p-4">
             {r.blobKey ? <audio controls preload="none" src={`/api/media/${r.blobKey}`} className="w-full" /> : <p className="muted text-sm">The audio has been deleted after 30 days.</p>}
             {r.transcript && <div><h3 className="font-semibold">Transcript</h3><p className="whitespace-pre-wrap leading-relaxed">{r.transcript}</p></div>}
@@ -42,7 +43,7 @@ export default async function Speaking({ searchParams }: { searchParams: Promise
               {f.errors.length > 0 && <div><h3 className="font-semibold">Corrections</h3><ul className="mt-1 space-y-2">{f.errors.map((e, i) => <li key={i}><s className="text-bad">{e.quote}</s> <span aria-hidden>→</span> <strong className="text-ok">{e.correction}</strong>. {e.explanation} <span className="muted text-sm">{topicLabel(e.topic)}</span></li>)}</ul></div>}
               {f.betterPhrases.length > 0 && <div><h3 className="font-semibold">Stronger ways to say it</h3><ul className="mt-1 space-y-1">{f.betterPhrases.map((b, i) => <li key={i}>{b.said} <span aria-hidden>→</span> <strong>{b.better}</strong></li>)}</ul></div>}</>}
             <SelfMarks id={r.id} initial={r.selfMarks ?? {}} />
-            <form action={deleteRecordingAction}><input type="hidden" name="id" value={r.id} /><button className="btn btn-small">Delete recording</button></form>
+            <ConfirmButton danger action={deleteRecordingAction} fields={{ id: r.id }} title="Delete this recording?" text="The audio, the transcript and the feedback will be lost." confirm="Delete">Delete recording</ConfirmButton>
           </div></details>); })}</section>}
     </SpeakingTasks>
   );

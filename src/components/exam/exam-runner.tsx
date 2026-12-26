@@ -4,6 +4,7 @@ import { saveExamAction, submitExamAction } from '@/app/actions';
 import type { WritingSet } from '@/lib/content-schema';
 import { PAPER_NAME, type ExamPaper, type Highlight, type PublicPart, type SessionState } from '@/lib/session';
 import { countWords } from '@/lib/text';
+import { Dialog } from '../dialog';
 import { PartView } from '../parts/part-view';
 import { selectionRanges } from '../parts/passage';
 import { ExamAudio } from './exam-audio';
@@ -22,6 +23,8 @@ export function ExamRunner({ session, title, paper, parts, writing, initial, end
   const [confirm, setConfirm] = useState(false), [sending, setSending] = useState(false), [settings, setSettings] = useState(false);
   const [size, setSize] = useState<Size>('normal'), [contrast, setContrast] = useState<Contrast>('standard');
   const [selection, setSelection] = useState<{ x: number; y: number } | null>(null);
+  const [jump, setJump] = useState<{ id: string }>();
+  const bar = useRef<HTMLDivElement>(null);
   const [note, setNote] = useState<string | null>(null);
   const latest = useRef(state), dirty = useRef(false), closed = useRef(false);
   const key = `exam-${session}`;
@@ -76,13 +79,10 @@ export function ExamRunner({ session, title, paper, parts, writing, initial, end
   };
   const go = (id: string) => {
     const i = parts.findIndex((p) => p.questions.some((q) => q.id === id));
-    setIndex(i); setCurrent(id); setSelection(null);
-    requestAnimationFrame(() => requestAnimationFrame(() => {
-      const el = document.getElementById(`q-${id}`) ?? document.querySelector<HTMLElement>(`[data-q="${id}"]`);
-      el?.scrollIntoView({ block: 'center' });
-      document.querySelector<HTMLElement>(`input[data-q="${id}"], select[data-q="${id}"]`)?.focus({ preventScroll: true });
-    }));
+    setIndex(i); setCurrent(id); setSelection(null); setJump({ id });
   };
+  // The current question stays visible in the bar, also on a narrow screen.
+  useEffect(() => { bar.current?.querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }, [current]);
   const all = useMemo(() => parts.flatMap((p) => p.questions.map((q) => q.id)), [parts]);
   const step = (d: number) => { const next = all[all.indexOf(current ?? '') + d]; if (next) go(next); };
   const answered = (id: string) => !!state.values[id]?.trim();
@@ -118,14 +118,14 @@ export function ExamRunner({ session, title, paper, parts, writing, initial, end
       )}
       {paper === 'listening' && <ExamAudio tracks={parts.flatMap((p) => p.audio!.map((src) => ({ src, part: p.number })))} session={session} start={state.track ?? 0} onTrack={(track, partNumber) => { update((s) => ({ ...s, track })); const i = parts.findIndex((p) => p.number === partNumber); setIndex((old) => (i > old ? i : old)); }} onEnd={() => void submit()} />}
 
-      <main className="min-h-0 flex-1 overflow-y-auto bg-surface p-4 md:p-5">
+      <main className="min-h-0 flex-1 overflow-y-auto bg-surface p-4 [--stick:-1rem] md:p-5">
         {paper === 'writing' ? <WritingPaper set={writing!} value={state.writing!} disabled={sending} onChange={(w) => update((s) => ({ ...s, writing: w }))} />
-          : <><h1 className="mb-3 text-lg md:hidden">Part {part!.number}</h1><div className="md:h-full"><PartView key={part!.id} part={part!} active={part!.questions.map((q) => q.id)} values={state.values} current={current} disabled={sending} onChange={answer} onFocus={setCurrent} highlights={state.highlights} onHighlight={setNote} pane="text" /></div></>}
+          : <><h1 className="mb-3 text-lg md:hidden">Part {part!.number}</h1><div className="md:h-full"><PartView key={part!.id} part={part!} active={part!.questions.map((q) => q.id)} values={state.values} current={current} disabled={sending} onChange={answer} onFocus={setCurrent} highlights={state.highlights} onHighlight={setNote} jump={jump} /></div></>}
       </main>
 
       {paper !== 'writing' && (
         <nav aria-label="Questions" className="flex items-center gap-2 border-t border-line bg-surface px-2 pt-1 pb-[max(.25rem,env(safe-area-inset-bottom))]">
-          <div className="flex min-w-0 flex-1 gap-1 overflow-x-auto">
+          <div ref={bar} className="flex min-w-0 flex-1 gap-1 overflow-x-auto">
             {parts.map((p, i) => (
               <div key={p.id} className="flex shrink-0 items-center">
                 <button type="button" onClick={() => go(p.questions[0]!.id)} className={`min-h-11 rounded-lg px-2 text-sm font-semibold ${i === index ? '' : 'muted hover:bg-sunken'}`}>Part {p.number}{i !== index && <span className="num ml-1 font-normal">{p.questions.filter((q) => answered(q.id)).length}/{p.questions.length}</span>}</button>
@@ -154,10 +154,4 @@ export function ExamRunner({ session, title, paper, parts, writing, initial, end
       </Dialog>}
     </div>
   );
-}
-
-export function Dialog({ label, onClose, children }: { label: string; onClose: () => void; children: React.ReactNode }) {
-  const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => { const d = ref.current!; if (!d.open) d.showModal(); }, []);
-  return <dialog ref={ref} aria-label={label} onClose={onClose} onPointerUp={(e) => e.stopPropagation()} className="m-auto w-[min(32rem,calc(100vw-2rem))] rounded-xl border border-line bg-surface p-5 text-ink backdrop:bg-black/50"><h2 className="mb-3">{label}</h2>{children}</dialog>;
 }
