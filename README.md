@@ -99,7 +99,7 @@ npm run content:import   # can be repeated: ids are stable, statistics are kept
 3. `npm run db:migrate`, then `npm run content:import`.
 4. Set `ALLOWED_USER_ID` to your Logto user id. Everybody else is refused, and until it is set nobody has access.
 5. Change the exam date, the time zone and the mock exam calendar in [`src/lib/plan.ts`](src/lib/plan.ts).
-6. Set the same variables in Vercel, without `RELAY_*`, and deploy with `npx vercel deploy --prod`.
+6. Set the same variables in Vercel, without `RELAY_*`, and deploy with `npx vercel deploy --prod`. If the project is connected to your Git repository, every push to `main` deploys the site. Migrations and content are never run by a deployment: repeat step 3 when they change.
 7. For AI feedback, start the [worker](worker/README.md).
 
 ## Checks
@@ -116,6 +116,10 @@ npm run build
 - The score is an estimate. Cambridge publishes only a few points of each conversion table, and the values between them are interpolated.
 - Pronunciation and interaction cannot be judged from a transcript, so you mark them yourself.
 - One user only, by design.
+
+## License
+
+[GNU Affero General Public License v3.0](LICENSE). You may use, change and share this code. If you distribute it, or let others use a changed version over a network, you must offer them its source code under the same license.
 
 ## Disclaimer
 
