@@ -1,0 +1,15 @@
+[Unit]
+Description=C1 Advanced trainer: AI jobs
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/c1advanced
+ExecStart=%h/.local/opt/node-v26.15.1-linux-x64/bin/node --env-file=.env.local worker/index.ts
+Restart=always
+RestartSec=30
+Nice=10
+MemoryMax=1500M
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

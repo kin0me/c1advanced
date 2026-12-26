@@ -1,0 +1,225 @@
+'use client';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import type { Checked, Highlight, PublicPart, PublicQuestion } from '@/lib/session';
+import { countExamWords } from '@/lib/text';
+import { Passage } from './passage';
+
+export interface PartProps {
+  part: PublicPart;
+  /** Questions to answer. The others are shown for context only. */
+  active: string[];
+  values: Record<string, string>;
+  /** Right answers of the questions outside this session, to keep the text readable. */
+  filled?: Record<string, string>;
+  results?: Record<string, Checked>;
+  current?: string;
+  disabled?: boolean;
+  onChange: (id: string, value: string) => void;
+  onFocus?: (id: string) => void;
+  /** Practice only: check a typed answer. */
+  onCheck?: (id: string) => void;
+  /** Practice only: the explanation shown under a question. */
+  feedback?: (q: PublicQuestion) => ReactNode;
+  highlights?: Highlight[];
+  onHighlight?: (id: string) => void;
+  /** Phones: show the text or the questions. */
+  pane?: 'text' | 'questions';
+}
+
+const INTRO: Record<PublicPart['type'], string> = {
+  'mc-cloze': 'Read the text and decide which answer (A, B, C or D) best fits each gap.',
+  'open-cloze': 'Read the text and think of the word which best fits each gap. Use only one word in each gap.',
+  'word-formation': 'Use the word given in capitals to form a word that fits in the gap.',
+  transformation: 'Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.',
+  'reading-mc': 'Read the text and choose the answer (A, B, C or D) which you think fits best according to the text.',
+  'cross-text': 'Read the four texts and choose from A to D. The texts may be chosen more than once.',
+  'gapped-text': 'Paragraphs have been removed from the text. Choose from A to G the one which fits each gap. There is one extra paragraph.',
+  'multiple-matching': 'Choose from the sections. They may be chosen more than once.',
+  'listening-mc': 'Choose the answer which fits best according to what you hear.',
+  'sentence-completion': 'Complete the sentences with a word or short phrase.',
+  'listening-matching': 'While you listen, complete both tasks.',
+  grammar: 'Complete each sentence.',
+};
+
+export function PartView(props: PartProps) {
+  const { part, active, values, filled = {}, results = {}, current, disabled, onChange, onFocus, onCheck, feedback, highlights, onHighlight, pane } = props;
+  const byN = new Map(part.questions.map((q) => [q.n, q]));
+  const isActive = (q: PublicQuestion) => active.includes(q.id);
+  const shown = part.questions.filter(isActive);
+  const evidence = Object.values(results).filter((r) => r.evidence && part.questions.some((q) => q.id === r.id)).map((r) => ({ n: r.id, quote: r.evidence! }));
+  const passage = { highlights, onHighlight, evidence };
+  const tone = (q: PublicQuestion) => { const r = results[q.id]; return r ? (r.correct ? 'border-ok bg-ok-soft text-ok' : 'border-bad bg-bad-soft text-bad') : current === q.id ? 'border-accent ring-2 ring-accent' : 'border-muted'; };
+
+  const typed = (q: PublicQuestion, width: string, max = 60) => {
+    if (!isActive(q)) return <Context n={q.n} value={filled[q.id]} />;
+    return (
+      <span className="inline-flex max-w-full items-baseline gap-1 align-baseline whitespace-nowrap">
+        <label htmlFor={`in-${q.id}`} className="num text-sm font-semibold">{q.n}</label>
+        <input id={`in-${q.id}`} data-q={q.id} className={`field max-w-full py-0.5 ${width} ${tone(q)}`} value={values[q.id] ?? ''} maxLength={max} readOnly={disabled || !!results[q.id]}
+          autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} aria-label={`Question ${q.n}`} enterKeyHint={onCheck ? 'done' : 'next'}
+          onFocus={() => onFocus?.(q.id)} onChange={(e) => onChange(q.id, e.target.value)}
+          onKeyDown={(e) => { if (e.key === 'Enter' && onCheck && !results[q.id] && values[q.id]?.trim()) { e.preventDefault(); onCheck(q.id); } }} />
+        {onCheck && !results[q.id] && !!values[q.id]?.trim() && <button type="button" className="btn btn-main min-h-8 px-2 py-0 text-sm" onClick={() => onCheck(q.id)}>Check</button>}
+      </span>
+    );
+  };
+  const radio = (q: PublicQuestion, options: { letter: string; text: string }[], inline = false) => (
+    <div role="radiogroup" aria-label={`Question ${q.n}`} className={inline ? 'flex flex-wrap gap-2' : 'space-y-1'}>
+      {options.map((o) => {
+        const on = values[q.id] === o.letter, r = results[q.id];
+        const colour = r ? (r.answer === o.letter ? 'border-ok bg-ok-soft' : on ? 'border-bad bg-bad-soft' : 'border-line opacity-70') : on ? 'border-accent bg-accent-soft' : 'border-line hover:bg-sunken';
+        return (
+          <button key={o.letter} type="button" role="radio" aria-checked={on} data-q={q.id} disabled={disabled || !!r} onFocus={() => onFocus?.(q.id)} onClick={() => onChange(q.id, o.letter)}
+            className={`flex min-h-11 gap-3 rounded-lg border px-3 py-2 text-left disabled:cursor-default disabled:opacity-100 ${inline ? 'min-w-11 justify-center' : 'w-full'} ${colour}`}>
+            <span className="font-semibold">{o.letter}</span>{o.text && <span>{o.text}</span>}
+          </button>
+        );
+      })}
+    </div>
+  );
+  const lettered = (options: string[]) => options.map((text, i) => ({ letter: 'ABCDEFGH'[i]!, text }));
+  const card = (q: PublicQuestion, body: ReactNode) => (
+    <li key={q.id} id={`q-${q.id}`} className={`scroll-mt-28 rounded-lg p-3 ${current === q.id ? 'bg-sunken' : ''}`}>{body}{feedback?.(q)}</li>
+  );
+  const stem = (q: PublicQuestion, text?: string) => <p className="mb-2"><span className="num mr-2 font-semibold">{q.n}</span>{text}</p>;
+
+  const head = (
+    <header className="mb-4 space-y-1">
+      <p className="muted text-sm">{part.intro ? `${part.intro} ` : ''}{INTRO[part.type]}</p>
+      {part.title && part.type !== 'listening-mc' && <h2 className="text-xl">{part.title}</h2>}
+    </header>
+  );
+  const two = (left: ReactNode, right: ReactNode) => <Split pane={pane} left={left} right={right} />;
+  const cards = (body: (q: PublicQuestion) => ReactNode) => <ol className="space-y-3">{shown.map((q) => card(q, body(q)))}</ol>;
+  /** Inline gaps: explanations are listed under the text. */
+  const notes = feedback && shown.some((q) => results[q.id]) ? <ol className="mt-6 space-y-3 border-t border-line pt-4">{shown.filter((q) => results[q.id]).map((q) => <li key={q.id} id={`q-${q.id}`}><span className="num font-semibold">{q.n}</span>{feedback(q)}</li>)}</ol> : null;
+
+  switch (part.type) {
+    case 'mc-cloze':
+      return two(<>{head}<Passage id={part.id} text={part.text!} {...passage} renderGap={(n) => {
+        const q = byN.get(n)!;
+        if (!isActive(q)) return <Context n={n} value={filled[q.id]?.replace(/^[A-H]\s+/, '')} />;
+        const v = values[q.id];
+        return <button type="button" onClick={() => onFocus?.(q.id)} className={`mx-0.5 inline-flex min-h-7 min-w-24 items-baseline gap-1.5 rounded border px-2 ${tone(q)}`}><span className="num text-sm font-semibold">{n}</span><span>{v ? q.options!['ABCD'.indexOf(v)] : ''}</span></button>;
+      }} /></>, cards((q) => <>{stem(q)}{radio(q, lettered(q.options!))}</>));
+    case 'open-cloze':
+      return <div className="mx-auto max-w-3xl">{head}<Passage id={part.id} text={part.text!} {...passage} className="leading-loose" renderGap={(n) => typed(byN.get(n)!, 'w-28', 30)} />{notes}</div>;
+    case 'word-formation':
+      return <div className="mx-auto max-w-3xl">{head}<Passage id={part.id} text={part.text!} {...passage} renderGap={(n) => {
+        const q = byN.get(n)!;
+        return <>{typed(q, 'w-36', 40)}{isActive(q) && <strong className="ml-1 text-sm tracking-wide">{q.word}</strong>}</>;
+      }} />{notes}</div>;
+    case 'sentence-completion':
+      return <div className="mx-auto max-w-3xl">{head}<Passage id={part.id} text={part.text!} {...passage} renderGap={(n) => typed(byN.get(n)!, 'w-44', 60)} />{notes}</div>;
+    case 'transformation':
+      return <div className="mx-auto max-w-3xl">{head}{cards((q) => <>
+        {stem(q, q.lead)}
+        <p className="mb-2 font-bold tracking-wide">{q.keyword}</p>
+        <p className="leading-loose">{q.before} <input data-q={q.id} aria-label={`Question ${q.n}`} className={`field w-full sm:w-80 ${tone(q)}`} value={values[q.id] ?? ''} maxLength={90} readOnly={disabled || !!results[q.id]} autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false}
+          onFocus={() => onFocus?.(q.id)} onChange={(e) => onChange(q.id, e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && onCheck && !results[q.id] && values[q.id]?.trim()) onCheck(q.id); }} /> {q.after}</p>
+        {!results[q.id] && <div className="mt-2 flex items-center gap-3"><span className={`num text-sm ${countExamWords(values[q.id] ?? '') > 6 ? 'text-bad' : 'muted'}`}>{countExamWords(values[q.id] ?? '')} {countExamWords(values[q.id] ?? '') === 1 ? 'word' : 'words'} (3 to 6 allowed)</span>
+          {onCheck && !!values[q.id]?.trim() && <button type="button" className="btn btn-main btn-small" onClick={() => onCheck(q.id)}>Check</button>}</div>}
+      </>)}</div>;
+    case 'reading-mc':
+      return two(<>{head}<Passage id={part.id} text={part.text!} {...passage} /></>, cards((q) => <>{stem(q, q.stem)}{radio(q, lettered(q.options!))}</>));
+    case 'cross-text':
+    case 'multiple-matching':
+      return two(<>{head}{part.sections!.map((s) => <section key={s.letter} className="mb-5"><h3 className="mb-1 font-semibold">{s.letter}{s.heading ? `  ${s.heading}` : ''}</h3><Passage id={`${part.id}/${s.letter}`} text={s.text} {...passage} /></section>)}</>,
+        <>{part.prompt && <p className="mb-2 px-3 font-semibold">{part.prompt}</p>}{cards((q) => <>{stem(q, q.stem)}{radio(q, part.sections!.map((s) => ({ letter: s.letter, text: '' })), true)}</>)}</>);
+    case 'gapped-text':
+      return two(<>{head}<Passage id={part.id} text={part.text!} {...passage} renderGap={(n) => {
+        const q = byN.get(n)!, v = isActive(q) ? values[q.id] : filled[q.id]?.slice(0, 1), opt = part.options!.find((o) => o.letter === v);
+        return (
+          <span className={`block rounded-lg border-2 border-dashed p-3 ${isActive(q) ? tone(q) : 'border-line'}`}>
+            <span className="num mr-2 font-semibold">{n}</span>
+            {isActive(q) && <select data-q={q.id} aria-label={`Paragraph for gap ${n}`} className="field py-1" value={v ?? ''} disabled={disabled || !!results[q.id]} onFocus={() => onFocus?.(q.id)} onChange={(e) => onChange(q.id, e.target.value)}>
+              <option value="">Choose</option>{part.options!.map((o) => <option key={o.letter} value={o.letter}>{o.letter}</option>)}
+            </select>}
+            {opt && <span className="mt-2 block text-ink">{opt.text}</span>}
+          </span>
+        );
+      }} /></>, <>
+        <ol className="space-y-3">{part.options!.map((o) => {
+          const used = part.questions.filter((q) => values[q.id] === o.letter && isActive(q));
+          const target = part.questions.find((q) => q.id === current && isActive(q) && !results[q.id]);
+          return (
+            <li key={o.letter} className={`rounded-lg border border-line p-3 ${used.length ? 'bg-sunken' : ''}`}>
+              <div className="mb-1 flex items-center justify-between gap-2"><span className="font-semibold">{o.letter}{used.length > 0 && <span className="muted num ml-2 text-sm font-normal">in gap {used.map((q) => q.n).join(', ')}</span>}</span>
+                {target && !disabled && <button type="button" className="btn btn-small" onClick={() => onChange(target.id, o.letter)}>Put in gap {target.n}</button>}</div>
+              <Passage id={`${part.id}/${o.letter}`} text={o.text} {...passage} evidence={[]} />
+            </li>
+          );
+        })}</ol>{notes}</>);
+    case 'listening-mc':
+      return <div className="mx-auto max-w-3xl">{head}<ol className="space-y-3">{shown.map((q) => {
+        const i = part.questions.indexOf(q), context = part.contexts?.[Math.floor(i / 2)];
+        const first = shown.find((x) => Math.floor(part.questions.indexOf(x) / 2) === Math.floor(i / 2)) === q;
+        return <FragmentCard key={q.id} title={context && first ? { extract: Math.floor(i / 2) + 1, text: context } : undefined}>{card(q, <>{stem(q, q.stem)}{radio(q, lettered(q.options!))}</>)}</FragmentCard>;
+      })}</ol></div>;
+    case 'listening-matching':
+      return <div className="mx-auto grid max-w-6xl gap-6 md:grid-cols-2"><div className="md:col-span-2">{head}</div>{part.tasks!.map((task, i) => (
+        <section key={i}><h3 className="mb-2 font-semibold">Task {i ? 'two' : 'one'}: {task.prompt}</h3>
+          <ul className="mb-3 rounded-lg bg-sunken p-3">{lettered(task.options).map((o) => <li key={o.letter}><span className="mr-2 font-semibold">{o.letter}</span>{o.text}</li>)}</ul>
+          <ol className="space-y-2">{task.questions.map((n) => byN.get(n)!).filter(isActive).map((q) => card(q, (
+            <label className="flex items-center gap-3"><span className="num font-semibold">{q.n}</span><span>Speaker {task.questions.indexOf(q.n) + 1}</span>
+              <select data-q={q.id} className={`field ml-auto min-h-11 min-w-20 ${tone(q)}`} value={values[q.id] ?? ''} disabled={disabled || !!results[q.id]} onFocus={() => onFocus?.(q.id)} onChange={(e) => onChange(q.id, e.target.value)}>
+                <option value="">Choose</option>{lettered(task.options).map((o) => <option key={o.letter} value={o.letter}>{o.letter}</option>)}
+              </select></label>
+          )))}</ol></section>
+      ))}</div>;
+    case 'grammar': {
+      const bank = part.bank && <p className="mb-4 rounded-lg bg-sunken p-3">{part.bank.join('  ·  ')}</p>;
+      if (part.text && part.questions.some((q) => q.options)) return two(<>{head}<Passage id={part.id} text={part.text} {...passage} renderGap={(n) => {
+        const q = byN.get(n)!;
+        return isActive(q) ? <button type="button" onClick={() => onFocus?.(q.id)} className={`mx-0.5 inline-flex min-h-7 min-w-24 gap-1.5 rounded border px-2 ${tone(q)}`}><span className="num text-sm font-semibold">{n}</span>{values[q.id]}</button> : <Context n={n} value={filled[q.id]} />;
+      }} /></>, cards((q) => <>{stem(q)}{pills(q)}</>));
+      return <div className="mx-auto max-w-3xl">{head}{bank}{part.text && <div className="mb-4 rounded-lg bg-sunken p-4"><Passage id={part.id} text={part.text} {...passage} renderGap={(n) => typed(byN.get(n)!, 'w-44', 120)} /></div>}
+        {cards((q) => <>
+          <div className="mb-2 flex gap-2"><span className="num font-semibold">{q.n}</span><div className="space-y-1">{q.prompt!.split('\n').map((l, i) => <p key={i}><Rich text={l} /></p>)}{q.hint && <p className="muted text-sm">{q.hint}</p>}</div></div>
+          {q.options ? pills(q) : !part.text?.includes(`{${q.n}}`) && (
+            <div className="flex flex-wrap items-center gap-2"><input data-q={q.id} aria-label={`Question ${q.n}`} className={`field min-h-11 w-full flex-1 ${tone(q)}`} value={values[q.id] ?? ''} maxLength={300} readOnly={disabled || !!results[q.id]} autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false}
+              onFocus={() => onFocus?.(q.id)} onChange={(e) => onChange(q.id, e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && onCheck && !results[q.id] && values[q.id]?.trim()) onCheck(q.id); }} />
+              {onCheck && !results[q.id] && <button type="button" className="btn btn-main" disabled={!values[q.id]?.trim()} onClick={() => onCheck(q.id)}>Check</button>}</div>
+          )}
+        </>)}</div>;
+    }
+  }
+
+  function pills(q: PublicQuestion) {
+    return <div role="radiogroup" aria-label={`Question ${q.n}`} className="flex flex-wrap gap-2">{q.options!.map((o) => {
+      const on = values[q.id] === o, r = results[q.id];
+      return <button key={o} type="button" role="radio" aria-checked={on} data-q={q.id} disabled={disabled || !!r} onFocus={() => onFocus?.(q.id)} onClick={() => onChange(q.id, o)}
+        className={`min-h-11 rounded-lg border px-3 disabled:cursor-default disabled:opacity-100 ${r ? (r.answer === o ? 'border-ok bg-ok-soft' : on ? 'border-bad bg-bad-soft' : 'border-line') : on ? 'border-accent bg-accent-soft' : 'border-line hover:bg-sunken'}`}>{o}</button>;
+    })}</div>;
+  }
+}
+
+/** A gap that is not part of the session. */
+const Context = ({ n, value }: { n: string; value?: string }) => <span className="muted mx-0.5 border-b border-line px-1">{value || `(${n})`}</span>;
+const FragmentCard = ({ title, children }: { title?: { extract: number; text: string }; children: ReactNode }) => <>{title && <li className="pt-3"><p className="text-sm font-semibold uppercase tracking-wide">Extract {title.extract}</p><p>{title.text}</p></li>}{children}</>;
+export function Rich({ text }: { text: string }) {
+  return <>{text.split(/(\*\*.+?\*\*|_{3,})/).map((t, i) => (t.startsWith('**') ? <strong key={i}>{t.slice(2, -2)}</strong> : /^_{3,}$/.test(t) ? <span key={i} aria-label="gap" className="mx-0.5 inline-block w-16 border-b-2 border-muted align-baseline" /> : t))}</>;
+}
+
+/** Text and questions side by side with a movable divider; tabs on a phone. */
+function Split({ left, right, pane }: { left: ReactNode; right: ReactNode; pane?: 'text' | 'questions' }) {
+  const [width, setWidth] = useState(52);
+  const box = useRef<HTMLDivElement>(null);
+  const [tab, setTab] = useState<'text' | 'questions'>('text');
+  useEffect(() => { if (pane) setTab(pane); }, [pane]);
+  const move = (x: number) => { const r = box.current!.getBoundingClientRect(); setWidth(Math.min(75, Math.max(25, ((x - r.left) / r.width) * 100))); };
+  return (
+    <>
+      <div className="sticky -top-4 z-10 mb-3 grid grid-cols-2 gap-1 rounded-lg bg-sunken p-1 md:hidden" role="tablist">
+        {(['text', 'questions'] as const).map((t) => <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className={`min-h-10 rounded-md font-semibold ${tab === t ? 'bg-surface shadow-sm' : 'muted'}`}>{t === 'text' ? 'Text' : 'Questions'}</button>)}
+      </div>
+      <div ref={box} className="split md:flex md:h-full md:min-h-0" style={{ ['--left' as string]: `${width}%` }}>
+        <div className={`md:block md:w-[var(--left)] md:shrink-0 md:overflow-y-auto md:pr-4 ${tab === 'text' ? '' : 'hidden'}`}>{left}</div>
+        <div role="separator" aria-orientation="vertical" aria-label="Resize the text" aria-valuenow={Math.round(width)} tabIndex={0} className="hidden w-2 shrink-0 cursor-col-resize touch-none rounded bg-line hover:bg-accent md:block"
+          onPointerDown={(e) => e.currentTarget.setPointerCapture(e.pointerId)} onPointerMove={(e) => e.currentTarget.hasPointerCapture(e.pointerId) && move(e.clientX)}
+          onKeyDown={(e) => { if (e.key === 'ArrowLeft') setWidth((w) => Math.max(25, w - 3)); if (e.key === 'ArrowRight') setWidth((w) => Math.min(75, w + 3)); }} />
+        <div className={`md:block md:min-w-0 md:flex-1 md:overflow-y-auto md:pl-4 ${tab === 'questions' ? '' : 'hidden'}`}>{right}</div>
+      </div>
+    </>
+  );
+}

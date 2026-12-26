@@ -1,0 +1,73 @@
+{
+ "id": "x3",
+ "title": "Extra tasks 3",
+ "kind": "extra",
+ "order": 33,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [],
+ "writing": {
+  "id": "x3-writing",
+  "part1": {
+   "n": "1",
+   "genre": "essay",
+   "prompt": "Your class has listened to a radio programme about how people can lead a more environmentally friendly life. You have made the notes below.\n\nWrite an essay discussing two of the actions in your notes. You should explain which action would make more difference, giving reasons to support your opinion.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+   "notesTitle": "Actions for a greener life:",
+   "notes": [
+    "buying fewer new things",
+    "travelling less by plane",
+    "wasting less food"
+   ],
+   "opinions": [
+    "Things today are not made to be repaired.",
+    "Flying is the only way I can see my family.",
+    "We throw away food without even noticing."
+   ]
+  },
+  "part2": [
+   {
+    "n": "2",
+    "genre": "proposal",
+    "prompt": "The sports and leisure club you belong to is losing members. The committee has asked members for proposals. In your proposal, explain why you think people are leaving, suggest two changes that would attract new members, and say how the club could pay for them.\n\nWrite your proposal."
+   },
+   {
+    "n": "3",
+    "genre": "report",
+    "prompt": "You have spent six months as a volunteer for an organisation that welcomes newcomers to your area. The organisation has asked you for a report. Describe the work you did, assess how useful it was to the newcomers, and recommend improvements for future volunteers.\n\nWrite your report."
+   },
+   {
+    "n": "4",
+    "genre": "letter",
+    "prompt": "You read a newspaper article which claimed that museums are no longer relevant now that everything can be seen online. Write a letter to the editor. Say how far you agree, give examples from your own experience, and suggest what museums could do to attract younger visitors.\n\nWrite your letter."
+   }
+  ]
+ },
+ "speaking": {
+  "id": "x3-speaking",
+  "part1": [
+   "What kind of music do you listen to, and when?",
+   "Do you think you are good at managing your time? Why?",
+   "What is the best piece of advice you have ever received?",
+   "Is there a traditional event in your country that you particularly enjoy? Why?"
+  ],
+  "part2": [],
+  "part3": {
+   "question": "What are the advantages and disadvantages of learning in these ways?",
+   "prompts": [
+    "in a classroom",
+    "from a private teacher",
+    "online",
+    "from friends or family",
+    "by making mistakes"
+   ],
+   "instruction": "Here are some things and a question for you to discuss. First you have some time to look at the task. Now, talk about the advantages and disadvantages of learning in these ways.",
+   "decision": "Now you have about a minute to decide which way of learning is the most effective for adults."
+  },
+  "part4": [
+   "Do you think exams are a good way of measuring what people know? Why?",
+   "Some people say it is never too late to learn something new. Do you agree?",
+   "Should university be free for everyone? Why?",
+   "What can older people learn from younger people?",
+   "Do you think people learn more from success or from failure? Why?"
+  ]
+ }
+}

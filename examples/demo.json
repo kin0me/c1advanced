@@ -1,0 +1,324 @@
+{
+ "id": "demo",
+ "title": "Demo test",
+ "kind": "exam",
+ "order": 1,
+ "notes": "Short original test, written for this repository. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "demo-rue-1",
+   "paper": "rue",
+   "number": 1,
+   "type": "mc-cloze",
+   "title": "The repair café",
+   "text": "On the first Saturday of every month, the library in our town {1} into a workshop. Volunteers with screwdrivers, sewing machines and a great deal of patience help visitors to mend things that would otherwise {2} up in the bin. Nobody pays, but nobody simply drops off a broken toaster either: the owner is expected to sit down and {3} part in the repair.\n\nThe idea has {4} on quickly. What began with three retired engineers now {5} on more than forty helpers, some of them still at school. Not every object can be saved, of course, and the volunteers are careful not to {6} false hopes. Even so, roughly two thirds of the items leave the building in working {7} . For many visitors, however, the real {8} is not the money they save but the conversation they have while the glue dries.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "transfers",
+      "turns",
+      "makes",
+      "becomes"
+     ],
+     "answer": "B",
+     "topics": [
+      "phrasal-verbs",
+      "word-choice"
+     ],
+     "explanation": "‘Turn into’ means to become something different. ‘Become’ is not followed by ‘into’, and ‘make’ and ‘transfer’ would need an object here."
+    },
+    {
+     "n": "2",
+     "options": [
+      "stop",
+      "come",
+      "end",
+      "give"
+     ],
+     "answer": "C",
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘End up’ means to be in a place or situation finally, often without planning it."
+    },
+    {
+     "n": "3",
+     "options": [
+      "take",
+      "make",
+      "have",
+      "hold"
+     ],
+     "answer": "A",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "The fixed phrase is ‘take part in’."
+    },
+    {
+     "n": "4",
+     "options": [
+      "caught",
+      "taken",
+      "gone",
+      "picked"
+     ],
+     "answer": "A",
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Catch on’ means to become popular. ‘Take on’ needs an object."
+    },
+    {
+     "n": "5",
+     "options": [
+      "depends",
+      "bases",
+      "trusts",
+      "holds"
+     ],
+     "answer": "A",
+     "topics": [
+      "prepositions",
+      "word-choice"
+     ],
+     "explanation": "‘Depend on’ means to need. ‘Base’ would have to be passive (‘is based on’), and ‘trust’ takes a direct object."
+    },
+    {
+     "n": "6",
+     "options": [
+      "lift",
+      "raise",
+      "rise",
+      "grow"
+     ],
+     "answer": "B",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "We ‘raise hopes’. ‘Rise’ never takes an object."
+    },
+    {
+     "n": "7",
+     "options": [
+      "order",
+      "way",
+      "form",
+      "shape"
+     ],
+     "answer": "A",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘In working order’ is a fixed phrase that means functioning properly."
+    },
+    {
+     "n": "8",
+     "options": [
+      "advance",
+      "charge",
+      "reward",
+      "award"
+     ],
+     "answer": "C",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "A ‘reward’ is something good that you get from an activity. An ‘award’ is given officially, for example by a jury."
+    }
+   ]
+  },
+  {
+   "id": "demo-rue-2",
+   "paper": "rue",
+   "number": 2,
+   "type": "open-cloze",
+   "title": "Learning to do nothing",
+   "text": "Most of us claim to want more free time, yet as {9} as an empty hour appears, we reach for a screen. Doing nothing, it seems, is a skill, and one {10} many adults have lost.\n\nSome researchers argue that boredom is far {11} useful than we imagine. When the mind has nothing to focus {12} , it starts to wander, and wandering minds make unexpected connections. This may be {13} so many people have their best ideas in the shower. {14} from being a waste of time, a dull afternoon could turn out to be the most productive part of the week.\n\nThe difficulty lies {15} getting started. Try sitting by a window for ten minutes without a phone. You may feel restless at first, but {16} you give up too soon, you will probably notice your thoughts slowing down.",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "soon"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘As soon as’ introduces the moment when something happens."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "that",
+      "which"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "A relative pronoun is needed; it refers to ‘one’ (a skill)."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "more"
+     ],
+     "topics": [
+      "comparison"
+     ],
+     "explanation": "‘Far’ strengthens a comparative: ‘far more useful than’."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "on",
+      "upon"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "The verb is ‘focus on’."
+    },
+    {
+     "n": "13",
+     "answers": [
+      "why"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘This may be why’ introduces a result that is being explained."
+    },
+    {
+     "n": "14",
+     "answers": [
+      "far"
+     ],
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Far from being’ means ‘not at all’, and introduces a contrast."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "in"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘The difficulty lies in’ + -ing is a fixed pattern."
+    },
+    {
+     "n": "16",
+     "answers": [
+      "unless"
+     ],
+     "topics": [
+      "conditionals"
+     ],
+     "explanation": "‘Unless you give up’ means ‘if you do not give up’."
+    }
+   ]
+  },
+  {
+   "id": "demo-rue-4",
+   "paper": "rue",
+   "number": 4,
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "I regret not learning to swim when I was a child.",
+     "keyword": "WISH",
+     "before": "I",
+     "after": "to swim when I was a child.",
+     "key": [
+      "wish (that) I|had learnt/learned"
+     ],
+     "topics": [
+      "wish-unreal"
+     ],
+     "explanation": "‘Wish’ + past perfect expresses regret about the past."
+    },
+    {
+     "n": "26",
+     "lead": "It was not necessary for you to book a table.",
+     "keyword": "NEED",
+     "before": "You",
+     "after": "a table.",
+     "key": [
+      "need not|have booked"
+     ],
+     "topics": [
+      "modals"
+     ],
+     "explanation": "‘Needn’t have’ + past participle: you did it, but it was not necessary."
+    },
+    {
+     "n": "27",
+     "lead": "They postponed the match because of the storm.",
+     "keyword": "PUT",
+     "before": "The match",
+     "after": "the storm.",
+     "key": [
+      "was put off|because of",
+      "was put off|due to",
+      "was put off|by"
+     ],
+     "topics": [
+      "passive",
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Put off’ means ‘postpone’; the object of the active sentence becomes the subject."
+    },
+    {
+     "n": "28",
+     "lead": "Nobody in the team is as reliable as Hannah.",
+     "keyword": "MOST",
+     "before": "Hannah is",
+     "after": "the team.",
+     "key": [
+      "the most reliable|person/member/one in/of",
+      "the most reliable|in/of"
+     ],
+     "topics": [
+      "comparison"
+     ],
+     "explanation": "A negative comparison becomes a superlative."
+    },
+    {
+     "n": "29",
+     "lead": "The hotel was so full that we could not stay there.",
+     "keyword": "ROOM",
+     "before": "There",
+     "after": "in the hotel.",
+     "key": [
+      "was no room|for us",
+      "was not enough room|for us"
+     ],
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Room’ without an article means ‘space’."
+    },
+    {
+     "n": "30",
+     "lead": "The manager said that he had not deleted the file.",
+     "keyword": "DENIED",
+     "before": "The manager",
+     "after": "the file.",
+     "key": [
+      "denied|having deleted",
+      "denied that|he had deleted"
+     ],
+     "topics": [
+      "reporting",
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Deny’ is followed by the -ing form."
+    }
+   ]
+  }
+ ]
+}

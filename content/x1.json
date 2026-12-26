@@ -1,0 +1,73 @@
+{
+ "id": "x1",
+ "title": "Extra tasks 1",
+ "kind": "extra",
+ "order": 31,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [],
+ "writing": {
+  "id": "x1-writing",
+  "part1": {
+   "n": "1",
+   "genre": "essay",
+   "prompt": "Your class has watched a documentary about how cities can reduce traffic. You have made the notes below.\n\nWrite an essay discussing two of the measures in your notes. You should explain which measure would be more effective, giving reasons to support your opinion.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+   "notesTitle": "Ways to reduce traffic in cities:",
+   "notes": [
+    "improving public transport",
+    "charging drivers to enter the centre",
+    "building safe cycle routes"
+   ],
+   "opinions": [
+    "People only leave the car at home if the bus is faster.",
+    "A charge is unfair on people with low incomes.",
+    "Nobody will cycle in winter."
+   ]
+  },
+  "part2": [
+   {
+    "n": "2",
+    "genre": "report",
+    "prompt": "Your college has tested a new system: for one month, half of all lessons took place online. The principal has asked you to write a report. In your report, you should describe how the month was organised, evaluate how well the system worked for students, and make recommendations for the next college year.\n\nWrite your report."
+   },
+   {
+    "n": "3",
+    "genre": "letter",
+    "prompt": "An English friend, Sam, has been offered a well-paid job in a city where they know nobody, and has asked for your opinion. Write a letter to Sam in which you give your opinion on the offer, describe a similar decision that you or someone you know had to make, and suggest how to settle in a new place.\n\nWrite your letter."
+   },
+   {
+    "n": "4",
+    "genre": "review",
+    "prompt": "A website for language learners is collecting reviews of podcasts and online channels in English. Write a review of one that you know. Describe its content and style, explain what learners at an advanced level can gain from it, and say who might not enjoy it.\n\nWrite your review."
+   }
+  ]
+ },
+ "speaking": {
+  "id": "x1-speaking",
+  "part1": [
+   "What do you usually do to relax after a busy day? Why?",
+   "Is there a skill you would like to learn in the next few years? Why?",
+   "How has the place where you live changed in recent years?",
+   "Do you prefer to plan your holidays or to decide at the last minute? Why?"
+  ],
+  "part2": [],
+  "part3": {
+   "question": "How might technology change these areas of life in the future?",
+   "prompts": [
+    "education",
+    "shopping",
+    "health care",
+    "friendship",
+    "travel"
+   ],
+   "instruction": "Here are some things and a question for you to discuss. First you have some time to look at the task. Now, talk about how technology might change these areas of life in the future.",
+   "decision": "Now you have about a minute to decide in which area technology will bring the most benefit."
+  },
+  "part4": [
+   "Do you think people depend too much on their phones? Why?",
+   "Some people say children should learn to write computer programs at school. What is your opinion?",
+   "Is it a problem if fewer people work in shops and banks? Why?",
+   "Do you think that new technology makes people more or less creative? Why?",
+   "Who should be responsible for keeping young people safe online?"
+  ]
+ }
+}

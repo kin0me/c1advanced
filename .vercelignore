@@ -1,0 +1,12 @@
+/material
+/content
+/worker
+/tests
+/scripts
+/.claude
+vitest.config.ts
+.env*
+/.next
+/node_modules
+/examples
+/docs

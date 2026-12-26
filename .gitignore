@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+# Copyrighted source files: never commit
+/material/
+
+# Transcribed from copyrighted books and sample papers: keep out of this public repository
+/content/*
+!/content/x1.json
+!/content/x2.json
+!/content/x3.json
+/.demo/

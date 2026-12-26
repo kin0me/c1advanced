@@ -1,0 +1,73 @@
+{
+ "id": "x2",
+ "title": "Extra tasks 2",
+ "kind": "extra",
+ "order": 32,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [],
+ "writing": {
+  "id": "x2-writing",
+  "part1": {
+   "n": "1",
+   "genre": "essay",
+   "prompt": "Your class has taken part in a panel discussion on how companies can keep their staff happy. You have made the notes below.\n\nWrite an essay discussing two of the methods in your notes. You should explain which method is more important for employers to consider, giving reasons to support your opinion.\n\nYou may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible.",
+   "notesTitle": "How companies can keep their staff happy:",
+   "notes": [
+    "flexible working hours",
+    "opportunities for training",
+    "a pleasant workplace"
+   ],
+   "opinions": [
+    "If I can choose my hours, I don’t need a bigger salary.",
+    "People leave when they stop learning.",
+    "A nice office doesn’t make a boring job interesting."
+   ]
+  },
+  "part2": [
+   {
+    "n": "2",
+    "genre": "proposal",
+    "prompt": "The town where you study has received money to improve one public space for young adults. The town council has invited proposals. In your proposal, describe the space you have chosen and its present problems, suggest how the money should be spent, and explain how the change would benefit the whole community.\n\nWrite your proposal."
+   },
+   {
+    "n": "3",
+    "genre": "email",
+    "prompt": "You recently organised a farewell event for an English-speaking colleague, but the restaurant changed the menu and the room at the last minute. Write an email to the manager of the restaurant. Explain what went wrong, describe the effect it had on the event, and say what you expect the restaurant to do.\n\nWrite your email."
+   },
+   {
+    "n": "4",
+    "genre": "review",
+    "prompt": "An international magazine is publishing reviews of films or series based on real events. Write a review of one you have seen. Say how convincing it was, evaluate the acting or the direction, and explain whether films should always be faithful to what really happened.\n\nWrite your review."
+   }
+  ]
+ },
+ "speaking": {
+  "id": "x2-speaking",
+  "part1": [
+   "What do you like most about the work or studies you do now? Why?",
+   "How do you usually find out what is happening in the world?",
+   "Would you rather live in the country or in a city? Why?",
+   "What makes a good neighbour, in your opinion?"
+  ],
+  "part2": [],
+  "part3": {
+   "question": "Why might these things be important when people choose a job?",
+   "prompts": [
+    "the salary",
+    "the colleagues",
+    "the distance from home",
+    "the chance of promotion",
+    "helping other people"
+   ],
+   "instruction": "Here are some things and a question for you to discuss. First you have some time to look at the task. Now, talk about why these things might be important when people choose a job.",
+   "decision": "Now you have about a minute to decide which two of these matter most to someone starting their career."
+  },
+  "part4": [
+   "Do you think it is better to stay with one employer or to change jobs often? Why?",
+   "Some people believe that working from home is bad for teams. What is your opinion?",
+   "Should everyone do some unpaid work for the community? Why?",
+   "How could schools prepare young people better for working life?",
+   "Do you think people will work fewer hours in the future? Why?"
+  ]
+ }
+}
