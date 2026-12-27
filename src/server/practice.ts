@@ -1,6 +1,8 @@
 import 'server-only';
 import { and, asc, desc, eq, inArray, isNull, lte, sql } from 'drizzle-orm';
 import { answers, getDb, parts, questions, reviews, sessions, tests, writings } from '@/db';
+import { DAILY_TYPES, pickExercises, secondsPer, type Pace } from '@/lib/daily';
+import { localDay } from '@/lib/plan';
 import { PART_NAMES, type Checked } from '@/lib/session';
 import { nextReview } from '@/lib/srs';
 import { TOPICS, type Topic } from '@/lib/topics';
@@ -61,14 +63,29 @@ async function pickByTopic(topics: Topic[], limit: number, maxParts: number, exc
   return picked;
 }
 
-async function freshShortPart(): Promise<string[]> {
+/** Seconds and answers so far, by type of exercise. A long break counts as five minutes at most. */
+async function pace(): Promise<Pace> {
   const db = await getDb();
-  const rows = await db.select({ id: questions.id, partId: questions.partId, seen: sql<boolean>`exists (select 1 from ${answers} where ${answers.questionId} = ${questions.id})` })
-    .from(questions).innerJoin(parts, eq(parts.id, questions.partId)).innerJoin(tests, eq(tests.id, parts.testId))
-    .where(and(eq(tests.reserved, false), eq(tests.kind, 'exam'), inArray(parts.type, ['mc-cloze', 'open-cloze', 'word-formation', 'transformation']))).orderBy(asc(tests.position), asc(parts.number), asc(questions.position));
-  const byPart = Map.groupBy(rows, (r) => r.partId);
-  for (const list of byPart.values()) if (list.every((q) => !q.seen)) return list.map((q) => q.id);
-  return [];
+  const rows = await db.select({ type: parts.type, answers: sql<number>`count(*)::int`, seconds: sql<number>`sum(least(${answers.timeMs}, 300000))::float / 1000` })
+    .from(answers).innerJoin(questions, eq(questions.id, answers.questionId)).innerJoin(parts, eq(parts.id, questions.partId)).where(sql`${answers.timeMs} > 0`).groupBy(parts.type);
+  return Object.fromEntries(rows.map(({ type, ...r }) => [type, r]));
+}
+
+/** Whole exercises for the daily session. Those that share a text with the reviews are left out. */
+async function dailyExercises(reviewed: string[]): Promise<string[]> {
+  const db = await getDb();
+  const [rows, own] = await Promise.all([
+    db.select({ id: questions.id, partId: questions.partId, type: parts.type, lastAt: sql<string | null>`(select max(${answers.createdAt}) from ${answers} where ${answers.questionId} = ${questions.id})` })
+      .from(questions).innerJoin(parts, eq(parts.id, questions.partId)).innerJoin(tests, eq(tests.id, parts.testId))
+      .where(and(eq(tests.reserved, false), inArray(tests.kind, ['exam', 'extra']), inArray(parts.type, DAILY_TYPES))).orderBy(asc(tests.position), asc(parts.number), asc(questions.position)),
+    pace(),
+  ]);
+  const candidates = [...Map.groupBy(rows, (r) => r.partId)].filter(([, list]) => !list.some((q) => reviewed.includes(q.id))).map(([id, list]) => {
+    const times = list.flatMap((q) => (q.lastAt ? [new Date(q.lastAt).getTime()] : []));
+    return { id, type: list[0]!.type, questions: list.map((q) => q.id), answered: times.length, lastAt: times.length ? new Date(Math.max(...times)) : null };
+  });
+  const typeOf = reviewed.length ? await db.select({ type: parts.type }).from(questions).innerJoin(parts, eq(parts.id, questions.partId)).where(inArray(questions.id, reviewed)) : [];
+  return pickExercises(candidates, own, typeOf.reduce((a, r) => a + secondsPer(r.type, own), 0)).flatMap((c) => c.questions);
 }
 
 export async function createPractice(req: PracticeRequest): Promise<string | null> {
@@ -81,19 +98,21 @@ export async function createPractice(req: PracticeRequest): Promise<string | nul
     const [open] = await db.select({ id: sessions.id }).from(sessions).where(and(isNull(sessions.submittedAt), eq(sessions.mode, 'practice'), sql`${sessions.state}->>'part' = ${req.id}`)).orderBy(desc(sessions.startedAt)).limit(1);
     if (open) return open.id;
     ids = (await db.select({ id: questions.id }).from(questions).where(eq(questions.partId, req.id)).orderBy(asc(questions.position))).map((q) => q.id);
-    title = row.test.kind === 'exam' ? `${row.test.title} · Part ${row.part.number}, ${PART_NAMES[row.part.type]}` : `${row.test.title} · ${row.part.title ?? ''}`;
+    title = row.test.kind === 'exam' || row.test.kind === 'extra' ? `${row.test.title} · Part ${row.part.number}, ${PART_NAMES[row.part.type]}` : `${row.test.title} · ${row.part.title ?? ''}`;
     testId = row.test.id;
   } else if (req.kind === 'topic') {
     ids = await pickByTopic([req.topic], 10, 5); title = `Topic: ${TOPICS[req.topic].label}`;
   } else if (req.kind === 'review') {
     ids = await dueReviews(20); title = 'Review of past mistakes'; mode = 'review';
   } else {
-    // About 15 minutes: what is due, then weak topics, then a new short part.
+    // Go on with the session begun today rather than losing half of it.
+    const [open] = await db.select({ id: sessions.id, at: sessions.startedAt }).from(sessions).where(and(isNull(sessions.submittedAt), eq(sessions.mode, 'daily'))).orderBy(desc(sessions.startedAt)).limit(1);
+    if (open && localDay(open.at) === localDay(new Date())) return open.id;
+    // About 15 minutes: what is due, then weak topics, then at least two whole exercises.
     const due = await dueReviews(8);
     const weak = topicStats(await topicEvents()).filter((s) => s.weak).slice(0, 3).map((s) => s.topic);
     const targeted = weak.length ? await pickByTopic(weak, 6, 3, due) : [];
-    const fresh = (await freshShortPart()).filter((id) => !due.includes(id) && !targeted.includes(id));
-    ids = [...due, ...targeted, ...fresh]; title = "Today's session"; mode = 'daily';
+    ids = [...due, ...targeted, ...(await dailyExercises([...due, ...targeted]))]; title = "Today's session"; mode = 'daily';
   }
   if (!ids.length) return null;
   const [created] = await db.insert(sessions).values({ mode, title, testId, questionIds: ids, state: { values: {}, ...(req.kind === 'part' ? { part: req.id } : {}) } }).returning({ id: sessions.id });

@@ -1,0 +1,535 @@
+{
+ "id": "x6",
+ "title": "Original exercises 3",
+ "kind": "extra",
+ "order": 36,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "x6-rue-1",
+   "number": 1,
+   "paper": "rue",
+   "type": "mc-cloze",
+   "title": "A language of whistles",
+   "text": "On La Gomera, one of the smaller Canary Islands, people can hold a conversation from opposite sides of a valley. In a landscape of deep ravines, shouting is of {1} use. Instead, the islanders developed Silbo, a whistled language that {2} each sound of spoken Spanish with a tone. In the right conditions, a message can {3} for several kilometres.\n\nBy the 1980s, however, Silbo was on the {4} of disappearing. Roads and telephones had made it unnecessary, and many young people looked {5} on it as a habit of poor farmers. The authorities {6} to the crisis by making Silbo a compulsory school subject in 1999.\n\nThe measure has {7} off: today, almost all the islanders can understand the language. Visitors may hear it in restaurants, where demonstrations are held, but for the people of La Gomera it is {8} more than a tourist attraction.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "small",
+      "minor",
+      "low",
+      "little"
+     ],
+     "answer": "D",
+     "topics": [
+      "collocations",
+      "determiners"
+     ],
+     "explanation": "‘Of little use’ = not very useful. ‘Use’ is uncountable here, so ‘small’ is wrong."
+    },
+    {
+     "n": "2",
+     "options": [
+      "transfers",
+      "replaces",
+      "displaces",
+      "turns"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Replace A with B’. ‘Turn’ would need ‘into’."
+    },
+    {
+     "n": "3",
+     "options": [
+      "bring",
+      "pass",
+      "carry",
+      "lift"
+     ],
+     "answer": "C",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Carry’ without an object = travel a certain distance, said of sound."
+    },
+    {
+     "n": "4",
+     "options": [
+      "verge",
+      "limit",
+      "border",
+      "margin"
+     ],
+     "answer": "A",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘On the verge of doing something’ = very close to it."
+    },
+    {
+     "n": "5",
+     "options": [
+      "down",
+      "over",
+      "out",
+      "through"
+     ],
+     "answer": "A",
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Look down on something’ = think that it is inferior."
+    },
+    {
+     "n": "6",
+     "options": [
+      "handled",
+      "responded",
+      "addressed",
+      "treated"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Respond to a crisis’. The three other verbs take a direct object, without ‘to’."
+    },
+    {
+     "n": "7",
+     "options": [
+      "set",
+      "gone",
+      "kept",
+      "paid"
+     ],
+     "answer": "D",
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Pay off’ = bring good results."
+    },
+    {
+     "n": "8",
+     "options": [
+      "very",
+      "too",
+      "far",
+      "quite"
+     ],
+     "answer": "C",
+     "topics": [
+      "comparison"
+     ],
+     "explanation": "‘Far’ makes a comparative stronger. ‘Very’, ‘too’ and ‘quite’ cannot stand before ‘more than’ in this sense."
+    }
+   ]
+  },
+  {
+   "id": "x6-rue-2",
+   "number": 2,
+   "paper": "rue",
+   "type": "open-cloze",
+   "title": "The man who named the clouds",
+   "text": "Before 1802, clouds had no agreed names. They were thought {9} as too changeable to be classified, until a young London chemist called Luke Howard proved {10}. Howard, {11} hobby was watching the sky, gave a lecture in {12} he divided clouds into three main families, using Latin terms that are still with us today.\n\n{13} the time he died, in 1864, his system had spread around the world. What made it so successful was {14} only its simplicity but also the fact that scientists everywhere could understand it. Howard never became rich, {15} did he seek fame. Yet poets and painters admired him, and it is largely thanks {16} him that we can look up and describe what we see.",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "of"
+     ],
+     "topics": [
+      "phrasal-verbs",
+      "passive"
+     ],
+     "explanation": "‘Think of A as B’: the preposition stays in the passive."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "otherwise"
+     ],
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Prove otherwise’ = show that the opposite is true."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "whose"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "The hobby belongs to Howard: possessive relative ‘whose’."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "which"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "After a preposition, ‘which’ is needed; ‘that’ is not possible."
+    },
+    {
+     "n": "13",
+     "answers": [
+      "by"
+     ],
+     "topics": [
+      "linkers",
+      "prepositions"
+     ],
+     "explanation": "‘By the time’ + past, with past perfect in the main clause."
+    },
+    {
+     "n": "14",
+     "answers": [
+      "not"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘Not only A but also B’."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "nor"
+     ],
+     "topics": [
+      "inversion",
+      "linkers"
+     ],
+     "explanation": "‘Nor’ + inversion adds a second negative idea: ‘nor did he seek’."
+    },
+    {
+     "n": "16",
+     "answers": [
+      "to"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘Thanks to’ = because of, for something positive."
+    }
+   ]
+  },
+  {
+   "id": "x6-rue-3",
+   "number": 3,
+   "paper": "rue",
+   "type": "word-formation",
+   "title": "Sleep on it",
+   "text": "Students who stay up all night before an exam may be making a serious {17}. Sleep is {18} for memory: while we rest, the brain sorts the experiences of the day and gives greater {19} to those worth keeping. People who are deprived of sleep not only learn less, but are often {20} of how badly they are performing.\n\nShort naps can also be {21}, as long as they do not last much more than half an hour. The {22} of one study were especially striking: volunteers who slept after a language lesson remembered {23} more words than those who had stayed awake. This should not be taken as an {24} to be lazy, but it does suggest that an early night may be the best revision of all.",
+   "questions": [
+    {
+     "n": "17",
+     "word": "JUDGE",
+     "answers": [
+      "misjudgement",
+      "misjudgment"
+     ],
+     "topics": [
+      "wf-noun",
+      "wf-prefix"
+     ],
+     "explanation": "Negative noun: mis- + judgement. Both spellings are accepted."
+    },
+    {
+     "n": "18",
+     "word": "ESSENCE",
+     "answers": [
+      "essential"
+     ],
+     "topics": [
+      "wf-adjective",
+      "spelling"
+     ],
+     "explanation": "Adjective after ‘is’. Note the change from c to t."
+    },
+    {
+     "n": "19",
+     "word": "STRONG",
+     "answers": [
+      "strength"
+     ],
+     "topics": [
+      "wf-noun",
+      "spelling"
+     ],
+     "explanation": "Noun after ‘greater’: strong → strength."
+    },
+    {
+     "n": "20",
+     "word": "AWARE",
+     "answers": [
+      "unaware"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Negative: they do not know how badly they are doing."
+    },
+    {
+     "n": "21",
+     "word": "BENEFIT",
+     "answers": [
+      "beneficial"
+     ],
+     "topics": [
+      "wf-adjective"
+     ],
+     "explanation": "Adjective after ‘be’: benefit → beneficial."
+    },
+    {
+     "n": "22",
+     "word": "FIND",
+     "answers": [
+      "findings"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "‘Findings’ = results of research. Plural, because of ‘were’."
+    },
+    {
+     "n": "23",
+     "word": "CONSIDER",
+     "answers": [
+      "considerably"
+     ],
+     "topics": [
+      "wf-adverb"
+     ],
+     "explanation": "Adverb that makes the comparative ‘more’ stronger. ‘Considerate’ has another meaning."
+    },
+    {
+     "n": "24",
+     "word": "ENCOURAGE",
+     "answers": [
+      "encouragement"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘an’."
+    }
+   ]
+  },
+  {
+   "id": "x6-rue-4",
+   "number": 4,
+   "paper": "rue",
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "I’d prefer you not to mention this to anyone.",
+     "keyword": "RATHER",
+     "before": "I",
+     "after": "this to anyone.",
+     "key": [
+      "would rather you|did not mention"
+     ],
+     "topics": [
+      "wish-unreal"
+     ],
+     "explanation": "‘Would rather’ + another person + past form, for a present or future wish."
+    },
+    {
+     "n": "26",
+     "lead": "The hotel was so expensive that we stayed only one night.",
+     "keyword": "SUCH",
+     "before": "It",
+     "after": "that we stayed only one night.",
+     "key": [
+      "was such|an expensive hotel"
+     ],
+     "topics": [
+      "linkers",
+      "articles"
+     ],
+     "explanation": "‘So’ + adjective, but ‘such a/an’ + adjective + noun."
+    },
+    {
+     "n": "27",
+     "lead": "Sarah didn’t feel like going out last night.",
+     "keyword": "MOOD",
+     "before": "Sarah was",
+     "after": "out last night.",
+     "key": [
+      "not in the mood|to go",
+      "not in the mood|for going"
+     ],
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Be in the mood to do / for doing something’."
+    },
+    {
+     "n": "28",
+     "lead": "Although he had little experience, he got the job.",
+     "keyword": "DESPITE",
+     "before": "He got the job",
+     "after": "experience.",
+     "key": [
+      "despite (his/a)|lack of",
+      "despite (his)|having little"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘Despite’ + noun or -ing form, never a clause."
+    },
+    {
+     "n": "29",
+     "lead": "People believe that the painting was stolen during the war.",
+     "keyword": "HAVE",
+     "before": "The painting is",
+     "after": "during the war.",
+     "key": [
+      "believed/thought to|have been stolen"
+     ],
+     "topics": [
+      "passive",
+      "reporting"
+     ],
+     "explanation": "Passive with a reporting verb. The theft came first: perfect infinitive."
+    },
+    {
+     "n": "30",
+     "lead": "It’s not worth complaining about the service.",
+     "keyword": "POINT",
+     "before": "There",
+     "after": "about the service.",
+     "key": [
+      "is no/little|point (in) complaining",
+      "is not|any/much point (in) complaining"
+     ],
+     "topics": [
+      "fixed-phrases",
+      "gerund-infinitive"
+     ],
+     "explanation": "‘There is no point (in)’ + -ing."
+    }
+   ]
+  },
+  {
+   "id": "x6-rue-5",
+   "paper": "rue",
+   "type": "reading-mc",
+   "number": 5,
+   "title": "The wrong train",
+   "intro": "You are going to read an article by a writer who travelled without a map.",
+   "text": "I have a poor sense of direction, and for most of my life I treated it as a minor disability, something to be managed with apologies and, later, with a telephone. So when an editor asked me to spend three weeks travelling through central Europe without a map of any kind, I assumed she had confused me with somebody else. She had not. ‘Anyone can write about a place they meant to go to,’ she said. I accepted, chiefly because I could not think of an excuse quickly enough.\n\nThe first days were every bit as humiliating as I had feared. I asked the way of people who turned out to be lost themselves. In one town I walked round the same square four times, to the growing delight of two old men on a bench, who by my third appearance had begun to applaud. I filled my notebook with complaints. Reading it now, I notice that it contains scarcely a word about the places I was in; it is all about the places I was failing to reach.\n\nThen, on the sixth day, I boarded the wrong train. I realised my mistake within minutes, but it was an express, and there was nothing to be done for two hours. I remember the precise moment at which I stopped being angry. It was not wisdom. I had simply run out of people to blame. I looked out of the window and, since there was no longer anywhere I was supposed to be, I saw what was there: a woman hanging blue sheets in an orchard, a boy racing the train on a bicycle and losing with great dignity.\n\nI got off at a town whose name I could not pronounce and stayed for four days. It has no famous sights, and I shall not pretend that I discovered a hidden gem; travel writers discover far too many of those. The bread was dull and the river was brown. But because I had no idea what I was meant to admire, I was obliged to make up my own mind about everything, and I found that this was a muscle I had not used for years. I learned that I care little for cathedrals and a great deal for railway stations, hardware shops and the way people greet their dogs.\n\nIt would be easy to conclude that we should all throw away our phones. I distrust that sort of advice, which generally comes from people who have never had to find a hospital at night. A map is a wonderful thing. What I object to is the habit that comes with it, of treating the space between two points as an inconvenience. When a blue dot tells us exactly where we are, we tend to stop asking the question.\n\nI have been home for a year now, and my sense of direction is as bad as ever. What has changed is how I behave once I am lost. I used to walk faster, as though speed might make up for ignorance. These days I slow down. Last week, on my way to the dentist, in the city where I have lived for thirty years, I turned left instead of right and came upon a tiny workshop where a man was mending an accordion. I arrived twenty-five minutes late. My dentist, who knows me well, had told me to come half an hour before she actually needed me.",
+   "questions": [
+    {
+     "n": "31",
+     "stem": "Why did the writer agree to make the journey?",
+     "options": [
+      "It seemed a good way to overcome a weakness.",
+      "The editor’s confidence was flattering.",
+      "The editor’s idea had been misunderstood.",
+      "No reason for refusing came to mind in time."
+     ],
+     "topics": [
+      "r-detail",
+      "r-paraphrase"
+     ],
+     "explanation": "‘Could not think of an excuse quickly enough’ = no reason for refusing came to mind in time. The writer first thought the editor had the wrong person, which is a different point.",
+     "evidence": "chiefly because I could not think of an excuse quickly enough",
+     "answer": "D"
+    },
+    {
+     "n": "32",
+     "stem": "What strikes the writer about the notes made in the first few days?",
+     "options": [
+      "They are unfair to the local people.",
+      "They show a mind fixed on getting somewhere else.",
+      "They are more amusing than they were meant to be.",
+      "They describe the places in too much detail."
+     ],
+     "topics": [
+      "r-inference"
+     ],
+     "explanation": "The notes are ‘all about the places I was failing to reach’. They contain hardly anything about the real places, so ‘too much detail’ is the opposite.",
+     "evidence": "it is all about the places I was failing to reach",
+     "answer": "B"
+    },
+    {
+     "n": "33",
+     "stem": "What does the writer say about the change of mood on the train?",
+     "options": [
+      "It was the result of careful reflection.",
+      "It was brought about by other passengers.",
+      "It happened for want of any alternative.",
+      "It came as soon as the mistake was discovered."
+     ],
+     "topics": [
+      "r-attitude"
+     ],
+     "explanation": "‘It was not wisdom. I had simply run out of people to blame’: anger had nowhere left to go.",
+     "evidence": "I had simply run out of people to blame",
+     "answer": "C"
+    },
+    {
+     "n": "34",
+     "stem": "What point does the writer make about the town in the fourth paragraph?",
+     "options": [
+      "Having no expectations led to independent judgement.",
+      "It deserves to be better known.",
+      "Its ordinariness was a disappointment.",
+      "Other travel writers had misrepresented it."
+     ],
+     "topics": [
+      "r-purpose"
+     ],
+     "explanation": "Not knowing ‘what I was meant to admire’ obliged the writer to form an opinion alone. The writer refuses to call the town ‘a hidden gem’.",
+     "evidence": "I was obliged to make up my own mind about everything",
+     "answer": "A"
+    },
+    {
+     "n": "35",
+     "stem": "What is the writer’s attitude to maps in the fifth paragraph?",
+     "options": [
+      "They are useful, but they can make us ignore what lies on the way.",
+      "They should be used only in an emergency.",
+      "They are less accurate than people believe.",
+      "They have made people more anxious about getting lost."
+     ],
+     "topics": [
+      "r-attitude"
+     ],
+     "explanation": "‘A map is a wonderful thing’, but it brings the habit of treating the space between two points as an inconvenience.",
+     "evidence": "treating the space between two points as an inconvenience",
+     "answer": "A"
+    },
+    {
+     "n": "36",
+     "stem": "The story about the dentist shows that the writer",
+     "options": [
+      "has finally learned to plan ahead.",
+      "still gets lost but now reacts differently.",
+      "regrets wasting other people’s time.",
+      "finds home less interesting than foreign places."
+     ],
+     "topics": [
+      "r-purpose",
+      "r-inference"
+     ],
+     "explanation": "It is an example of ‘how I behave once I am lost’. It is the dentist who plans ahead.",
+     "evidence": "What has changed is how I behave once I am lost",
+     "answer": "B"
+    }
+   ]
+  }
+ ]
+}

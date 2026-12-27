@@ -1,0 +1,498 @@
+{
+ "id": "x11",
+ "title": "Original exercises 8",
+ "kind": "extra",
+ "order": 41,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "x11-rue-1",
+   "number": 1,
+   "paper": "rue",
+   "type": "mc-cloze",
+   "title": "The rise of the repair café",
+   "text": "When a toaster breaks, most of us throw it away without a second {1}. Repair cafés, the first of which opened in Amsterdam in 2009, aim to {2} this attitude. Visitors bring broken items and, with the help of skilled volunteers, learn to put them {3}. The service is free of {4}, although donations are welcome.\n\nNot everything can be fixed. Some products are made in such a way that they cannot be opened, and spare parts may be in short {5}. Even so, volunteers say that the greatest {6} of the cafés is social. Neighbours who have never met before find themselves {7} in conversation over a broken lamp. The movement has spread to many other countries, and it shows no {8} of slowing down.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "thought",
+      "idea",
+      "mind",
+      "view"
+     ],
+     "answer": "A",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Without a second thought’ = without thinking about it."
+    },
+    {
+     "n": "2",
+     "options": [
+      "compete",
+      "challenge",
+      "argue",
+      "object"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Challenge an attitude’ = question it. The other verbs need a preposition."
+    },
+    {
+     "n": "3",
+     "options": [
+      "correct",
+      "proper",
+      "true",
+      "right"
+     ],
+     "answer": "D",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Put something right’ = repair or correct it."
+    },
+    {
+     "n": "4",
+     "options": [
+      "price",
+      "pay",
+      "charge",
+      "bill"
+     ],
+     "answer": "C",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Free of charge’ = without payment."
+    },
+    {
+     "n": "5",
+     "options": [
+      "stock",
+      "store",
+      "offer",
+      "supply"
+     ],
+     "answer": "D",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘In short supply’ = not available in sufficient quantity. Compare ‘out of stock’."
+    },
+    {
+     "n": "6",
+     "options": [
+      "benefit",
+      "profit",
+      "earning",
+      "favour"
+     ],
+     "answer": "A",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Benefit’ = advantage. ‘Profit’ is about money."
+    },
+    {
+     "n": "7",
+     "options": [
+      "entered",
+      "attached",
+      "engaged",
+      "committed"
+     ],
+     "answer": "C",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Engaged in conversation’ = busy talking."
+    },
+    {
+     "n": "8",
+     "options": [
+      "mark",
+      "sign",
+      "clue",
+      "proof"
+     ],
+     "answer": "B",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Show no sign of doing something’."
+    }
+   ]
+  },
+  {
+   "id": "x11-rue-2",
+   "number": 2,
+   "paper": "rue",
+   "type": "open-cloze",
+   "title": "The long way home",
+   "text": "For years, driving to work was something I did {9} thinking. Then my car broke down, and {10} than pay for a taxi, I decided to walk. It took fifty minutes, {11} was half an hour longer than usual, but I arrived in a better mood than I {12} been in for months. I have walked ever {13}.\n\nOf course, there are mornings when it pours {14} rain, and I would be lying {15} I said that I never missed the car. But I have come to know streets that I used to pass at speed. As for the problems of the day, they are as {16} as forgotten by the time I reach my front door.",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "without"
+     ],
+     "topics": [
+      "prepositions",
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Without’ + -ing: automatically."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "rather"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘Rather than’ + infinitive without ‘to’ = instead of doing."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "which"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "‘Which’ refers to the whole idea before the comma. ‘That’ and ‘what’ are not possible."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "had"
+     ],
+     "topics": [
+      "tenses",
+      "auxiliaries"
+     ],
+     "explanation": "Past perfect: the months before that day."
+    },
+    {
+     "n": "13",
+     "answers": [
+      "since"
+     ],
+     "topics": [
+      "linkers",
+      "tenses"
+     ],
+     "explanation": "‘Ever since’ = from then until now, with the present perfect."
+    },
+    {
+     "n": "14",
+     "answers": [
+      "with"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘Pour with rain’ = rain heavily."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "if"
+     ],
+     "topics": [
+      "conditionals"
+     ],
+     "explanation": "Second conditional: ‘I would be lying if I said…’"
+    },
+    {
+     "n": "16",
+     "answers": [
+      "good"
+     ],
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘As good as forgotten’ = almost completely forgotten."
+    }
+   ]
+  },
+  {
+   "id": "x11-rue-3",
+   "number": 3,
+   "paper": "rue",
+   "type": "word-formation",
+   "title": "Robots on the ward",
+   "text": "Robots are becoming a familiar sight in hospitals, although few of them bear any {17} to the machines of science fiction. Most carry out {18} tasks, such as delivering the same meals and medicines day after day, which leaves nurses with more time for their patients.\n\nThe {19} of these machines has not been without problems. Early models were {20} to open doors, and patients complained about the noise. Since then, designers have made {21} improvements.\n\nNobody expects robots to replace human staff. {22}, after all, cannot be programmed, and most patients show a clear {23} for being treated by a person. Used {24}, however, robots can give doctors and nurses what they need most: time.",
+   "questions": [
+    {
+     "n": "17",
+     "word": "RESEMBLE",
+     "answers": [
+      "resemblance"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "‘Bear no / any resemblance to’ = look like."
+    },
+    {
+     "n": "18",
+     "word": "REPEAT",
+     "answers": [
+      "repetitive"
+     ],
+     "topics": [
+      "wf-adjective",
+      "spelling"
+     ],
+     "explanation": "Adjective: the same thing ‘day after day’. ‘Repeated’ would mean that it happened several times; note the spelling, -pet-."
+    },
+    {
+     "n": "19",
+     "word": "INTRODUCE",
+     "answers": [
+      "introduction"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘the’ and before ‘of’."
+    },
+    {
+     "n": "20",
+     "word": "ABLE",
+     "answers": [
+      "unable"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Negative: this was one of the problems. ‘Unable to do’."
+    },
+    {
+     "n": "21",
+     "word": "SUBSTANCE",
+     "answers": [
+      "substantial"
+     ],
+     "topics": [
+      "wf-adjective",
+      "spelling"
+     ],
+     "explanation": "Adjective before ‘improvements’: large. Note the change from c to t."
+    },
+    {
+     "n": "22",
+     "word": "KIND",
+     "answers": [
+      "kindness"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun as subject of ‘cannot be programmed’."
+    },
+    {
+     "n": "23",
+     "word": "PREFER",
+     "answers": [
+      "preference"
+     ],
+     "topics": [
+      "wf-noun",
+      "spelling"
+     ],
+     "explanation": "‘Show a preference for’. One r before -ence."
+    },
+    {
+     "n": "24",
+     "word": "WISE",
+     "answers": [
+      "wisely"
+     ],
+     "topics": [
+      "wf-adverb"
+     ],
+     "explanation": "Adverb after the participle ‘used’. ‘Unwisely’ would not fit the positive result."
+    }
+   ]
+  },
+  {
+   "id": "x11-rue-4",
+   "number": 4,
+   "paper": "rue",
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "I don’t mind what we eat tonight.",
+     "keyword": "MATTER",
+     "before": "It",
+     "after": "me what we eat tonight.",
+     "key": [
+      "does not|matter to"
+     ],
+     "topics": [
+      "fixed-phrases",
+      "prepositions"
+     ],
+     "explanation": "‘It doesn’t matter to somebody’ = they don’t mind."
+    },
+    {
+     "n": "26",
+     "lead": "They made us wait for two hours.",
+     "keyword": "WERE",
+     "before": "We",
+     "after": "for two hours.",
+     "key": [
+      "were made|to wait"
+     ],
+     "topics": [
+      "passive",
+      "gerund-infinitive"
+     ],
+     "explanation": "Active: ‘make somebody do’. Passive: ‘be made to do’."
+    },
+    {
+     "n": "27",
+     "lead": "The teacher said I could leave early.",
+     "keyword": "PERMISSION",
+     "before": "The teacher gave",
+     "after": "leave early.",
+     "key": [
+      "me permission|to",
+      "permission for me|to"
+     ],
+     "topics": [
+      "reporting",
+      "modals"
+     ],
+     "explanation": "‘Give somebody permission to do something’."
+    },
+    {
+     "n": "28",
+     "lead": "If you need any help, please call me.",
+     "keyword": "HESITATE",
+     "before": "Should you need any help, please",
+     "after": "me.",
+     "key": [
+      "do not|hesitate to call/phone/ring/contact"
+     ],
+     "topics": [
+      "gerund-infinitive",
+      "register"
+     ],
+     "explanation": "‘Do not hesitate to’ + infinitive: a polite, formal phrase."
+    },
+    {
+     "n": "29",
+     "lead": "I don’t usually get up at five, so I find it strange.",
+     "keyword": "ACCUSTOMED",
+     "before": "I",
+     "after": "up at five.",
+     "key": [
+      "am not accustomed|to getting"
+     ],
+     "topics": [
+      "gerund-infinitive",
+      "prepositions"
+     ],
+     "explanation": "‘Accustomed to’ + -ing, like ‘used to’: here ‘to’ is a preposition."
+    },
+    {
+     "n": "30",
+     "lead": "He didn’t notice the mistake because he wasn’t concentrating.",
+     "keyword": "BEEN",
+     "before": "If",
+     "after": "he would have noticed the mistake.",
+     "key": [
+      "he had been|concentrating"
+     ],
+     "topics": [
+      "conditionals",
+      "tenses"
+     ],
+     "explanation": "Third conditional, with the continuous form for an activity in progress."
+    }
+   ]
+  },
+  {
+   "id": "x11-rue-6",
+   "paper": "rue",
+   "type": "cross-text",
+   "number": 6,
+   "title": "Competitive sport at school",
+   "intro": "You are going to read four extracts from articles about competitive sport in schools.",
+   "prompt": "Which expert",
+   "sections": [
+    {
+     "letter": "A",
+     "heading": "Helen Farrow",
+     "text": "Children need to find out early that effort is not always rewarded, and a lost match teaches this more gently than life will. For that reason alone, I would make team competitions a compulsory part of every school week; left to choose, the pupils who would gain most are the first to sit out. Critics argue that time spent on the pitch is stolen from the classroom. My own research points the other way: pupils who train regularly concentrate better and obtain higher marks. The habit also lasts. Those who have competed at school are far more likely to be found running or cycling at the age of forty."
+    },
+    {
+     "letter": "B",
+     "heading": "Luis Mendes",
+     "text": "We are often told that defeat builds character. I have watched hundreds of school matches, and what I have seen defeat build is mainly resentment: the weaker children learn that they are weak, and nothing more. Forcing them to take part is therefore hard to justify, and I would like to see competition offered as an option alongside dance, climbing and yoga. Schools should be honest, too, about the price that is paid elsewhere. Training sessions and away matches eat into lessons and homework, and in the schools I have studied, examination results have suffered accordingly."
+    },
+    {
+     "letter": "C",
+     "heading": "Yuki Sato",
+     "text": "Nobody enjoys losing, but learning to shake hands and try again is among the most useful lessons a school can offer. It is a lesson for everyone, not only for the gifted, which is why competitive games belong on the timetable for all pupils, without exception. We should not, however, expect too much from them. It is widely believed that school matches create active adults. The figures do not bear this out. Most people give up team games within a year of leaving school, and many of them never replace them with anything else."
+    },
+    {
+     "letter": "D",
+     "heading": "Grace Whitlock",
+     "text": "As a former coach, I know how much young players can learn from a bad defeat, provided that an adult helps them to make sense of it. What I question is compulsion. A reluctant player learns nothing and spoils the game for the rest. Nor does being made to play lead to a healthier life: the adults I meet who detest exercise almost always blame the sports they were obliged to do at school. Finally, headteachers should keep an eye on the calendar. In a busy season, the best players miss so many classes that their marks inevitably fall."
+    }
+   ],
+   "questions": [
+    {
+     "n": "37",
+     "stem": "has a different opinion from the others on whether losing teaches children something useful?",
+     "answer": "B",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Mendes: defeat builds ‘mainly resentment’. The three others see a useful lesson in it.",
+     "evidence": "what I have seen defeat build is mainly resentment"
+    },
+    {
+     "n": "38",
+     "stem": "shares Sato’s view on whether school sport leads to active adults?",
+     "answer": "D",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Sato: the figures do not show it. Whitlock: it does not ‘lead to a healthier life’. Farrow says the habit lasts, and Mendes does not mention it.",
+     "evidence": "Nor does being made to play lead to a healthier life"
+    },
+    {
+     "n": "39",
+     "stem": "expresses a similar view to Farrow on whether competitive sport should be compulsory?",
+     "answer": "C",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Farrow: ‘a compulsory part of every school week’. Sato: ‘for all pupils, without exception’. Mendes and Whitlock are against compulsion.",
+     "evidence": "competitive games belong on the timetable for all pupils, without exception"
+    },
+    {
+     "n": "40",
+     "stem": "takes a different view from Mendes on the effect of sport on academic results?",
+     "answer": "A",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Mendes: results ‘have suffered’. Farrow: pupils who train ‘obtain higher marks’. Whitlock agrees with Mendes, and Sato does not mention it.",
+     "evidence": "pupils who train regularly concentrate better and obtain higher marks"
+    }
+   ]
+  }
+ ]
+}

@@ -30,7 +30,7 @@ export default async function PracticePage({ params }: { params: Promise<{ id: s
     for (const a of mine) if (active.includes(a.questionId)) results[a.questionId] = check(p, a.questionId, a.value, a);
     const test = titles.find((t) => t.id === p.row.testId)!;
     return {
-      part: toPublic(p), active, source: `${test.title}${test.kind === 'exam' ? `, Part ${p.row.number}` : ''}`,
+      part: toPublic(p), active, source: `${test.title}${test.kind === 'exam' || test.kind === 'extra' ? `, Part ${p.row.number}` : ''}`,
       // Other gaps show their answer only if the question has already been done: no spoilers.
       filled: Object.fromEntries(p.questions.filter((q) => !active.includes(q.id) && seen.has(q.id)).map((q) => [q.id, solution(q.data)])),
       transcript: typeof p.row.body.transcript === 'string' && active.every((q) => results[q]) ? p.row.body.transcript : undefined,

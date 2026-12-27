@@ -1,0 +1,499 @@
+{
+ "id": "x4",
+ "title": "Original exercises 1",
+ "kind": "extra",
+ "order": 34,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "x4-rue-1",
+   "number": 1,
+   "paper": "rue",
+   "type": "mc-cloze",
+   "title": "The quiet power of boredom",
+   "text": "Few of us would admit to enjoying boredom, and most of us go to great {1} to avoid it. The moment a queue forms or a train is delayed, out comes the phone. Yet a growing {2} of research suggests that we may be missing something. In one experiment, volunteers who had been asked to copy numbers from a telephone directory went on to {3} up with far more original ideas than those who had been {4} the tedious task.\n\nPsychologists believe that when the mind is starved of stimulation, it begins to wander, making connections that would otherwise {5} unnoticed. This does not mean that all boredom is beneficial. People who are bored for long periods, particularly at work, are more {6} to make mistakes and to suffer from low mood.\n\nThe trick, it seems, is to {7} a balance: to resist the urge to fill every spare minute, without letting idleness become a way of life. Next time you find yourself with nothing to do, it might be worth leaving the phone in your pocket and seeing where your thoughts {8} you.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "distances",
+      "lengths",
+      "extents",
+      "measures"
+     ],
+     "answer": "B",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Go to great lengths to do something’ = make a big effort. The idiom is always plural."
+    },
+    {
+     "n": "2",
+     "options": [
+      "mass",
+      "bulk",
+      "load",
+      "body"
+     ],
+     "answer": "D",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘A body of research / evidence’ = a large amount of it, collected over time."
+    },
+    {
+     "n": "3",
+     "options": [
+      "come",
+      "put",
+      "make",
+      "bring"
+     ],
+     "answer": "A",
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Come up with an idea’ = think of it. ‘Put up with’ means tolerate."
+    },
+    {
+     "n": "4",
+     "options": [
+      "escaped",
+      "avoided",
+      "spared",
+      "released"
+     ],
+     "answer": "C",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Be spared something’ = not have to go through something unpleasant. ‘Released’ would need ‘from’; ‘escaped’ and ‘avoided’ do not work in this passive."
+    },
+    {
+     "n": "5",
+     "options": [
+      "come",
+      "fall",
+      "go",
+      "turn"
+     ],
+     "answer": "C",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Go unnoticed’ is a fixed combination, like ‘go unpunished’ or ‘go wrong’."
+    },
+    {
+     "n": "6",
+     "options": [
+      "prone",
+      "exposed",
+      "open",
+      "subject"
+     ],
+     "answer": "A",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Prone to do something’ = likely to do something bad. ‘Exposed’, ‘open’ and ‘subject’ take ‘to’ + noun, not an infinitive."
+    },
+    {
+     "n": "7",
+     "options": [
+      "beat",
+      "strike",
+      "win",
+      "touch"
+     ],
+     "answer": "B",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Strike a balance’ = find a good compromise between two things."
+    },
+    {
+     "n": "8",
+     "options": [
+      "fetch",
+      "reach",
+      "pass",
+      "take"
+     ],
+     "answer": "D",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘See where something takes you’ = see where it leads. ‘Reach’ cannot have a person as object here."
+    }
+   ]
+  },
+  {
+   "id": "x4-rue-2",
+   "number": 2,
+   "paper": "rue",
+   "type": "open-cloze",
+   "title": "Learning to cook late in life",
+   "text": "Until last year, the only thing I could cook with any confidence was toast. It was not {9} I lacked interest in food; I had simply never had to prepare it. Then my partner took a job abroad, and I was left to fend {10} myself.\n\nMy first attempts were, to put {11} mildly, disappointing. I followed recipes to the letter, only {12} discover that my sauce had turned to glue. What I had failed to understand was that a recipe is {13} so much a set of orders as a conversation. You have to taste, adjust and, {14} necessary, start again.\n\nGradually, things improved. {15} it not been for a patient neighbour, however, I would probably have given up. She taught me that the best cooks are those {16} mistakes have taught them something. These days, I even invite friends round for dinner, and most of them come back.",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "that",
+      "because"
+     ],
+     "topics": [
+      "linkers",
+      "emphasis"
+     ],
+     "explanation": "‘It was not that…’ rejects a possible reason before the real one is given."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "for"
+     ],
+     "topics": [
+      "prepositions",
+      "fixed-phrases"
+     ],
+     "explanation": "‘Fend for yourself’ = look after yourself without help."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "it"
+     ],
+     "topics": [
+      "fixed-phrases",
+      "pronouns"
+     ],
+     "explanation": "‘To put it mildly’ = to say it in a gentle way. ‘It’ cannot be left out."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "to"
+     ],
+     "topics": [
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Only to discover’: infinitive of result, for a disappointing surprise."
+    },
+    {
+     "n": "13",
+     "answers": [
+      "not"
+     ],
+     "topics": [
+      "comparison"
+     ],
+     "explanation": "‘Not so much A as B’ = B rather than A."
+    },
+    {
+     "n": "14",
+     "answers": [
+      "if",
+      "when",
+      "where"
+     ],
+     "topics": [
+      "conditionals",
+      "linkers"
+     ],
+     "explanation": "‘If necessary’ is short for ‘if it is necessary’. ‘When’ and ‘where’ are also possible."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "had"
+     ],
+     "topics": [
+      "inversion",
+      "conditionals"
+     ],
+     "explanation": "‘Had it not been for…’ = ‘If it had not been for…’: inversion replaces ‘if’."
+    },
+    {
+     "n": "16",
+     "answers": [
+      "whose"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "The mistakes belong to the cooks: possessive relative ‘whose’."
+    }
+   ]
+  },
+  {
+   "id": "x4-rue-3",
+   "number": 3,
+   "paper": "rue",
+   "type": "word-formation",
+   "title": "The return of the night train",
+   "text": "Not long ago, the night train seemed doomed. Cheap flights had made it look slow and {17}, and one operator after another withdrew its services. Today, however, sleeper trains are enjoying a {18} revival across Europe.\n\nThe main reason is {19} concern. Rail travel produces only a fraction of the {20} caused by flying, and a growing number of passengers are {21} to fly when there is an alternative. Convenience also plays a part. Travellers board in one city centre in the evening and wake up in another, saving both time and the cost of {22}.\n\nOperators still face difficulties. Carriages are expensive to build, and timetables require close {23} between national railways. Fares, too, can be {24} high. Even so, few regular passengers would willingly go back to airport queues.",
+   "questions": [
+    {
+     "n": "17",
+     "word": "PRACTICE",
+     "answers": [
+      "impractical"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Adjective next to ‘slow’, with a negative meaning: im- + practical."
+    },
+    {
+     "n": "18",
+     "word": "REMARK",
+     "answers": [
+      "remarkable"
+     ],
+     "topics": [
+      "wf-adjective"
+     ],
+     "explanation": "Adjective before ‘revival’: remarkable = surprising and impressive."
+    },
+    {
+     "n": "19",
+     "word": "ENVIRONMENT",
+     "answers": [
+      "environmental"
+     ],
+     "topics": [
+      "wf-adjective"
+     ],
+     "explanation": "Adjective before ‘concern’."
+    },
+    {
+     "n": "20",
+     "word": "EMIT",
+     "answers": [
+      "emissions"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun: emit → emission. Plural, because it means the gases produced."
+    },
+    {
+     "n": "21",
+     "word": "WILL",
+     "answers": [
+      "unwilling"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Negative: these passengers prefer the alternative. ‘Be unwilling to do’."
+    },
+    {
+     "n": "22",
+     "word": "ACCOMMODATE",
+     "answers": [
+      "accommodation"
+     ],
+     "topics": [
+      "wf-noun",
+      "spelling"
+     ],
+     "explanation": "Uncountable noun. Note the double c and the double m."
+    },
+    {
+     "n": "23",
+     "word": "COOPERATE",
+     "answers": [
+      "cooperation",
+      "co-operation"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after the adjective ‘close’."
+    },
+    {
+     "n": "24",
+     "word": "SURPRISE",
+     "answers": [
+      "surprisingly"
+     ],
+     "topics": [
+      "wf-adverb"
+     ],
+     "explanation": "Adverb that modifies the adjective ‘high’."
+    }
+   ]
+  },
+  {
+   "id": "x4-rue-4",
+   "number": 4,
+   "paper": "rue",
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "I regret not telling my parents about the accident.",
+     "keyword": "WISH",
+     "before": "I",
+     "after": "my parents about the accident.",
+     "key": [
+      "wish (that) I|had told"
+     ],
+     "topics": [
+      "wish-unreal"
+     ],
+     "explanation": "Regret about the past: ‘wish’ + past perfect."
+    },
+    {
+     "n": "26",
+     "lead": "It was wrong of you to borrow the car without asking me.",
+     "keyword": "SHOULD",
+     "before": "You",
+     "after": "the car without asking me.",
+     "key": [
+      "should not|have borrowed"
+     ],
+     "topics": [
+      "modals"
+     ],
+     "explanation": "Criticism of a past action: ‘should not have’ + past participle."
+    },
+    {
+     "n": "27",
+     "lead": "The concert was cancelled because the singer was ill.",
+     "keyword": "ACCOUNT",
+     "before": "The concert was cancelled",
+     "after": "the singer’s illness.",
+     "key": [
+      "on account|of"
+     ],
+     "topics": [
+      "linkers",
+      "fixed-phrases"
+     ],
+     "explanation": "‘On account of’ + noun = because of."
+    },
+    {
+     "n": "28",
+     "lead": "Nobody in the team runs as fast as Maria.",
+     "keyword": "FASTER",
+     "before": "Maria runs",
+     "after": "in the team.",
+     "key": [
+      "faster than|anyone/anybody else"
+     ],
+     "topics": [
+      "comparison"
+     ],
+     "explanation": "Comparative + ‘than anyone else’. ‘Else’ is needed because Maria is in the team too."
+    },
+    {
+     "n": "29",
+     "lead": "They will probably announce the results on Friday.",
+     "keyword": "LIKELY",
+     "before": "The results",
+     "after": "on Friday.",
+     "key": [
+      "are likely|to be announced"
+     ],
+     "topics": [
+      "passive",
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Be likely to’ + passive infinitive, since the results do not announce themselves."
+    },
+    {
+     "n": "30",
+     "lead": "As soon as I got home, the phone rang.",
+     "keyword": "SOONER",
+     "before": "No",
+     "after": "than the phone rang.",
+     "key": [
+      "sooner had I|got/arrived/gotten home"
+     ],
+     "topics": [
+      "inversion",
+      "tenses"
+     ],
+     "explanation": "‘No sooner had I done… than…’: inversion and past perfect."
+    }
+   ]
+  },
+  {
+   "id": "x4-rue-6",
+   "paper": "rue",
+   "type": "cross-text",
+   "number": 6,
+   "title": "Should museums be free?",
+   "intro": "You are going to read four extracts from articles about free admission to museums.",
+   "prompt": "Which expert",
+   "sections": [
+    {
+     "letter": "A",
+     "heading": "Elena Reyes",
+     "text": "Supporters of free admission claim that it opens museums to everybody. The evidence I have seen suggests otherwise: numbers rise, but largely because the same educated visitors come more often. What is more, galleries become so crowded that it is hard to stand in front of a painting for more than a few seconds. This is not an argument for leaving museums to the market. A nation’s treasures belong to its citizens, and it is the state that should pay for their upkeep through taxation. There is, however, nothing wrong with asking people to buy a ticket for a temporary show. Such events are costly to organise, and those who are keen to see them can generally afford to pay."
+    },
+    {
+     "letter": "B",
+     "heading": "Nils Lindqvist",
+     "text": "When entrance fees were abolished at the museum where I work, we began to see families who had never set foot in the building before. That alone convinced me that the policy reaches people whom tickets keep away. It must be said that success brought its own problems: the noise and the queues now spoil many people’s visits. Governments, which are quick to boast about our visitor figures, ought to provide the funds we need to cope. Instead, we are encouraged to charge for special exhibitions. I find this regrettable. It creates two classes of visitor: those who see the best the museum has to offer, and those who are politely directed to the permanent collection."
+    },
+    {
+     "letter": "C",
+     "heading": "Abena Osei",
+     "text": "Price is rarely what keeps people out of museums. Those who feel that such places are not meant for them will not change their minds because the door is open, and surveys show that the typical visitor to a free museum looks much like the typical visitor to any other. Directors should also be realistic about money. Politicians’ promises last no longer than the next election, so a museum that depends on wealthy donors and commercial partners is on safer ground than one that waits for a government cheque. Temporary exhibitions are an obvious source of income, and visitors accept that a unique event has its price."
+    },
+    {
+     "letter": "D",
+     "heading": "Paolo Marchetti",
+     "text": "Free entry changes the way we behave in a museum. Nobody feels obliged to see everything in order to get their money’s worth; people drop in for twenty minutes, look closely at two or three objects and leave refreshed. It also changes who comes. In my city, teenagers from the poorest districts now treat the museum as their own. None of this is cheap, and I would be wary of leaving the bill to the state, since budgets can be cut overnight. Museums must learn to earn. Charging for special exhibitions is a sensible way of doing so, provided that the permanent collection remains open to all."
+    }
+   ],
+   "questions": [
+    {
+     "n": "37",
+     "stem": "shares Reyes’s opinion on whether free admission attracts new kinds of visitor?",
+     "answer": "C",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Reyes: the same educated visitors simply come more often. Osei: visitors to free museums look like visitors to any other. Lindqvist and Marchetti have seen new groups arrive.",
+     "evidence": "the typical visitor to a free museum looks much like the typical visitor to any other"
+    },
+    {
+     "n": "38",
+     "stem": "has a different opinion from the others on charging for special exhibitions?",
+     "answer": "B",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Lindqvist finds it ‘regrettable’. Reyes sees ‘nothing wrong’ with it, Osei calls it ‘an obvious source of income’ and Marchetti ‘a sensible way’ to earn.",
+     "evidence": "I find this regrettable"
+    },
+    {
+     "n": "39",
+     "stem": "expresses a similar view to Lindqvist on where museums should get their money?",
+     "answer": "A",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Lindqvist: governments ‘ought to provide the funds’. Reyes: the state should pay. Osei and Marchetti do not trust public money.",
+     "evidence": "it is the state that should pay for their upkeep through taxation"
+    },
+    {
+     "n": "40",
+     "stem": "holds a different view from Reyes on how free entry affects the quality of a visit?",
+     "answer": "D",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Reyes complains about crowds. For Marchetti, people look closely and ‘leave refreshed’. Lindqvist also complains, and Osei does not mention it.",
+     "evidence": "look closely at two or three objects and leave refreshed"
+    }
+   ]
+  }
+ ]
+}

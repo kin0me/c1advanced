@@ -1,0 +1,510 @@
+{
+ "id": "x10",
+ "title": "Original exercises 7",
+ "kind": "extra",
+ "order": 40,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "x10-rue-1",
+   "number": 1,
+   "paper": "rue",
+   "type": "mc-cloze",
+   "title": "Stuck in your head",
+   "text": "Almost everyone has had the experience of a tune going round and round in their head. Known as earworms, such tunes tend to {1} without warning and can be difficult to get {2} of. When researchers asked volunteers to {3} a record of theirs, they found that the most persistent songs had a fast beat and a simple melody. {4} is important too: the more often we have heard a song, the more likely it is to come back.\n\nEarworms usually appear when the mind is not fully {5}, for example during a walk or a shower. Trying to block them out is likely to {6} the opposite effect. Some experts suggest chewing gum, which seems to {7} with our ability to imagine sounds. In any {8}, the phenomenon is harmless, and most earworms fade within a day.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "beat",
+      "knock",
+      "crash",
+      "strike"
+     ],
+     "answer": "D",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Strike without warning’ = happen suddenly."
+    },
+    {
+     "n": "2",
+     "options": [
+      "free",
+      "clear",
+      "rid",
+      "loose"
+     ],
+     "answer": "C",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Get rid of something’ = remove it."
+    },
+    {
+     "n": "3",
+     "options": [
+      "keep",
+      "hold",
+      "save",
+      "have"
+     ],
+     "answer": "A",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Keep a record of something’ = write it down regularly."
+    },
+    {
+     "n": "4",
+     "options": [
+      "Exhibition",
+      "Exposure",
+      "Display",
+      "Disclosure"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Exposure’ = coming into contact with something. The sentence after the colon explains it."
+    },
+    {
+     "n": "5",
+     "options": [
+      "occupied",
+      "inhabited",
+      "crowded",
+      "packed"
+     ],
+     "answer": "A",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Occupied’ = busy, also for the mind. ‘Inhabited’ is only for places."
+    },
+    {
+     "n": "6",
+     "options": [
+      "make",
+      "do",
+      "have",
+      "take"
+     ],
+     "answer": "C",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Have an effect’. ‘Make an effect’ is a common mistake."
+    },
+    {
+     "n": "7",
+     "options": [
+      "interrupt",
+      "interfere",
+      "disturb",
+      "prevent"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Interfere with something’. The other verbs take a direct object, without ‘with’."
+    },
+    {
+     "n": "8",
+     "options": [
+      "way",
+      "matter",
+      "fact",
+      "case"
+     ],
+     "answer": "D",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘In any case’ = whatever the situation is."
+    }
+   ]
+  },
+  {
+   "id": "x10-rue-2",
+   "number": 2,
+   "paper": "rue",
+   "type": "open-cloze",
+   "title": "The notebook on the bench",
+   "text": "It started {9} a notebook left on a park bench. On the first page, {10} had written: ‘Tell me about your day.’ Within a week, the book was full, and its owner, a nurse called Ellen, had {11} choice but to buy another. Since then, well {12} three hundred strangers have filled her pages. Some write a single line; others go {13} for several pages.\n\nEllen never tries to find out who the writers are, {14} tempting it may be. ‘People are honest precisely {15} they know that nobody is going to answer,’ she says. Publishers have shown an interest, but she has turned {16} every offer, believing that the stories belong to the people who wrote them.",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "with"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘Start with something’ = have it as the first element."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "someone",
+      "somebody"
+     ],
+     "topics": [
+      "pronouns"
+     ],
+     "explanation": "An unknown person in a positive sentence."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "no",
+      "little"
+     ],
+     "topics": [
+      "fixed-phrases",
+      "determiners"
+     ],
+     "explanation": "‘Have no choice but to do something’ = be forced to do it."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "over"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘Well over three hundred’ = many more than 300."
+    },
+    {
+     "n": "13",
+     "answers": [
+      "on"
+     ],
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Go on’ = continue."
+    },
+    {
+     "n": "14",
+     "answers": [
+      "however"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘However’ + adjective + subject + ‘may be’ = no matter how."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "because"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘Precisely because’ = exactly for this reason."
+    },
+    {
+     "n": "16",
+     "answers": [
+      "down"
+     ],
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Turn down an offer’ = refuse it."
+    }
+   ]
+  },
+  {
+   "id": "x10-rue-3",
+   "number": 3,
+   "paper": "rue",
+   "type": "word-formation",
+   "title": "Saving the Regal",
+   "text": "The Regal cinema had stood empty for so long that its {17} seemed certain. What saved it was the {18} of a small group of residents, none of whom had any {19} experience of running a business. They wrote letters, organised events and, after lengthy {20}, persuaded the council to sell them the building for the {21} price of one pound.\n\nRestoring it has been {22} expensive, but the original ceiling, hidden for years under layers of paint, is now a major {23}. The cinema shows films that the big chains reject as {24}, and yet it is full almost every night.",
+   "questions": [
+    {
+     "n": "17",
+     "word": "DEMOLISH",
+     "answers": [
+      "demolition"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘its’: demolish → demolition."
+    },
+    {
+     "n": "18",
+     "word": "DETERMINE",
+     "answers": [
+      "determination"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘the’: strong will."
+    },
+    {
+     "n": "19",
+     "word": "PROFESSION",
+     "answers": [
+      "professional"
+     ],
+     "topics": [
+      "wf-adjective",
+      "spelling"
+     ],
+     "explanation": "Adjective before ‘experience’. One f, double s."
+    },
+    {
+     "n": "20",
+     "word": "NEGOTIATE",
+     "answers": [
+      "negotiations",
+      "negotiation"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘lengthy’. The plural is usual for such talks."
+    },
+    {
+     "n": "21",
+     "word": "SYMBOL",
+     "answers": [
+      "symbolic"
+     ],
+     "topics": [
+      "wf-adjective"
+     ],
+     "explanation": "Adjective: the price has a meaning, not a real value."
+    },
+    {
+     "n": "22",
+     "word": "ORDINARY",
+     "answers": [
+      "extraordinarily"
+     ],
+     "topics": [
+      "wf-adverb",
+      "wf-prefix"
+     ],
+     "explanation": "Adverb that makes ‘expensive’ stronger: extra- + ordinary + -ly."
+    },
+    {
+     "n": "23",
+     "word": "ATTRACT",
+     "answers": [
+      "attraction"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘a major’: something people come to see."
+    },
+    {
+     "n": "24",
+     "word": "PROFIT",
+     "answers": [
+      "unprofitable"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Negative: the chains reject these films because they bring in no money."
+    }
+   ]
+  },
+  {
+   "id": "x10-rue-4",
+   "number": 4,
+   "paper": "rue",
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "Please don’t smoke in here.",
+     "keyword": "MIND",
+     "before": "Would",
+     "after": "in here?",
+     "key": [
+      "you mind|not smoking"
+     ],
+     "topics": [
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Would you mind’ + -ing; ‘not’ goes before the -ing form."
+    },
+    {
+     "n": "26",
+     "lead": "My brother is too young to drive.",
+     "keyword": "OLD",
+     "before": "My brother",
+     "after": "to drive.",
+     "key": [
+      "is not|old enough"
+     ],
+     "topics": [
+      "comparison",
+      "word-order"
+     ],
+     "explanation": "‘Enough’ comes after the adjective."
+    },
+    {
+     "n": "27",
+     "lead": "Perhaps I left my keys in the office.",
+     "keyword": "MIGHT",
+     "before": "I",
+     "after": "my keys in the office.",
+     "key": [
+      "might have|left"
+     ],
+     "topics": [
+      "modals"
+     ],
+     "explanation": "Possibility about the past: ‘might have’ + past participle."
+    },
+    {
+     "n": "28",
+     "lead": "She had no intention of selling the house.",
+     "keyword": "INTEND",
+     "before": "She",
+     "after": "the house.",
+     "key": [
+      "did not|intend to sell",
+      "did not|intend selling"
+     ],
+     "topics": [
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Intention of doing’, but ‘intend to do’. ‘Intend doing’ is also accepted."
+    },
+    {
+     "n": "29",
+     "lead": "We had to cancel the picnic because of the bad weather.",
+     "keyword": "CALL",
+     "before": "The bad weather forced",
+     "after": "the picnic.",
+     "key": [
+      "us to|call off"
+     ],
+     "topics": [
+      "phrasal-verbs",
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Force somebody to do’; ‘call off’ = cancel."
+    },
+    {
+     "n": "30",
+     "lead": "This is the first time I have eaten oysters.",
+     "keyword": "NEVER",
+     "before": "I",
+     "after": "before.",
+     "key": [
+      "have never|eaten/had/tried oysters"
+     ],
+     "topics": [
+      "tenses"
+     ],
+     "explanation": "‘The first time’ + present perfect = ‘have never… before’."
+    }
+   ]
+  },
+  {
+   "id": "x10-rue-7",
+   "paper": "rue",
+   "type": "gapped-text",
+   "number": 7,
+   "title": "The village that moved",
+   "intro": "You are going to read an article about a village that had to make way for a mine.",
+   "text": "When the engineers first told the people of Halden that their village would have to move, nobody believed them. The mine had been growing beneath the hills for a century, and cracks had begun to appear in the school playground. Even so, a village was not a piece of furniture.\n\n{41}\n\nThere was a good reason for such confidence. On paper, everything had been thought of. Each family would receive a new house of the same size, five kilometres to the east, and the mining company would pay for it all.\n\n{42}\n\nHer concern was shared by many of the older residents. They had nothing against larger kitchens and better heating. What worried them was the loss of things that did not appear on any list.\n\n{43}\n\nThat box now stands in the entrance hall of the new school, and it is opened once a year. Children take out the objects one by one and ask their grandparents to explain them.\n\n{44}\n\nThat journey took two days, although the distance could be walked in little more than an hour. The building travelled at the pace of a snail, on a platform with more than two hundred wheels, while the whole population followed on foot.\n\n{45}\n\nThose first winters were the hardest. The houses were warm and the streets were straight, but people kept getting lost in them. Neighbours who had chatted over the same fence for decades now lived at opposite ends of the settlement.\n\n{46}\n\nSmall changes such as these have made a difference. Nobody would claim that the new Halden is the same place as the old one, and some families have left. But last spring, for the first time, a child who was born here asked Berit Aune what the old village had been like. ‘Come to the school,’ she told him, ‘and I’ll show you.’",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Not everything would fit into a container, of course. The wooden church, built in 1890, was the one building that the villagers refused to see copied. After long discussions, it was agreed that it would be lifted from its foundations and taken to the new site in one piece."
+    },
+    {
+     "letter": "B",
+     "text": "One item, however, was missing from the plans. At the first public meeting, a retired teacher named Berit Aune stood up and asked where the new village would keep its memories. Some people laughed. She did not."
+    },
+    {
+     "letter": "C",
+     "text": "Other villages in the region have followed the story with interest. Several of them lie close to the same mine, and their inhabitants know that they may one day receive a similar visit from the engineers."
+    },
+    {
+     "letter": "D",
+     "text": "It was the young who found an answer. A group of teenagers put benches at the corners where people used to lose their way, and painted each street sign in the colour of a house that had stood in the old village. Someone organised a weekly supper, to which everybody brought a chair."
+    },
+    {
+     "letter": "E",
+     "text": "The company’s representatives, on the other hand, saw no difficulty at all. They arrived with models, maps and coffee, and promised that the whole operation would be finished within four years."
+    },
+    {
+     "letter": "F",
+     "text": "Once the church was standing in its new position, many assumed that the worst was over. The celebrations lasted until morning. It was only when the visitors and the television crews had gone home that the villagers discovered how much they still had to get used to."
+    },
+    {
+     "letter": "G",
+     "text": "She therefore invited every household to bring along something that it could not bear to leave behind. A carpenter made a large wooden box, and within a month it was full of door handles, photographs, a jar of soil and a bus timetable from 1962."
+    }
+   ],
+   "questions": [
+    {
+     "n": "41",
+     "answer": "E",
+     "topics": [
+      "r-cohesion"
+     ],
+     "explanation": "‘On the other hand’ contrasts with the villagers who did not believe it; ‘such confidence’ refers to the company’s promise."
+    },
+    {
+     "n": "42",
+     "answer": "B",
+     "topics": [
+      "r-cohesion"
+     ],
+     "explanation": "‘Missing from the plans’ follows ‘on paper, everything had been thought of’. ‘Her concern’ needs a woman: Berit Aune."
+    },
+    {
+     "n": "43",
+     "answer": "G",
+     "topics": [
+      "r-cohesion"
+     ],
+     "explanation": "‘Therefore’ gives the answer to the lost things, and ‘That box’ in the next paragraph refers to the wooden box."
+    },
+    {
+     "n": "44",
+     "answer": "A",
+     "topics": [
+      "r-cohesion"
+     ],
+     "explanation": "‘Not everything would fit into a container’ takes up the box; ‘That journey’ refers to moving the church."
+    },
+    {
+     "n": "45",
+     "answer": "F",
+     "topics": [
+      "r-cohesion"
+     ],
+     "explanation": "‘Once the church was standing in its new position’ follows the journey; ‘Those first winters’ continues what they had to get used to."
+    },
+    {
+     "n": "46",
+     "answer": "D",
+     "topics": [
+      "r-cohesion"
+     ],
+     "explanation": "The benches and signs solve the problem of getting lost; ‘Small changes such as these’ refers to them."
+    }
+   ]
+  }
+ ]
+}

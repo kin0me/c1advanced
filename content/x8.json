@@ -1,0 +1,555 @@
+{
+ "id": "x8",
+ "title": "Original exercises 5",
+ "kind": "extra",
+ "order": 38,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "x8-rue-1",
+   "number": 1,
+   "paper": "rue",
+   "type": "mc-cloze",
+   "title": "The story of the handshake",
+   "text": "Nobody can say with {1} when people first shook hands, but the custom {2} back at least to ancient Greece. According to one popular theory, an open right hand was meant to show that a stranger {3} no threat.\n\nWhatever its origin, the gesture {4} a surprising amount of information. A firm grip is widely {5} as a sign of confidence, while a weak one may create a poor first {6}. Customs vary, of course. In some countries, colleagues shake hands every morning; in others, the handshake is {7} for formal occasions.\n\nFrom time to time, health experts call for the habit to be dropped altogether, since hands carry germs. So far, however, it has {8} the test of time, and it is hard to imagine an important agreement without one.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "truth",
+      "trust",
+      "certainty",
+      "proof"
+     ],
+     "answer": "C",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Say with certainty’ = be sure when you say it."
+    },
+    {
+     "n": "2",
+     "options": [
+      "times",
+      "ages",
+      "counts",
+      "dates"
+     ],
+     "answer": "D",
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Date back to’ = have existed since."
+    },
+    {
+     "n": "3",
+     "options": [
+      "posed",
+      "put",
+      "set",
+      "laid"
+     ],
+     "answer": "A",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Pose a threat’ = be a possible danger."
+    },
+    {
+     "n": "4",
+     "options": [
+      "transports",
+      "conveys",
+      "leads",
+      "hands"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Convey information’ = communicate it. ‘Transport’ is for goods and people."
+    },
+    {
+     "n": "5",
+     "options": [
+      "believed",
+      "thought",
+      "supposed",
+      "regarded"
+     ],
+     "answer": "D",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "Only ‘regard’ is followed directly by ‘as’. ‘Thought’ would need ‘of as’ or ‘to be’."
+    },
+    {
+     "n": "6",
+     "options": [
+      "opinion",
+      "impression",
+      "influence",
+      "effect"
+     ],
+     "answer": "B",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Create / make a first impression’."
+    },
+    {
+     "n": "7",
+     "options": [
+      "preserved",
+      "conserved",
+      "reserved",
+      "deserved"
+     ],
+     "answer": "C",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Reserved for’ = kept only for. ‘Preserve’ and ‘conserve’ mean protect from damage."
+    },
+    {
+     "n": "8",
+     "options": [
+      "stood",
+      "held",
+      "beaten",
+      "kept"
+     ],
+     "answer": "A",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Stand the test of time’ = still be good or popular after a long time."
+    }
+   ]
+  },
+  {
+   "id": "x8-rue-2",
+   "number": 2,
+   "paper": "rue",
+   "type": "open-cloze",
+   "title": "Life on a volcano",
+   "text": "From a distance, it is hard to see {9} anyone would choose to live on the slopes of an active volcano. Yet millions of people around the world do. The main attraction is the soil, {10} is exceptionally fertile: farmers can grow several crops a year without having {11} use expensive fertilisers. Then there is tourism, on which {12} and more families depend.\n\nScientists monitor the most dangerous volcanoes day {13} night, and warnings are usually given well {14} advance. Even so, leaving is never easy. An evacuation can last for months, and some farmers return to their fields long before it is safe to {15} so. They are not careless people. They are simply afraid of losing everything they own, and few of them have anywhere {16} to go.",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "why",
+      "how"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "Indirect question about the reason. ‘How’ is also possible: how anyone could want this."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "which"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "Non-defining relative clause after a comma: ‘that’ is not possible."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "to"
+     ],
+     "topics": [
+      "gerund-infinitive",
+      "modals"
+     ],
+     "explanation": "‘Without having to use’: ‘have to’ in the -ing form."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "more"
+     ],
+     "topics": [
+      "comparison",
+      "determiners"
+     ],
+     "explanation": "‘More and more’ = an increasing number of."
+    },
+    {
+     "n": "13",
+     "answers": [
+      "and"
+     ],
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Day and night’ = all the time."
+    },
+    {
+     "n": "14",
+     "answers": [
+      "in"
+     ],
+     "topics": [
+      "prepositions",
+      "fixed-phrases"
+     ],
+     "explanation": "‘In advance’ = before something happens; ‘well’ makes it stronger."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "do"
+     ],
+     "topics": [
+      "auxiliaries"
+     ],
+     "explanation": "‘Do so’ replaces ‘return to their fields’."
+    },
+    {
+     "n": "16",
+     "answers": [
+      "else"
+     ],
+     "topics": [
+      "pronouns"
+     ],
+     "explanation": "‘Anywhere else’ = any other place."
+    }
+   ]
+  },
+  {
+   "id": "x8-rue-3",
+   "number": 3,
+   "paper": "rue",
+   "type": "word-formation",
+   "title": "The art of the apology",
+   "text": "Saying sorry ought to be simple, but an {17} apology can do more harm than good. According to psychologists, an effective apology contains a clear {18} of fault, without excuses. Phrases such as ‘I’m sorry if you were upset’ are {19} annoying, since they suggest that the other person is being {20}.\n\nTiming matters too. An apology that is offered too quickly may look like an attempt to avoid an {21} conversation, whereas a long delay can be taken as a sign of {22}, as if the matter were of no interest to you. Above all, there must be some {23} that the mistake will not be repeated. Without that, even the most beautifully worded apology is {24}.",
+   "questions": [
+    {
+     "n": "17",
+     "word": "SINCERE",
+     "answers": [
+      "insincere"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Negative: it does harm, and ‘an’ needs a vowel."
+    },
+    {
+     "n": "18",
+     "word": "ADMIT",
+     "answers": [
+      "admission"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun: admit → admission. ‘Admission of fault’; ‘admittance’ means being allowed to enter."
+    },
+    {
+     "n": "19",
+     "word": "PARTICULAR",
+     "answers": [
+      "particularly"
+     ],
+     "topics": [
+      "wf-adverb"
+     ],
+     "explanation": "Adverb that modifies ‘annoying’."
+    },
+    {
+     "n": "20",
+     "word": "REASON",
+     "answers": [
+      "unreasonable"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Negative adjective: the phrase puts the blame on the other person."
+    },
+    {
+     "n": "21",
+     "word": "COMFORT",
+     "answers": [
+      "uncomfortable"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Negative adjective: people avoid such conversations. ‘Uncomforting’ is not used."
+    },
+    {
+     "n": "22",
+     "word": "DIFFERENT",
+     "answers": [
+      "indifference"
+     ],
+     "topics": [
+      "wf-noun",
+      "wf-prefix"
+     ],
+     "explanation": "‘Indifference’ = lack of interest, as the end of the sentence explains."
+    },
+    {
+     "n": "23",
+     "word": "ASSURE",
+     "answers": [
+      "assurance",
+      "reassurance"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘some’: a promise that something will (not) happen."
+    },
+    {
+     "n": "24",
+     "word": "MEAN",
+     "answers": [
+      "meaningless"
+     ],
+     "topics": [
+      "wf-adjective"
+     ],
+     "explanation": "Negative adjective: it has no meaning."
+    }
+   ]
+  },
+  {
+   "id": "x8-rue-4",
+   "number": 4,
+   "paper": "rue",
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "I’m sure it wasn’t Peter you saw, because he’s in Rome.",
+     "keyword": "HAVE",
+     "before": "It",
+     "after": "Peter you saw, because he’s in Rome.",
+     "key": [
+      "cannot have|been",
+      "could not have|been"
+     ],
+     "topics": [
+      "modals"
+     ],
+     "explanation": "Certainty that something in the past is false: ‘can’t have’ + past participle, not ‘mustn’t have’."
+    },
+    {
+     "n": "26",
+     "lead": "The company has stopped making this model.",
+     "keyword": "LONGER",
+     "before": "This model",
+     "after": "by the company.",
+     "key": [
+      "is no longer|(being) made/produced/manufactured"
+     ],
+     "topics": [
+      "passive"
+     ],
+     "explanation": "‘No longer’ goes between ‘be’ and the participle."
+    },
+    {
+     "n": "27",
+     "lead": "Could you look after my plants while I’m away?",
+     "keyword": "CARE",
+     "before": "Would you mind",
+     "after": "my plants while I’m away?",
+     "key": [
+      "taking (good)|care of"
+     ],
+     "topics": [
+      "gerund-infinitive",
+      "fixed-phrases"
+     ],
+     "explanation": "‘Would you mind’ + -ing; ‘take care of’ = look after."
+    },
+    {
+     "n": "28",
+     "lead": "The meeting started before I arrived.",
+     "keyword": "ALREADY",
+     "before": "By the time I arrived, the meeting",
+     "after": ".",
+     "key": [
+      "had already|started/begun"
+     ],
+     "topics": [
+      "tenses"
+     ],
+     "explanation": "The earlier of two past actions: past perfect."
+    },
+    {
+     "n": "29",
+     "lead": "Even though it was raining heavily, the match continued.",
+     "keyword": "SPITE",
+     "before": "The match continued",
+     "after": "rain.",
+     "key": [
+      "in spite|of the heavy"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘In spite of’ + noun: the verb and the adverb become ‘the heavy rain’."
+    },
+    {
+     "n": "30",
+     "lead": "Do you know what this word means, by any chance?",
+     "keyword": "MEANING",
+     "before": "Do you happen",
+     "after": "this word?",
+     "key": [
+      "to know|the meaning of"
+     ],
+     "topics": [
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Happen to do’ = do by chance; the clause becomes a noun, ‘the meaning of’."
+    }
+   ]
+  },
+  {
+   "id": "x8-rue-8",
+   "paper": "rue",
+   "type": "multiple-matching",
+   "number": 8,
+   "title": "Books about the sea",
+   "intro": "You are going to read reviews of four books about the sea.",
+   "prompt": "In which review does the reviewer",
+   "sections": [
+    {
+     "letter": "A",
+     "heading": "Salt Roads, by Maria Lund",
+     "text": "Maria Lund spent two years aboard cargo ships in order to write this book, and her respect for the crews shines from every page. She lets cooks and engineers speak for themselves, and their stories, by turns funny and heartbreaking, are the best thing in it. The chapters on trade are another matter. Lund piles figure upon figure until the reader begins to long for dry land. A firm editor would have cut a hundred pages, and the book would have been the better for it. Even so, I have not looked at a supermarket shelf in the same way since I finished it. Almost everything on it, as Lund reminds us, has crossed an ocean in the care of somebody we shall never meet."
+    },
+    {
+     "letter": "B",
+     "heading": "The Cold Shore, by Peter Ames",
+     "text": "I must confess that I opened this account of a year on a remote northern island with a sinking heart. City journalist finds peace among the seabirds: surely we have read it all before? I was quite wrong. Peter Ames has no illusions about nature, or about himself. He is lonely, he quarrels with the neighbours, and the roof leaks from the first chapter to the last. His prose is as plain as the landscape, without a wasted word, and all the more powerful for it. My one regret is that there are no photographs. Ames describes the changing light so precisely that I longed to see whether I had imagined it correctly."
+    },
+    {
+     "letter": "C",
+     "heading": "Deep, by Keiko Ito",
+     "text": "Popular science often talks down to its readers. Professor Ito never does. Her subject, the creatures that live several kilometres below the surface, is one on which she is a world authority, yet she explains it with the enthusiasm of someone who has only just discovered it. The illustrations, which she drew herself, are worth the price of the book on their own. Specialists may grumble that she presents certain theories as though they were settled facts, and they would have a point. For the rest of us, this is an ideal introduction. I gave my copy to my fourteen-year-old nephew, who has talked of little else since, and I have had to buy another for myself."
+    },
+    {
+     "letter": "D",
+     "heading": "The Last Harbour, by Clara Voss",
+     "text": "Novelists who turn to history sometimes find it hard to leave their old habits behind. In this study of a vanished fishing port, Clara Voss invents conversations and tells us what long-dead captains were thinking. Some readers will object. I was won over, because she is always careful to say where the documents end and her imagination begins. The opening is slow, and I would urge anyone tempted to put the book down to persevere until the great storm of chapter four. From that point on, it is impossible to stop. Voss’s earlier novels were admired rather than loved. This, I suspect, is the work for which she will be remembered."
+    }
+   ],
+   "questions": [
+    {
+     "n": "47",
+     "stem": "admit that their expectations were mistaken?",
+     "answer": "B",
+     "topics": [
+      "r-attitude"
+     ],
+     "explanation": "The reviewer expected a familiar story and ‘was quite wrong’.",
+     "evidence": "I was quite wrong"
+    },
+    {
+     "n": "48",
+     "stem": "suggest that the book is too long?",
+     "answer": "A",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Cut a hundred pages’ = make it shorter.",
+     "evidence": "A firm editor would have cut a hundred pages"
+    },
+    {
+     "n": "49",
+     "stem": "predict that the book will be seen as the author’s greatest achievement?",
+     "answer": "D",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘The work for which she will be remembered’.",
+     "evidence": "the work for which she will be remembered"
+    },
+    {
+     "n": "50",
+     "stem": "say that the book has changed how they see something ordinary?",
+     "answer": "A",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "A supermarket shelf no longer looks the same.",
+     "evidence": "I have not looked at a supermarket shelf in the same way since I finished it"
+    },
+    {
+     "n": "51",
+     "stem": "praise the simplicity of the author’s style?",
+     "answer": "B",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Plain’ prose ‘without a wasted word’.",
+     "evidence": "His prose is as plain as the landscape"
+    },
+    {
+     "n": "52",
+     "stem": "mention a criticism that experts might make?",
+     "answer": "C",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Specialists may grumble’ = experts may complain.",
+     "evidence": "Specialists may grumble that she presents certain theories as though they were settled facts"
+    },
+    {
+     "n": "53",
+     "stem": "encourage readers not to give up too soon?",
+     "answer": "D",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Persevere’ = go on in spite of the slow opening.",
+     "evidence": "persevere until the great storm of chapter four"
+    },
+    {
+     "n": "54",
+     "stem": "express disappointment that something is missing from the book?",
+     "answer": "B",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘My one regret’ is the lack of photographs.",
+     "evidence": "My one regret is that there are no photographs"
+    },
+    {
+     "n": "55",
+     "stem": "approve of the way the author treats the reader’s intelligence?",
+     "answer": "C",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Talk down to somebody’ = speak as if they were stupid. Ito never does.",
+     "evidence": "Popular science often talks down to its readers. Professor Ito never does"
+    },
+    {
+     "n": "56",
+     "stem": "defend an unusual method used by the author?",
+     "answer": "D",
+     "topics": [
+      "r-attitude"
+     ],
+     "explanation": "Voss invents conversations; the reviewer was ‘won over’ because she is open about it.",
+     "evidence": "I was won over, because she is always careful to say where the documents end and her imagination begins"
+    }
+   ]
+  }
+ ]
+}

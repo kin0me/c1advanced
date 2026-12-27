@@ -34,7 +34,7 @@ export default async function Practice({ searchParams }: { searchParams: Promise
   await requireUser();
   const [{ empty }, parts, due, events, open] = await Promise.all([searchParams, listParts(), dueReviews(50), topicEvents(), openTopics()]);
   const stats = topicStats(events);
-  const exam = parts.filter((p) => p.kind === 'exam'), units = parts.filter((p) => p.kind === 'grammar'), ai = parts.filter((p) => p.kind === 'ai');
+  const exam = parts.filter((p) => p.kind === 'exam' || p.kind === 'extra'), units = parts.filter((p) => p.kind === 'grammar'), ai = parts.filter((p) => p.kind === 'ai');
   const papers = ([['rue', 'Reading and Use of English'], ['listening', 'Listening']] as const).map(([paper, name]) => { const list = exam.filter((p) => p.paper === paper); return { name, list, numbers: [...new Set(list.map((p) => p.number))].sort((a, b) => a - b) }; }).filter((p) => p.list.length);
   // Repeated mistakes first in each group. A topic without questions would lead nowhere.
   const topics = (Object.entries(TOPICS) as [Topic, (typeof TOPICS)[Topic]][]).filter(([id]) => open.includes(id)).map(([id, t]) => ({ id, ...t, stat: stats.find((x) => x.topic === id) })).sort((a, b) => Number(!!b.stat?.weak) - Number(!!a.stat?.weak));
@@ -56,7 +56,7 @@ export default async function Practice({ searchParams }: { searchParams: Promise
         <div className="grid gap-2 md:grid-cols-2">{ai.slice(-8).reverse().map((p) => <PartButton key={p.id} p={p} label={p.title ?? 'Targeted practice'} />)}</div></section>}
 
       {papers.length > 0 && <section id="parts" className="scroll-mt-20 space-y-5">
-        <h2>By exam part</h2>
+        <div><h2>By exam part</h2><p className="muted text-sm">&ldquo;Original exercises&rdquo; were written for this app in the style of the exam. They are not official.</p></div>
         {papers.map((paper) => (
           <div key={paper.name}><h3 className="muted mb-2 font-semibold">{paper.name}</h3>
             <div className="grid items-start gap-2 lg:grid-cols-2">{paper.numbers.map((n) => { const list = paper.list.filter((p) => p.number === n); return (

@@ -13,4 +13,12 @@ next-env.d.ts
 !/content/x1.json
 !/content/x2.json
 !/content/x3.json
+!/content/x4.json
+!/content/x5.json
+!/content/x6.json
+!/content/x7.json
+!/content/x8.json
+!/content/x9.json
+!/content/x10.json
+!/content/x11.json
 /.demo/

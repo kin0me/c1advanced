@@ -9,7 +9,7 @@ I built it for my own exam, so it has exactly one user. The code is public; the 
 ## Features
 
 **Practice**
-- By exam part, by topic, or as a 15-minute session a day
+- By exam part, by topic, or as a 15-minute session a day: what is due for review, then at least two different exercises, chosen to fit your own pace
 - Instant marking with an explanation for every question
 - Missed questions come back after 1, 3, 7 and 16 days
 - "I guessed" counts a lucky answer as something to review
@@ -81,7 +81,7 @@ Built with Next.js 16, React 19, TypeScript, Tailwind CSS 4, Drizzle, Neon, Logt
 
 ## Content
 
-This repository holds **no Cambridge tests, recordings or photos**. The tests I practise with come from books and sample papers that are protected by copyright, so they stay out of Git. What you find here is original: a demo test in `examples/` and three sets of writing and speaking tasks in `content/`. Only the standard task instructions and short wording from the public assessment scales follow Cambridge.
+This repository holds **no Cambridge tests, recordings or photos**. The tests I practise with come from books and sample papers that are protected by copyright, so they stay out of Git. What you find here is original: a demo test in `examples/`, and in `content/` three sets of writing and speaking tasks and eight sets of Reading and Use of English exercises. Only the standard task instructions and short wording from the public assessment scales follow Cambridge.
 
 To use your own material, write it as JSON in the format of [`src/lib/content-schema.ts`](src/lib/content-schema.ts), with [`examples/demo.json`](examples/demo.json) as a model:
 

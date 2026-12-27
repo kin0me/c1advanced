@@ -1,0 +1,534 @@
+{
+ "id": "x9",
+ "title": "Original exercises 6",
+ "kind": "extra",
+ "order": 39,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "x9-rue-1",
+   "number": 1,
+   "paper": "rue",
+   "type": "mc-cloze",
+   "title": "Maps that lie",
+   "text": "We tend to think of maps as objective, but every map {1} choices. Since the Earth is round and paper is flat, some distortion is {2}. The map that most of us remember from school, for {3}, makes Greenland look roughly the same size as Africa, when in fact Africa is about fourteen times larger. It was designed in the sixteenth century to {4} the needs of sailors, who cared about direction rather than size.\n\nMapmakers have also been known to make mistakes on {5}. By adding a street that does not exist, they can {6} out whether a rival has copied their work. Digital maps have by no {7} put an end to such tricks. Whenever we look at a map, it is worth {8} in mind that what has been left out may be as important as what has been included.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "engages",
+      "involves",
+      "composes",
+      "consists"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Involve’ = have as a necessary part. ‘Consist’ would need ‘of’."
+    },
+    {
+     "n": "2",
+     "options": [
+      "inevitable",
+      "indispensable",
+      "invariable",
+      "irresistible"
+     ],
+     "answer": "A",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Inevitable’ = impossible to avoid. ‘Indispensable’ = absolutely necessary."
+    },
+    {
+     "n": "3",
+     "options": [
+      "case",
+      "sample",
+      "illustration",
+      "instance"
+     ],
+     "answer": "D",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘For instance’ = for example. The other nouns do not form this phrase."
+    },
+    {
+     "n": "4",
+     "options": [
+      "reach",
+      "join",
+      "meet",
+      "touch"
+     ],
+     "answer": "C",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Meet somebody’s needs’ = satisfy them."
+    },
+    {
+     "n": "5",
+     "options": [
+      "intention",
+      "aim",
+      "purpose",
+      "plan"
+     ],
+     "answer": "C",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘On purpose’ = deliberately."
+    },
+    {
+     "n": "6",
+     "options": [
+      "look",
+      "seek",
+      "search",
+      "find"
+     ],
+     "answer": "D",
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Find out whether’ = discover. ‘Look out’ means be careful."
+    },
+    {
+     "n": "7",
+     "options": [
+      "means",
+      "method",
+      "manner",
+      "sort"
+     ],
+     "answer": "A",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘By no means’ = not at all."
+    },
+    {
+     "n": "8",
+     "options": [
+      "holding",
+      "bearing",
+      "taking",
+      "carrying"
+     ],
+     "answer": "B",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Bear in mind that…’ = remember. After ‘worth’: -ing form."
+    }
+   ]
+  },
+  {
+   "id": "x9-rue-2",
+   "number": 2,
+   "paper": "rue",
+   "type": "open-cloze",
+   "title": "An orchestra you can eat",
+   "text": "The members of the Vegetable Orchestra in Vienna do not keep {9} instruments from one concert to the next. They could not if they wanted to, for the instruments are made {10} fresh vegetables bought on the day of the performance. Carrots are turned {11} flutes, pumpkins become drums, and a pepper, {12} blown in the right way, sounds surprisingly like a trumpet.\n\nThe preparations take hours, and since vegetables soon dry out, there is no time to {13} lost. What began in 1998 {14} something of a joke has grown into a serious project, with several albums to {15} name. And the leftovers? Once the concert is over, they are made into soup, {16} which the whole audience is invited.",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "their"
+     ],
+     "topics": [
+      "determiners",
+      "pronouns"
+     ],
+     "explanation": "Possessive that refers to ‘the members’."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "of",
+      "from"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘Made of’ (you can still see the material) or ‘made from’ (it has been changed): both fit here."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "into"
+     ],
+     "topics": [
+      "phrasal-verbs",
+      "prepositions"
+     ],
+     "explanation": "‘Turn A into B’ = change it so that it becomes B."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "if",
+      "when"
+     ],
+     "topics": [
+      "conditionals",
+      "linkers"
+     ],
+     "explanation": "‘If blown’ = if it is blown: short clause with a participle."
+    },
+    {
+     "n": "13",
+     "answers": [
+      "be"
+     ],
+     "topics": [
+      "passive",
+      "fixed-phrases"
+     ],
+     "explanation": "‘There is no time to be lost’: passive infinitive."
+    },
+    {
+     "n": "14",
+     "answers": [
+      "as"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘Begin as something’ = be that at first."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "its"
+     ],
+     "topics": [
+      "fixed-phrases",
+      "determiners"
+     ],
+     "explanation": "‘To its name’ = that it has produced. No apostrophe: ‘it’s’ = it is."
+    },
+    {
+     "n": "16",
+     "answers": [
+      "to"
+     ],
+     "topics": [
+      "relatives",
+      "prepositions"
+     ],
+     "explanation": "‘Invite somebody to something’: the preposition stands before ‘which’."
+    }
+   ]
+  },
+  {
+   "id": "x9-rue-3",
+   "number": 3,
+   "paper": "rue",
+   "type": "word-formation",
+   "title": "Learning to fail",
+   "text": "Most schools reward success, so it is {17} that many pupils come to fear failure. One head teacher, Ms Okafor, decided to challenge this attitude by introducing a ‘failure week’, during which pupils attempt tasks of great {18} without any marks being given.\n\nAt first, the idea met with some {19} from parents, who were {20} concerned about examinations. The results, however, have been {21}. Pupils say that they feel less {22} and are more likely to ask for help. Teachers, too, have seen a clear {23} in the quality of classroom discussion. As Ms Okafor explains, the aim is not to celebrate mistakes but to {24} that something is learned from them.",
+   "questions": [
+    {
+     "n": "17",
+     "word": "SURPRISE",
+     "answers": [
+      "unsurprising"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "‘So’ shows that this is a logical result: nobody should be surprised."
+    },
+    {
+     "n": "18",
+     "word": "COMPLEX",
+     "answers": [
+      "complexity"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘great’: complex → complexity."
+    },
+    {
+     "n": "19",
+     "word": "RESIST",
+     "answers": [
+      "resistance"
+     ],
+     "topics": [
+      "wf-noun",
+      "spelling"
+     ],
+     "explanation": "Noun after ‘some’: -ance, not -ence."
+    },
+    {
+     "n": "20",
+     "word": "UNDERSTAND",
+     "answers": [
+      "understandably"
+     ],
+     "topics": [
+      "wf-adverb"
+     ],
+     "explanation": "Adverb: it is easy to understand why they were concerned."
+    },
+    {
+     "n": "21",
+     "word": "COURAGE",
+     "answers": [
+      "encouraging"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "‘However’ contrasts with the parents’ worries, so the results are good: en- + courage + -ing."
+    },
+    {
+     "n": "22",
+     "word": "ANXIETY",
+     "answers": [
+      "anxious"
+     ],
+     "topics": [
+      "wf-adjective"
+     ],
+     "explanation": "Adjective after ‘feel’."
+    },
+    {
+     "n": "23",
+     "word": "IMPROVE",
+     "answers": [
+      "improvement"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘a clear’: ‘improvement in something’."
+    },
+    {
+     "n": "24",
+     "word": "SURE",
+     "answers": [
+      "ensure"
+     ],
+     "topics": [
+      "wf-verb",
+      "wf-prefix"
+     ],
+     "explanation": "‘Ensure that’ = make certain that. ‘Assure’ needs a person as object."
+    }
+   ]
+  },
+  {
+   "id": "x9-rue-4",
+   "number": 4,
+   "paper": "rue",
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "I didn’t understand the joke until Anna explained it.",
+     "keyword": "NOT",
+     "before": "It was",
+     "after": "explained it that I understood the joke.",
+     "key": [
+      "not until|Anna"
+     ],
+     "topics": [
+      "emphasis"
+     ],
+     "explanation": "Cleft sentence: ‘It was not until… that…’, with a positive verb afterwards."
+    },
+    {
+     "n": "26",
+     "lead": "You don’t need to book in advance.",
+     "keyword": "NECESSARY",
+     "before": "It",
+     "after": "to book in advance.",
+     "key": [
+      "is not|necessary (for you)"
+     ],
+     "topics": [
+      "modals"
+     ],
+     "explanation": "‘Don’t need to’ = ‘it is not necessary to’."
+    },
+    {
+     "n": "27",
+     "lead": "He has difficulty getting up early.",
+     "keyword": "HARD",
+     "before": "He",
+     "after": "up early.",
+     "key": [
+      "finds it hard|to get"
+     ],
+     "topics": [
+      "gerund-infinitive",
+      "pronouns"
+     ],
+     "explanation": "‘Find it hard to do’: ‘it’ stands for the infinitive."
+    },
+    {
+     "n": "28",
+     "lead": "The price of petrol has risen sharply this year.",
+     "keyword": "RISE",
+     "before": "There",
+     "after": "the price of petrol this year.",
+     "key": [
+      "has been a|sharp rise in"
+     ],
+     "topics": [
+      "tenses",
+      "prepositions"
+     ],
+     "explanation": "Verb + adverb become adjective + noun; ‘a rise in’ something."
+    },
+    {
+     "n": "29",
+     "lead": "I’d love to be able to speak Japanese.",
+     "keyword": "COULD",
+     "before": "I",
+     "after": "Japanese.",
+     "key": [
+      "wish (that) I|could speak"
+     ],
+     "topics": [
+      "wish-unreal"
+     ],
+     "explanation": "Wish about a present ability: ‘wish’ + could."
+    },
+    {
+     "n": "30",
+     "lead": "The two brothers are completely different from each other.",
+     "keyword": "COMMON",
+     "before": "The two brothers have",
+     "after": "each other.",
+     "key": [
+      "(absolutely) nothing in common|with"
+     ],
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Have nothing in common with somebody’."
+    }
+   ]
+  },
+  {
+   "id": "x9-rue-5",
+   "paper": "rue",
+   "type": "reading-mc",
+   "number": 5,
+   "title": "The man who collects silence",
+   "intro": "You are going to read an article about a sound recordist.",
+   "text": "Tomas Reuel owns eleven microphones, four of which are worth more than his car. For thirty years he has recorded natural sound for films and radio, and when he tells people what he does, they usually ask about lions. He has recorded lions. ‘They sleep,’ he says. ‘You could replace them with my uncle.’ What he wishes people would ask about is the sound that interests him most, and that he finds hardest to come by, which is no sound at all.\n\nStrictly speaking, silence does not exist outside a laboratory. Reuel is the first to admit it, and he is impatient with colleagues who speak of it in hushed, almost religious tones. What he is looking for is something more modest: a quarter of an hour in which nothing can be heard that was made by a human being. When he started out, he could manage it within an hour’s drive of his home. Now he may wait a week in a remote valley, only for a plane to pass overhead in the fourteenth minute.\n\nI accompanied him on one such expedition last autumn, and I was not a great success. My jacket rustled. My stomach, after a hasty breakfast, gave what Reuel called ‘a very fine performance’. He was polite about it, but on the second morning I found that he had placed a folding chair for me some two hundred metres away. I took the hint. And it was there, banished and slightly offended, that I began to hear things: a beetle crossing a dry leaf, the creak of a branch, my own breathing, which I had never before thought of as loud.\n\nReuel’s archive now runs to some nine hundred recordings, and scientists have begun to take an interest in it. By comparing the same forest thirty years ago and today, they can tell which birds have gone, sometimes more reliably than from written records, since a microphone does not get bored or see what it hopes to see. Reuel is glad to be of use, but he does not disguise his unease. He set out to make something beautiful. He had not intended, he says, to be keeping the minutes of a disaster.\n\nHe is often asked whether he despairs. The question seems to irritate him. Noise, he points out, is the one form of pollution that vanishes the moment we stop producing it. A river may take decades to recover; a quiet valley needs only for somebody to switch off an engine. He knows of a village that moved a road and heard owls again within the month. The trouble, in his view, is not that people like noise but that they have ceased to notice it, and nobody campaigns against what they cannot hear.\n\nBefore I left, he played me his favourite recording. I put on the headphones and waited. After a minute or so I told him, a little embarrassed, that I thought something had gone wrong with the equipment. Reuel beamed. It was, he said, the nicest thing anyone had said about his work all year.",
+   "questions": [
+    {
+     "n": "31",
+     "stem": "What does Reuel suggest when he talks about lions?",
+     "options": [
+      "Recording them is more dangerous than it looks.",
+      "They are less exciting to record than people imagine.",
+      "They ought to be left in peace.",
+      "Film-makers no longer have any use for them."
+     ],
+     "topics": [
+      "r-inference"
+     ],
+     "explanation": "The joke is that they only sleep, so his uncle could take their place.",
+     "evidence": "You could replace them with my uncle",
+     "answer": "B"
+    },
+    {
+     "n": "32",
+     "stem": "How does Reuel differ from some of his colleagues?",
+     "options": [
+      "He takes a more down-to-earth view of silence.",
+      "He is more willing to travel long distances.",
+      "He refuses to use a laboratory.",
+      "He believes that perfect silence can be found in nature."
+     ],
+     "topics": [
+      "r-attitude",
+      "r-paraphrase"
+     ],
+     "explanation": "They speak in ‘almost religious tones’; he wants ‘something more modest’. He is the first to admit that perfect silence does not exist in nature.",
+     "evidence": "What he is looking for is something more modest",
+     "answer": "A"
+    },
+    {
+     "n": "33",
+     "stem": "What was the result of the writer’s being moved away?",
+     "options": [
+      "The writer lost interest in the expedition.",
+      "The writer had an argument with Reuel.",
+      "The writer was able to help with the recording.",
+      "The writer became aware of very quiet sounds."
+     ],
+     "topics": [
+      "r-detail"
+     ],
+     "explanation": "In the distant chair, the writer ‘began to hear things’. The writer was only ‘slightly offended’ and said nothing.",
+     "evidence": "it was there, banished and slightly offended, that I began to hear things",
+     "answer": "D"
+    },
+    {
+     "n": "34",
+     "stem": "How does Reuel feel about the scientific use of his archive?",
+     "options": [
+      "proud to be more accurate than the scientists",
+      "annoyed that the beauty of his work is ignored",
+      "pleased to help, but troubled by what it reveals",
+      "doubtful whether the comparisons can be trusted"
+     ],
+     "topics": [
+      "r-attitude"
+     ],
+     "explanation": "He is ‘glad to be of use’, but uneasy: the recordings document ‘a disaster’, the loss of the birds.",
+     "evidence": "Reuel is glad to be of use, but he does not disguise his unease",
+     "answer": "C"
+    },
+    {
+     "n": "35",
+     "stem": "According to Reuel, what is the main obstacle to reducing noise?",
+     "options": [
+      "Its effects take too long to disappear.",
+      "Changing roads is too expensive.",
+      "People are no longer conscious of it.",
+      "Campaigners are more interested in rivers."
+     ],
+     "topics": [
+      "r-detail",
+      "r-paraphrase"
+     ],
+     "explanation": "‘Ceased to notice’ = are no longer conscious of. Noise disappears at once when we stop making it.",
+     "evidence": "they have ceased to notice it",
+     "answer": "C"
+    },
+    {
+     "n": "36",
+     "stem": "Why was Reuel pleased at the end of the visit?",
+     "options": [
+      "The writer had at last learned to listen.",
+      "A fault in the equipment had been discovered.",
+      "The writer turned out to share his taste.",
+      "The writer’s mistake proved how good the recording was."
+     ],
+     "topics": [
+      "r-inference"
+     ],
+     "explanation": "The writer heard nothing and thought the equipment was broken: exactly what a recording of silence should achieve.",
+     "evidence": "It was, he said, the nicest thing anyone had said about his work all year",
+     "answer": "D"
+    }
+   ]
+  }
+ ]
+}

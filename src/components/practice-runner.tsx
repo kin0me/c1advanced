@@ -104,11 +104,11 @@ export function PracticeRunner({ session, title, parts, initial, finished }: { s
   return (
     <div className="md:flex md:h-[calc(100dvh-7.5rem)] md:flex-col">
       <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <h1 className="mr-auto text-xl">{parts.length > 1 ? title : title.replace(/^.* · /, '')}{(parts.length > 1 || source) && <span className="muted block text-sm font-normal tracking-normal">{parts.length > 1 ? `Text ${index + 1} of ${parts.length}: ${source}` : title.includes(' · ') ? title.split(' · ')[0] : source}</span>}</h1>
+        <h1 className="mr-auto text-xl">{parts.length > 1 ? title : title.replace(/^.* · /, '')}{(parts.length > 1 || source) && <span className="muted block text-sm font-normal tracking-normal">{parts.length > 1 ? `Exercise ${index + 1} of ${parts.length}: ${source}` : title.includes(' · ') ? title.split(' · ')[0] : source}</span>}</h1>
         <p className="muted num text-sm" aria-live="polite">{answered.length} of {all.length} answered{max > 0 && `, ${score}/${max} marks`}</p>
         <div className="flex gap-2">
-          {index > 0 && <button type="button" className="btn btn-small" onClick={() => show(index - 1)}>Previous text</button>}
-          {!last && <button type="button" className={`btn btn-small ${partDone ? 'btn-main' : ''}`} onClick={() => show(index + 1)}>Next text</button>}
+          {index > 0 && <button type="button" className="btn btn-small" onClick={() => show(index - 1)}>Previous exercise</button>}
+          {!last && <button type="button" className={`btn btn-small ${partDone ? 'btn-main' : ''}`} onClick={() => show(index + 1)}>Next exercise</button>}
           {(last || answered.length === all.length) && finishButton(`btn-small ${partDone ? 'btn-main' : ''}`)}
         </div>
       </div>
@@ -125,7 +125,7 @@ export function PracticeRunner({ session, title, parts, initial, finished }: { s
         {TYPED.has(part.type) && !partDone && remaining.length === 0 && <button type="button" className="btn btn-main mt-4" onClick={() => active.filter((id) => !results[id]).forEach((id) => void submit(id, values[id]!.trim()))}>Check all answers</button>}
         {transcript && partDone && <details className="mt-6 rounded-lg bg-sunken p-4"><summary className="font-semibold">Transcript</summary><div className="prose-text mt-3">{transcript.split('\n\n').map((p, i) => <p key={i}>{p}</p>)}</div></details>}
       </div>
-      {partDone && <div className="mt-3 flex flex-wrap items-center gap-3 rounded-xl bg-accent-soft p-3 md:hidden"><p className="mr-auto font-semibold">{last ? 'All answered' : 'This text is done'}</p>{last ? finishButton('btn-main') : <button type="button" className="btn btn-main" onClick={() => show(index + 1)}>Next text</button>}</div>}
+      {partDone && <div className="mt-3 flex flex-wrap items-center gap-3 rounded-xl bg-accent-soft p-3 md:hidden"><p className="mr-auto font-semibold">{last ? 'All answered' : 'This exercise is done'}</p>{last ? finishButton('btn-main') : <button type="button" className="btn btn-main" onClick={() => show(index + 1)}>Next exercise</button>}</div>}
       <SaveWord source={source} />
       {confirm && <Dialog label="Finish now?" onClose={() => setConfirm(false)}>
         <p className="mb-5">{all.length - answered.length} {all.length - answered.length === 1 ? 'question has' : 'questions have'} no answer yet. Only the questions you have answered count.</p>

@@ -1,0 +1,557 @@
+{
+ "id": "x5",
+ "title": "Original exercises 2",
+ "kind": "extra",
+ "order": 35,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "x5-rue-1",
+   "number": 1,
+   "paper": "rue",
+   "type": "mc-cloze",
+   "title": "Why we cannot throw things away",
+   "text": "Open any cupboard at home and you will probably {1} across something that you have not used in years. Throwing it away ought to be easy, yet many of us find it {2} impossible. According to psychologists, this has little to do with laziness. We {3} value to objects simply because they are ours. In one well-known study, students who had been given a mug demanded about twice as much to sell it as others were {4} to pay for it.\n\nObjects also act as a link to the past. Parting with a child’s first shoes can feel like a {5} of the memories themselves. Professional organisers therefore advise their clients to proceed with {6}, dealing with clothes and kitchen equipment first and leaving sentimental items until last.\n\nOf course, there is nothing wrong with keeping things that {7} us pleasure. The problem {8} when our possessions begin to control us, rather than the other way round.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "go",
+      "look",
+      "come",
+      "break"
+     ],
+     "answer": "C",
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Come across something’ = find it by chance."
+    },
+    {
+     "n": "2",
+     "options": [
+      "virtually",
+      "slightly",
+      "hugely",
+      "deeply"
+     ],
+     "answer": "A",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Virtually impossible’ = almost impossible. The other adverbs do not go with an absolute adjective like ‘impossible’."
+    },
+    {
+     "n": "3",
+     "options": [
+      "fasten",
+      "attach",
+      "tie",
+      "connect"
+     ],
+     "answer": "B",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Attach value / importance to something’ is a fixed combination."
+    },
+    {
+     "n": "4",
+     "options": [
+      "agreed",
+      "accepted",
+      "granted",
+      "prepared"
+     ],
+     "answer": "D",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Be prepared to do something’ = be willing to do it."
+    },
+    {
+     "n": "5",
+     "options": [
+      "loss",
+      "lack",
+      "failure",
+      "fall"
+     ],
+     "answer": "A",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Loss’ = no longer having something you had. ‘Lack’ means that it was never there, or not enough."
+    },
+    {
+     "n": "6",
+     "options": [
+      "attention",
+      "warning",
+      "concern",
+      "caution"
+     ],
+     "answer": "D",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Proceed with caution’ = go on carefully."
+    },
+    {
+     "n": "7",
+     "options": [
+      "make",
+      "earn",
+      "bring",
+      "do"
+     ],
+     "answer": "C",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Bring somebody pleasure’. ‘Make’ and ‘do’ do not go with ‘pleasure’."
+    },
+    {
+     "n": "8",
+     "options": [
+      "raises",
+      "arises",
+      "rises",
+      "arouses"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘A problem arises’ = appears. ‘Raise’ and ‘arouse’ need an object; ‘rise’ = go up."
+    }
+   ]
+  },
+  {
+   "id": "x5-rue-2",
+   "number": 2,
+   "paper": "rue",
+   "type": "open-cloze",
+   "title": "Swimming in cold water",
+   "text": "It is seven in the morning, the temperature has yet to rise {9} zero, and a dozen people are walking cheerfully into a lake. Despite {10} you might expect, none of them is a professional athlete. Some are retired, others are students, and all of them swear {11} the benefits of cold water.\n\nResearch into the subject is still at {12} early stage, but there is some evidence that regular dips may improve people’s mood. {13} is less clear is whether the cold itself is responsible, or whether the exercise, the scenery and the company play just as important a part.\n\nDoctors urge caution. {14} no circumstances should beginners swim alone, and anyone with a heart condition ought to seek advice before taking {15} the activity. For those who persevere, {16}, the rewards can be considerable.",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "above"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘Rise above zero’: ‘yet to rise’ shows that it is still colder than that."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "what"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "‘Despite what you might expect’: ‘what’ = the thing that."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "by"
+     ],
+     "topics": [
+      "phrasal-verbs",
+      "prepositions"
+     ],
+     "explanation": "‘Swear by something’ = believe firmly that it works."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "an"
+     ],
+     "topics": [
+      "articles"
+     ],
+     "explanation": "‘At an early stage’: ‘stage’ is countable, and ‘early’ begins with a vowel sound."
+    },
+    {
+     "n": "13",
+     "answers": [
+      "what"
+     ],
+     "topics": [
+      "emphasis",
+      "relatives"
+     ],
+     "explanation": "Cleft sentence: ‘What is less clear is whether…’"
+    },
+    {
+     "n": "14",
+     "answers": [
+      "under",
+      "in"
+     ],
+     "topics": [
+      "fixed-phrases",
+      "inversion"
+     ],
+     "explanation": "‘Under no circumstances’ at the beginning of the sentence causes inversion: ‘should beginners swim’."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "up"
+     ],
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Take up an activity’ = start doing it regularly."
+    },
+    {
+     "n": "16",
+     "answers": [
+      "though",
+      "however"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "Contrast with the warnings before it. Between commas, ‘although’ and ‘but’ are not possible."
+    }
+   ]
+  },
+  {
+   "id": "x5-rue-3",
+   "number": 3,
+   "paper": "rue",
+   "type": "word-formation",
+   "title": "Mending time",
+   "text": "When Priya Nair gave up a well-paid job in finance to repair old clocks, her colleagues reacted with {17}. Five years later, she has no regrets. ‘I used to spend my days in {18} meetings,’ she says. ‘They went on for hours. Now, at the end of the week, I can see what I have achieved.’\n\nThe work demands patience and {19}. Some of the clocks are more than two hundred years old and their parts are {20}, so a moment’s {21} can cause permanent damage. Much of the necessary {22} exists only in the memories of elderly craftsmen, many of whom have been extremely {23}. Priya now runs weekend courses of her own, which have proved {24} popular with people in their twenties.",
+   "questions": [
+    {
+     "n": "17",
+     "word": "BELIEVE",
+     "answers": [
+      "disbelief"
+     ],
+     "topics": [
+      "wf-noun",
+      "wf-prefix"
+     ],
+     "explanation": "Noun after ‘with’: they could not believe it. ‘Unbelief’ is used for religion."
+    },
+    {
+     "n": "18",
+     "word": "END",
+     "answers": [
+      "endless"
+     ],
+     "topics": [
+      "wf-adjective"
+     ],
+     "explanation": "Adjective before ‘meetings’: ‘they went on for hours’."
+    },
+    {
+     "n": "19",
+     "word": "PRECISE",
+     "answers": [
+      "precision"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun parallel to ‘patience’."
+    },
+    {
+     "n": "20",
+     "word": "PLACE",
+     "answers": [
+      "irreplaceable"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Prefix ir- + re- + place + -able: they cannot be replaced. The e of ‘place’ stays."
+    },
+    {
+     "n": "21",
+     "word": "CARE",
+     "answers": [
+      "carelessness"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘a moment’s’, with a negative meaning, since it causes damage."
+    },
+    {
+     "n": "22",
+     "word": "KNOW",
+     "answers": [
+      "knowledge"
+     ],
+     "topics": [
+      "wf-noun",
+      "spelling"
+     ],
+     "explanation": "Uncountable noun after ‘the necessary’."
+    },
+    {
+     "n": "23",
+     "word": "SUPPORT",
+     "answers": [
+      "supportive"
+     ],
+     "topics": [
+      "wf-adjective"
+     ],
+     "explanation": "Adjective after ‘extremely’: supportive = helpful and encouraging."
+    },
+    {
+     "n": "24",
+     "word": "EXPECT",
+     "answers": [
+      "unexpectedly"
+     ],
+     "topics": [
+      "wf-adverb",
+      "wf-prefix"
+     ],
+     "explanation": "Adverb that modifies ‘popular’: nobody had expected it."
+    }
+   ]
+  },
+  {
+   "id": "x5-rue-4",
+   "number": 4,
+   "paper": "rue",
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "It’s possible that Tom didn’t receive your message.",
+     "keyword": "MAY",
+     "before": "Tom",
+     "after": "your message.",
+     "key": [
+      "may not|have received/got/had"
+     ],
+     "topics": [
+      "modals"
+     ],
+     "explanation": "Possibility about the past: ‘may not have’ + past participle."
+    },
+    {
+     "n": "26",
+     "lead": "I haven’t been to the theatre for over a year.",
+     "keyword": "LAST",
+     "before": "It’s over a year",
+     "after": "to the theatre.",
+     "key": [
+      "since I last|went"
+     ],
+     "topics": [
+      "tenses"
+     ],
+     "explanation": "‘It’s a year since I last’ + past simple."
+    },
+    {
+     "n": "27",
+     "lead": "You can borrow my laptop, but you must bring it back tomorrow.",
+     "keyword": "LONG",
+     "before": "You can borrow my laptop",
+     "after": "it back tomorrow.",
+     "key": [
+      "as/so long as|you bring/give"
+     ],
+     "topics": [
+      "conditionals",
+      "linkers"
+     ],
+     "explanation": "‘As long as’ + present = on condition that."
+    },
+    {
+     "n": "28",
+     "lead": "The manager said that he had not made any mistakes.",
+     "keyword": "DENIED",
+     "before": "The manager",
+     "after": "any mistakes.",
+     "key": [
+      "denied having|made",
+      "denied (that) he|had made"
+     ],
+     "topics": [
+      "reporting",
+      "gerund-infinitive"
+     ],
+     "explanation": "‘Deny’ is already negative. It is followed by -ing or a that-clause, never by an infinitive. ‘Denied making’ has only two words."
+    },
+    {
+     "n": "29",
+     "lead": "Someone is going to repair our roof next week.",
+     "keyword": "HAVING",
+     "before": "We",
+     "after": "next week.",
+     "key": [
+      "are having our roof|repaired/fixed/mended"
+     ],
+     "topics": [
+      "causative"
+     ],
+     "explanation": "‘Have something done’: somebody else does the work."
+    },
+    {
+     "n": "30",
+     "lead": "She didn’t realise how serious the problem was until she read the report.",
+     "keyword": "ONLY",
+     "before": "It was",
+     "after": "that she realised how serious the problem was.",
+     "key": [
+      "only when/after she|(had) read the report",
+      "only after/on|reading the report"
+     ],
+     "topics": [
+      "emphasis"
+     ],
+     "explanation": "Cleft sentence: ‘It was only when… that…’"
+    }
+   ]
+  },
+  {
+   "id": "x5-rue-8",
+   "paper": "rue",
+   "type": "multiple-matching",
+   "number": 8,
+   "title": "Starting late",
+   "intro": "You are going to read what four people say about learning something new as adults.",
+   "prompt": "Which person",
+   "sections": [
+    {
+     "letter": "A",
+     "heading": "Martin: the piano",
+     "text": "I signed up for piano lessons the week I retired, mainly because my wife was tired of hearing me say that I’d always wanted to. My teacher was twenty-four, and for the first month I found it awkward to be corrected by someone younger than my own children. That soon passed. What did not pass was the gap between what I could hear in my head and what my fingers produced. I nearly gave up twice. Then a friend advised me to record myself every Sunday, and when I compared March with October, I could hardly believe it was the same person. I shall never play in public, and I have no wish to. Ten minutes with a simple piece before breakfast puts me in a good mood for the rest of the day."
+    },
+    {
+     "letter": "B",
+     "heading": "Sofia: Greek",
+     "text": "My grandparents spoke Greek, but nobody thought to pass it on, so at forty-one I enrolled in an evening class. I had been good at languages at school and assumed I would race ahead. In fact, I was one of the slowest in the group, which did my pride no good at all. What rescued me was a change of method. I stopped filling in exercises and began phoning a great-aunt in Thessaloniki, who has no English and no patience. We misunderstand each other constantly. But last summer I stood in the village where my grandfather was born and asked an old man the way to the church. He answered as if I were a local, and I cried."
+    },
+    {
+     "letter": "C",
+     "heading": "Dev: swimming",
+     "text": "I had avoided water all my life, and I was skilled at inventing excuses: a cold, a forgotten towel, an urgent call. It was my daughter who put an end to that. She was about to start lessons, and I could hardly tell her there was nothing to be afraid of while I stood shivering on the side. We learned in neighbouring lanes, and she overtook me within weeks. I didn’t mind in the least. The instructor never rushed me; for three whole sessions I did nothing but put my face in the water. People assume that I must be proud of swimming a kilometre. I am prouder of that first minute without holding on to the edge."
+    },
+    {
+     "letter": "D",
+     "heading": "Hanna: carpentry",
+     "text": "After twenty years of writing reports that nobody read, I wanted to make something I could sit on. The evening course was expensive, and the first chair I built collapsed under the cat. Still, I was hooked. I began getting up at five to work in the garage before going to the office, and neighbours started asking for shelves. Two years ago I went part-time, and furniture now accounts for about half of what I earn. I won’t pretend it’s all pleasure: a customer’s deadline takes some of the joy out of it. My advice to beginners is to buy good tools at the outset. I economised on mine, and I wasted months blaming myself for what was the fault of a cheap saw."
+    }
+   ],
+   "questions": [
+    {
+     "n": "47",
+     "stem": "admits to having been too confident at the beginning?",
+     "answer": "B",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Assumed I would race ahead’, but was one of the slowest.",
+     "evidence": "assumed I would race ahead"
+    },
+    {
+     "n": "48",
+     "stem": "took up the activity in order to set someone an example?",
+     "answer": "C",
+     "topics": [
+      "r-inference"
+     ],
+     "explanation": "He could not tell his daughter not to be afraid while he stayed out of the water.",
+     "evidence": "I could hardly tell her there was nothing to be afraid of while I stood shivering on the side"
+    },
+    {
+     "n": "49",
+     "stem": "mentions a way of checking progress that proved encouraging?",
+     "answer": "A",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "The Sunday recordings let Martin compare March with October.",
+     "evidence": "when I compared March with October, I could hardly believe it was the same person"
+    },
+    {
+     "n": "50",
+     "stem": "regrets a decision about equipment?",
+     "answer": "D",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Economised’ on tools = bought cheap ones, and lost months because of it.",
+     "evidence": "I economised on mine"
+    },
+    {
+     "n": "51",
+     "stem": "was uncomfortable at first about a teacher’s age?",
+     "answer": "A",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Awkward’ = uncomfortable; the teacher was younger than his children.",
+     "evidence": "I found it awkward to be corrected by someone younger than my own children"
+    },
+    {
+     "n": "52",
+     "stem": "has turned the skill into a source of income?",
+     "answer": "D",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "Furniture brings in ‘about half of what I earn’.",
+     "evidence": "furniture now accounts for about half of what I earn"
+    },
+    {
+     "n": "53",
+     "stem": "used to make up reasons for not doing the activity?",
+     "answer": "C",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘Inventing excuses’ = making up reasons.",
+     "evidence": "I was skilled at inventing excuses"
+    },
+    {
+     "n": "54",
+     "stem": "gave up one approach to learning in favour of another?",
+     "answer": "B",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "‘A change of method’: phone calls instead of exercises. Martin added recordings but did not drop anything.",
+     "evidence": "I stopped filling in exercises and began phoning a great-aunt"
+    },
+    {
+     "n": "55",
+     "stem": "values a small early success more than a later achievement?",
+     "answer": "C",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "The first minute without the edge means more than a whole kilometre.",
+     "evidence": "I am prouder of that first minute without holding on to the edge"
+    },
+    {
+     "n": "56",
+     "stem": "mentions a disadvantage of doing the activity for other people?",
+     "answer": "D",
+     "topics": [
+      "r-paraphrase"
+     ],
+     "explanation": "Deadlines set by customers reduce the pleasure.",
+     "evidence": "a customer’s deadline takes some of the joy out of it"
+    }
+   ]
+  }
+ ]
+}

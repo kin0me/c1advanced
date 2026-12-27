@@ -33,7 +33,7 @@ export default async function Home() {
       <section className="grid items-center gap-x-10 gap-y-6 rounded-2xl bg-hero p-5 text-hero-ink sm:p-7 md:grid-cols-[1fr_auto]">
         <div className="space-y-4">
           <div><h2 className="text-2xl font-bold tracking-tight">{week.sessionToday ? 'Today’s session is done' : 'Today’s session'}</h2>
-            <p className="mt-1 text-hero-muted">{week.sessionToday ? 'You can stop here, or do another 15 minutes.' : `About 15 minutes: ${[due.length && `${Math.min(8, due.length)} past ${due.length === 1 ? 'mistake' : 'mistakes'}`, weak.length && 'your weak topics', 'a new text'].filter(Boolean).join(', ')}.`}</p></div>
+            <p className="mt-1 text-hero-muted">{week.sessionToday ? 'You can stop here, or do another 15 minutes.' : `About 15 minutes: ${[due.length && `${Math.min(8, due.length)} past ${due.length === 1 ? 'mistake' : 'mistakes'}`, weak.length && 'your weak topics', 'at least two different exercises'].filter(Boolean).join(', ')}.`}</p></div>
           <ActionForm action={startPracticeAction} fields={{ kind: 'daily' }} button="btn btn-hero min-h-12 px-6 text-lg max-sm:w-full">{week.sessionToday ? 'Start another' : 'Start'}</ActionForm>
         </div>
         <div className="flex items-baseline gap-x-3 border-t border-white/20 pt-4 md:block md:border-t-0 md:border-l md:pt-0 md:pl-10">

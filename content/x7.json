@@ -1,0 +1,494 @@
+{
+ "id": "x7",
+ "title": "Original exercises 4",
+ "kind": "extra",
+ "order": 37,
+ "notes": "Written for this app in the style of the exam. Not official Cambridge material.",
+ "parts": [
+  {
+   "id": "x7-rue-1",
+   "number": 1,
+   "paper": "rue",
+   "type": "mc-cloze",
+   "title": "Trees in the city",
+   "text": "Because they are part of the scenery, city trees are easily taken for {1}. Yet their importance is hard to {2}. On a hot day, a street lined with mature trees may be several degrees cooler than one without, and this can {3} a real difference to elderly residents. Trees also absorb rainwater, which {4} the risk of flooding, and there is evidence that people who live near them {5} lower levels of stress.\n\nUnfortunately, young trees have a hard life. {6} to poor soil, vandalism and drought, many die within a few years of being planted. Some councils now invite local people to adopt a tree, {7} responsibility for watering it during dry spells. Such schemes cost next to {8}, and trees that are looked after in this way are much more likely to survive.",
+   "questions": [
+    {
+     "n": "1",
+     "options": [
+      "granted",
+      "given",
+      "certain",
+      "accepted"
+     ],
+     "answer": "A",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Take something for granted’ = no longer notice its value."
+    },
+    {
+     "n": "2",
+     "options": [
+      "overdo",
+      "overcome",
+      "overstate",
+      "overtake"
+     ],
+     "answer": "C",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Hard to overstate’ = so important that you could hardly exaggerate it."
+    },
+    {
+     "n": "3",
+     "options": [
+      "do",
+      "have",
+      "give",
+      "make"
+     ],
+     "answer": "D",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Make a difference to somebody’."
+    },
+    {
+     "n": "4",
+     "options": [
+      "declines",
+      "lessens",
+      "shortens",
+      "softens"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "‘Lessen a risk’ = reduce it. ‘Decline’ in this sense has no object."
+    },
+    {
+     "n": "5",
+     "options": [
+      "tell",
+      "report",
+      "inform",
+      "announce"
+     ],
+     "answer": "B",
+     "topics": [
+      "word-choice"
+     ],
+     "explanation": "In studies, people ‘report’ how they feel. ‘Tell’ and ‘inform’ need a person as object."
+    },
+    {
+     "n": "6",
+     "options": [
+      "Resulting",
+      "Because",
+      "Owing",
+      "According"
+     ],
+     "answer": "C",
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘Owing to’ = because of. ‘Because’ takes ‘of’, ‘resulting’ takes ‘from’."
+    },
+    {
+     "n": "7",
+     "options": [
+      "taking",
+      "getting",
+      "making",
+      "setting"
+     ],
+     "answer": "A",
+     "topics": [
+      "collocations"
+     ],
+     "explanation": "‘Take responsibility for something’."
+    },
+    {
+     "n": "8",
+     "options": [
+      "none",
+      "zero",
+      "little",
+      "nothing"
+     ],
+     "answer": "D",
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Next to nothing’ = almost nothing."
+    }
+   ]
+  },
+  {
+   "id": "x7-rue-2",
+   "number": 2,
+   "paper": "rue",
+   "type": "open-cloze",
+   "title": "Board games are back",
+   "text": "At a time {9} almost any game can be played on a phone, it may seem odd that sales of board games should be rising. Yet rising they are, and {10} just among families with young children. Cafés {11} customers pay by the hour to play have opened in many cities.\n\nPart of the appeal lies {12} the fact that players have to sit face to face. No {13} how clever the software may be, an online opponent cannot raise an eyebrow at you across the table. Designers have also become more ambitious. In many modern games, players work together {14} than compete, so that everybody wins or loses {15} a team. As one café owner put {16}: ‘People come for the games, but they stay for the conversation.’",
+   "questions": [
+    {
+     "n": "9",
+     "answers": [
+      "when"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "Relative clause about time: ‘at a time when’."
+    },
+    {
+     "n": "10",
+     "answers": [
+      "not"
+     ],
+     "topics": [
+      "linkers"
+     ],
+     "explanation": "‘And not just among…’ = the rise goes beyond this group."
+    },
+    {
+     "n": "11",
+     "answers": [
+      "where"
+     ],
+     "topics": [
+      "relatives"
+     ],
+     "explanation": "Relative clause about a place: customers play in the cafés."
+    },
+    {
+     "n": "12",
+     "answers": [
+      "in"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘Lie in something’ = be found in it. The appeal lies in…"
+    },
+    {
+     "n": "13",
+     "answers": [
+      "matter"
+     ],
+     "topics": [
+      "linkers",
+      "fixed-phrases"
+     ],
+     "explanation": "‘No matter how’ + adjective = however."
+    },
+    {
+     "n": "14",
+     "answers": [
+      "rather"
+     ],
+     "topics": [
+      "linkers",
+      "comparison"
+     ],
+     "explanation": "‘A rather than B’ = A, not B."
+    },
+    {
+     "n": "15",
+     "answers": [
+      "as"
+     ],
+     "topics": [
+      "prepositions"
+     ],
+     "explanation": "‘As a team’ = in the role of a team. ‘Like a team’ would be only a comparison."
+    },
+    {
+     "n": "16",
+     "answers": [
+      "it"
+     ],
+     "topics": [
+      "fixed-phrases",
+      "pronouns"
+     ],
+     "explanation": "‘As somebody put it’ = as somebody expressed it."
+    }
+   ]
+  },
+  {
+   "id": "x7-rue-3",
+   "number": 3,
+   "paper": "rue",
+   "type": "word-formation",
+   "title": "A shop without staff",
+   "text": "When the only shop in our village closed, the {17} faced a forty-minute drive to buy a pint of milk. The solution was a small store with no staff at all. Customers unlock the door with their phones, and payment is {18} automatic.\n\nSome people predicted that {19} would ruin the project. In fact, {20} has been so rare that it is hardly worth mentioning. ‘Perhaps it’s because everybody knows everybody else,’ suggests the founder, whose own {21} in the project began with a casual remark at a party.\n\nThe greatest problem has been an {22} internet connection, which sometimes fails several times a day. Older residents were {23} nervous about the technology, but a few training sessions soon helped them to {24} their doubts.",
+   "questions": [
+    {
+     "n": "17",
+     "word": "INHABIT",
+     "answers": [
+      "inhabitants"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun for people, in the plural: everybody in the village."
+    },
+    {
+     "n": "18",
+     "word": "ENTIRE",
+     "answers": [
+      "entirely"
+     ],
+     "topics": [
+      "wf-adverb"
+     ],
+     "explanation": "Adverb that modifies ‘automatic’. The e stays."
+    },
+    {
+     "n": "19",
+     "word": "HONEST",
+     "answers": [
+      "dishonesty"
+     ],
+     "topics": [
+      "wf-noun",
+      "wf-prefix"
+     ],
+     "explanation": "Noun as subject, with a negative meaning, since it would ruin the project."
+    },
+    {
+     "n": "20",
+     "word": "THIEF",
+     "answers": [
+      "theft"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "‘Theft’ = the crime; ‘thief’ = the person."
+    },
+    {
+     "n": "21",
+     "word": "INVOLVE",
+     "answers": [
+      "involvement"
+     ],
+     "topics": [
+      "wf-noun"
+     ],
+     "explanation": "Noun after ‘own’: ‘involvement in something’."
+    },
+    {
+     "n": "22",
+     "word": "RELY",
+     "answers": [
+      "unreliable"
+     ],
+     "topics": [
+      "wf-adjective",
+      "wf-prefix"
+     ],
+     "explanation": "Negative: it often fails, and ‘an’ needs a vowel. The y becomes i."
+    },
+    {
+     "n": "23",
+     "word": "INITIAL",
+     "answers": [
+      "initially"
+     ],
+     "topics": [
+      "wf-adverb",
+      "spelling"
+     ],
+     "explanation": "Adverb: at first. Double l."
+    },
+    {
+     "n": "24",
+     "word": "COME",
+     "answers": [
+      "overcome"
+     ],
+     "topics": [
+      "wf-verb",
+      "wf-prefix"
+     ],
+     "explanation": "‘Overcome doubts’ = succeed in controlling them."
+    }
+   ]
+  },
+  {
+   "id": "x7-rue-4",
+   "number": 4,
+   "paper": "rue",
+   "type": "transformation",
+   "questions": [
+    {
+     "n": "25",
+     "lead": "If you don’t hurry up, we’ll miss the train.",
+     "keyword": "UNLESS",
+     "before": "We’ll miss the train",
+     "after": "up.",
+     "key": [
+      "unless you|hurry"
+     ],
+     "topics": [
+      "conditionals"
+     ],
+     "explanation": "‘Unless’ = if not, so the verb is positive and in the present."
+    },
+    {
+     "n": "26",
+     "lead": "Nobody told me that the meeting had been cancelled.",
+     "keyword": "INFORMED",
+     "before": "I",
+     "after": "that the meeting had been cancelled.",
+     "key": [
+      "was not|informed"
+     ],
+     "topics": [
+      "passive",
+      "reporting"
+     ],
+     "explanation": "Passive of ‘inform somebody that’. ‘Nobody’ becomes ‘not’."
+    },
+    {
+     "n": "27",
+     "lead": "He finally managed to persuade his boss.",
+     "keyword": "SUCCEEDED",
+     "before": "He finally",
+     "after": "his boss.",
+     "key": [
+      "succeeded in|persuading/convincing"
+     ],
+     "topics": [
+      "gerund-infinitive",
+      "prepositions"
+     ],
+     "explanation": "‘Manage to do’, but ‘succeed in doing’."
+    },
+    {
+     "n": "28",
+     "lead": "The film wasn’t as good as I had expected.",
+     "keyword": "LIVE",
+     "before": "The film didn’t",
+     "after": "expectations.",
+     "key": [
+      "live up|to my"
+     ],
+     "topics": [
+      "phrasal-verbs"
+     ],
+     "explanation": "‘Live up to expectations’ = be as good as expected."
+    },
+    {
+     "n": "29",
+     "lead": "I couldn’t understand her anger.",
+     "keyword": "SENSE",
+     "before": "I couldn’t",
+     "after": "her anger.",
+     "key": [
+      "make (any) sense|of"
+     ],
+     "topics": [
+      "fixed-phrases"
+     ],
+     "explanation": "‘Make sense of something’ = understand it."
+    },
+    {
+     "n": "30",
+     "lead": "We had never seen such a beautiful beach.",
+     "keyword": "MOST",
+     "before": "It was",
+     "after": "ever seen.",
+     "key": [
+      "the most beautiful beach|(that/which) we had"
+     ],
+     "topics": [
+      "comparison",
+      "tenses"
+     ],
+     "explanation": "Superlative + ‘ever’. After a past verb: past perfect. ‘That’ is usually left out here: with it, you would have seven words."
+    }
+   ]
+  },
+  {
+   "id": "x7-rue-6",
+   "paper": "rue",
+   "type": "cross-text",
+   "number": 6,
+   "title": "Too many tourists?",
+   "intro": "You are going to read four extracts from articles about tourism in historic cities.",
+   "prompt": "Which expert",
+   "sections": [
+    {
+     "letter": "A",
+     "heading": "Judith Hale",
+     "text": "Visitors who come for a few hours fill the streets and spend next to nothing. A modest charge at the city gates would persuade many of them to choose a quieter day or a different place, as booking systems at popular nature reserves have shown. More urgent still is the question of housing. Every flat let to tourists is a flat lost to a family, and strict limits on such lettings are long overdue. It is sometimes said that residents should be grateful for the income. Most of them see very little of it, since the profits go to cruise companies and hotel chains based elsewhere. With the worldwide middle class expanding, the pressure on historic cities can only increase."
+    },
+    {
+     "letter": "B",
+     "heading": "Marta Kowalska",
+     "text": "I doubt whether an entrance fee would put anybody off. People who have paid hundreds of euros to reach a famous city will hardly turn back for the price of a sandwich. The authorities would do better to act on holiday apartments, which have emptied whole neighbourhoods; a firm limit on their number would bring ordinary life back. After all, those who live in the centre bear the noise and the higher prices, yet have little to show for it in their bank accounts. I am nonetheless hopeful about the long term. Long-distance travel is bound to become more expensive, and I expect the crowds to thin out of their own accord."
+    },
+    {
+     "letter": "C",
+     "heading": "Ravi Nadar",
+     "text": "Complaints about tourism tend to come from those who can afford to do without it. In the city I studied, the money visitors spend finds its way to bakers, taxi drivers and language teachers, and most households are better off as a result. Letting a spare flat allows many a pensioner to remain in the centre, which is why I would leave that market alone. As for charging day visitors, the idea makes headlines but would not reduce their numbers by a single coach. More people will travel with every year that passes, and the wisest course is to prepare for them by improving transport and spreading events across the calendar."
+    },
+    {
+     "letter": "D",
+     "heading": "Oskar Brandt",
+     "text": "Cities have every right to protect themselves, for the wave of visitors has not yet reached its height. Charging those who come for the day strikes me as the most promising measure: even a small sum makes people stop and think, and some will decide to stay away. I am less convinced by the campaign against holiday flats. Where they have been restricted, rents have gone on rising, so the rules have punished owners without helping tenants. What residents need is a fairer share. At present, they put up with the inconvenience while the earnings flow to businesses that pay their taxes in another country."
+    }
+   ],
+   "questions": [
+    {
+     "n": "37",
+     "stem": "shares Hale’s view on the likely effect of charging day visitors?",
+     "answer": "D",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Hale: a charge would persuade many to choose another day or place. Brandt: some will stay away. Kowalska and Nadar think it would change nothing.",
+     "evidence": "some will decide to stay away"
+    },
+    {
+     "n": "38",
+     "stem": "has a different opinion from the others on whether residents gain financially from tourism?",
+     "answer": "C",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Nadar: ‘most households are better off’. The three others say that residents see little of the money.",
+     "evidence": "most households are better off as a result"
+    },
+    {
+     "n": "39",
+     "stem": "holds a similar view to Kowalska on restricting holiday flats?",
+     "answer": "A",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Both want a strict limit. Nadar would ‘leave that market alone’, and Brandt is not convinced.",
+     "evidence": "strict limits on such lettings are long overdue"
+    },
+    {
+     "n": "40",
+     "stem": "has a different expectation from the others about future visitor numbers?",
+     "answer": "B",
+     "topics": [
+      "r-compare"
+     ],
+     "explanation": "Kowalska expects the crowds ‘to thin out’. The others expect more visitors.",
+     "evidence": "I expect the crowds to thin out of their own accord"
+    }
+   ]
+  }
+ ]
+}
