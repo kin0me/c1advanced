@@ -12,7 +12,7 @@ import { AudioPlayer } from './audio-player';
 import { PartView } from './parts/part-view';
 import { SaveWord } from './save-word';
 
-export interface PracticePart { part: PublicPart; active: string[]; filled: Record<string, string>; source: string; transcript?: string; notes?: string }
+export interface PracticePart { part: PublicPart; active: string[]; filled: Record<string, string>; right: string[]; source: string; transcript?: string; notes?: string }
 const TYPED = new Set(['open-cloze', 'word-formation', 'transformation', 'sentence-completion']);
 
 const firstOpen = (p: PracticePart, results: Record<string, Checked>) => p.active.find((id) => !results[id]) ?? p.active[0];
@@ -30,7 +30,7 @@ export function PracticeRunner({ session, title, parts, initial, finished }: { s
   const [pending, start] = useTransition();
   const clock = useRef(0);
   const busy = useRef(new Set<string>());
-  const { part, active, filled, source, transcript } = parts[index]!;
+  const { part, active, filled, right, source, transcript } = parts[index]!;
   const all = useMemo(() => parts.flatMap((p) => p.active), [parts]);
   const answered = all.filter((id) => results[id]);
   const score = answered.reduce((a, id) => a + results[id]!.score, 0), max = answered.reduce((a, id) => a + results[id]!.max, 0);
@@ -120,7 +120,7 @@ export function PracticeRunner({ session, title, parts, initial, finished }: { s
       {part.audio && <AudioPlayer key={part.id} tracks={part.audio} />}
       <div className="card md:min-h-0 md:flex-1 md:overflow-y-auto">
         {parts[index]!.notes && <details className="mb-5 rounded-lg bg-sunken p-3"><summary className="font-semibold">Key points of this unit</summary><div className="mt-2 space-y-2">{parts[index]!.notes!.split('\n\n').map((p, i) => <p key={i}>{p.split(/(\*\*.+?\*\*)/).map((t, k) => (t.startsWith('**') ? <strong key={k}>{t.slice(2, -2)}</strong> : t.replace(/\*/g, '')))}</p>)}</div></details>}
-        <PartView key={part.id} part={part} active={active} values={values} filled={filled} results={results} current={current} jump={jump} onChange={change} onFocus={setCurrent}
+        <PartView key={part.id} part={part} active={active} values={values} filled={filled} right={right} results={results} current={current} jump={jump} onChange={change} onFocus={setCurrent}
           onCheck={(id) => void submit(id, values[id]!.trim())} feedback={feedback} />
         {TYPED.has(part.type) && !partDone && remaining.length === 0 && <button type="button" className="btn btn-main mt-4" onClick={() => active.filter((id) => !results[id]).forEach((id) => void submit(id, values[id]!.trim()))}>Check all answers</button>}
         {transcript && partDone && <details className="mt-6 rounded-lg bg-sunken p-4"><summary className="font-semibold">Transcript</summary><div className="prose-text mt-3">{transcript.split('\n\n').map((p, i) => <p key={i}>{p}</p>)}</div></details>}
