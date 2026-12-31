@@ -10,7 +10,7 @@ I built it for my own exam, so it has exactly one user. The code is public; the 
 
 **Practice**
 - By exam part, by topic, or as a 15-minute session a day: what is due for review, then at least two different exercises, chosen to fit your own pace
-- Instant marking with an explanation for every question
+- Instant marking with an explanation for every question; the multiple matching exercises are checked as a whole, with a button at the end
 - Missed questions come back after 1, 3, 7 and 16 days
 - "I guessed" counts a lucky answer as something to review
 

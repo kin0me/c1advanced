@@ -23,6 +23,8 @@ export interface PartProps {
   onCheck?: (id: string) => void;
   /** Practice only: the explanation shown under a question. */
   feedback?: (q: PublicQuestion) => ReactNode;
+  /** Practice only: shown after the last question of an exercise that is checked as a whole. */
+  footer?: ReactNode;
   highlights?: Highlight[];
   onHighlight?: (id: string) => void;
   /** Brings a question into view. A new object repeats the jump. */
@@ -46,7 +48,7 @@ const INTRO: Record<PublicPart['type'], string> = {
 };
 
 export function PartView(props: PartProps) {
-  const { part, active, values, filled = {}, right = [], results = {}, current, disabled, onChange, onFocus, onCheck, feedback, highlights, onHighlight, jump } = props;
+  const { part, active, values, filled = {}, right = [], results = {}, current, disabled, onChange, onFocus, onCheck, feedback, footer, highlights, onHighlight, jump } = props;
   const root = useRef<HTMLDivElement>(null), [pane, setPane] = useState<Pane>('text');
   /** On a phone only one pane is visible: the right one is opened first. */
   const reveal = useCallback((id: string, focus = false) => {
@@ -155,7 +157,7 @@ export function PartView(props: PartProps) {
     case 'cross-text':
     case 'multiple-matching':
       return two(<>{head}{part.sections!.map((s) => <section key={s.letter} className="mb-5"><h3 className="mb-1 font-semibold">{s.letter}{s.heading ? `  ${s.heading}` : ''}</h3><Passage id={`${part.id}/${s.letter}`} text={s.text} {...passage} /></section>)}</>,
-        <>{part.prompt && <p className="mb-2 px-3 font-semibold">{part.prompt}</p>}{cards((q) => <>{stem(q, q.stem)}{radio(q, part.sections!.map((s) => ({ letter: s.letter, text: '' })), true)}</>, (q) => known(q, q.stem))}</>);
+        <>{part.prompt && <p className="mb-2 px-3 font-semibold">{part.prompt}</p>}{cards((q) => <>{stem(q, q.stem)}{radio(q, part.sections!.map((s) => ({ letter: s.letter, text: '' })), true)}</>, (q) => known(q, q.stem))}{footer}</>);
     case 'gapped-text':
       return two(<>{head}<Passage id={part.id} text={part.text!} {...passage} renderGap={(n) => {
         const q = byN.get(n)!, v = isActive(q) ? values[q.id] : filled[q.id]?.slice(0, 1), opt = part.options!.find((o) => o.letter === v);
